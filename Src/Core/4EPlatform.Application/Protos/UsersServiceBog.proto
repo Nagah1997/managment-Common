@@ -1,0 +1,42 @@
+syntax = "proto3";
+
+option csharp_namespace = "ControlPanel.UserManagement.Protos.Bog";
+import "google/protobuf/wrappers.proto";
+import "google/protobuf/empty.proto";
+import "google/protobuf/timestamp.proto";
+
+service UsersServiceBogService {
+
+  rpc GetUsers (GetUsersRequest) returns (GetUsersResponse);
+ 
+}
+message GetUsersRequest {
+  int32 PageNumber = 1;
+  int32 PageSize = 2;
+  repeated string UserIds = 3;
+  repeated string RoleIds = 4;
+  string SearchText = 5;
+
+}
+message GetUsersResponse{
+	repeated GetUsersDto Users = 1 ;
+	int32 TotalCount = 2;
+
+}
+
+message GetUsersDto {
+	string Id = 1 ;
+	string FirstName = 2 ;
+	string SecondName = 3 ;
+	string ThirdName = 4 ;
+	string FourthName = 5 ;
+	string UserName = 6 ;
+	string Email = 7 ;
+	string ImageUrl = 8 ;
+	repeated RoleDto RoleIds = 9 ;
+}
+message RoleDto{
+	string RoleId = 1 ;
+	string RoleNameAr = 2 ;
+	string RoleNameEn = 3 ;
+}

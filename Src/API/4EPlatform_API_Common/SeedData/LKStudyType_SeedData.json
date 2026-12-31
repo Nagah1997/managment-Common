@@ -1,0 +1,22 @@
+[
+  {
+    "Id": "0507b4ad-cd15-4069-783b-08dd8887efdc",
+    "NameAr": "داخليه",
+    "NameEn": "Internal",
+    "IsSeed": true
+  },
+
+  {
+    "Id": "1517b4ad-cd15-4069-783b-08dd8887efdc",
+    "NameAr": "خارجية",
+    "NameEn": "External",
+    "IsSeed": true
+  },
+  {
+    "Id": "2527b4ad-cd15-4069-783b-08dd8887efdc",
+    "NameAr": "مشتركة",
+    "NameEn": "Mix",
+    "IsSeed": true
+  }
+
+] 

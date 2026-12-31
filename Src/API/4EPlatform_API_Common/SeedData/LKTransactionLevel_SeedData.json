@@ -1,0 +1,25 @@
+[
+  {
+    "Id": "0507b4ad-cd15-4069-783b-08dd8887efdc",
+    "NameAr": "عادي",
+    "NameEn": "Normal",
+    "IsSeed": true,
+    "NumberOfHours": 72
+  },
+
+  {
+    "Id": "1517b4ad-cd15-4069-783b-08dd8887efdc",
+    "NameAr": "عاجل",
+    "NameEn": "Urgent",
+    "IsSeed": true,
+    "NumberOfHours" :  48
+  },
+  {
+    "Id": "2527b4ad-cd15-4069-783b-08dd8887efdc",
+    "NameAr": "عاجل جدا",
+    "NameEn": "Very Urgent",
+    "IsSeed": true,
+    "NumberOfHours": 24
+  }
+
+] 

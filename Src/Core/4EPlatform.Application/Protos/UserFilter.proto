@@ -1,0 +1,26 @@
+syntax = "proto3";
+
+option csharp_namespace = "ControlPanel.UserManagement.Protos";
+import "google/protobuf/wrappers.proto";
+import "google/protobuf/empty.proto";
+import "google/protobuf/timestamp.proto";
+
+service UserFilterService {
+
+  rpc FilterUser (FilterUserRequest) returns (FilterUserResponse);
+  rpc GetUserRoleType(GetUserRoleTypeRequest) returns (GetUserRoleTypeResponse);
+}
+message FilterUserRequest {
+  string SearchText = 1;
+}
+
+
+message FilterUserResponse {
+	repeated string Id = 1 ;
+}
+message GetUserRoleTypeRequest {
+  string UserId = 1;
+}
+message GetUserRoleTypeResponse {
+  repeated string RoleType = 1;
+}

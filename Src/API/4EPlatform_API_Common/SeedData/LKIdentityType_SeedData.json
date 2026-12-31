@@ -1,0 +1,36 @@
+[
+  {
+    "Id": "0507b4ad-cd15-4069-783b-08dd8887efdc",
+    "NameAr": "هوية وطنية",
+    "NameEn": "National Identity",
+    "IsSeed": true
+  },
+
+  {
+    "Id": "1517b4ad-cd15-4069-783b-08dd8887efdc",
+    "NameAr": "هوية مقيم",
+    "NameEn": "Resident Identity",
+    "IsSeed": true
+  },
+  {
+    "Id": "2527b4ad-cd15-4069-783b-08dd8887efdc",
+    "NameAr": "رقم ترخيص",
+    "NameEn": "License Number",
+    "IsSeed": true
+  },
+  {
+    "Id": "1507b4ad-cd15-4069-783b-08dd8887efdc",
+    "NameAr": "سجل تجاري",
+    "NameEn": "Commercial Register",
+    "IsSeed": true
+  },
+
+
+  {
+    "Id": "3527b4ad-cd15-4069-783b-08dd8887efdc",
+    "NameAr": "الرقم الموحد",
+    "NameEn": "Unified Number",
+    "IsSeed": true
+  }
+
+] 

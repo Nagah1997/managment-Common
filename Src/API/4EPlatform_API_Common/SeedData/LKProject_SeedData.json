@@ -1,0 +1,28 @@
+[
+  {
+    "Id": "0507b4ad-cd15-4069-783b-08dd8887efde",
+    "TitleAr": "خطاب",
+    "DesciptionAr": "وصف خطاب",
+    "TitleEn": "Letter",
+    "DesciptionEn": "LetterDesciption",
+    "IsSeed": true
+  },
+
+  {
+    "Id": "1517b4ad-cd15-4069-783b-08dd8887efde",
+    "TitleAr": "تعميم",
+    "DesciptionAr": "وصف تعميم",
+    "TitleEn": "Circular",
+    "DesciptionEn": "CircularDesciption",
+    "IsSeed": true
+  },
+  {
+    "Id": "2527b4ad-cd15-4069-783b-08dd8887efde",
+    "TitleAr": "قرار",
+    "DesciptionAr": "وصف قرار",
+    "TitleEn": "Decision",
+    "DesciptionEn": "DecisionDesciption",
+    "IsSeed": true
+  }
+
+] 

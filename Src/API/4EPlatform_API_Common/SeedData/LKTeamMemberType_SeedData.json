@@ -1,0 +1,35 @@
+[
+  {
+    "Id": "1502b4ad-cd15-4269-783b-08dd8887efdd",
+    "NameAr": "المشرف العام",
+    "NameEn": "SuperVisor",
+    "IsSeed": true
+  },
+  {
+    "Id": "0501b4ad-cd15-4069-783b-08dd8887efdc",
+    "NameAr": "دارس",
+    "NameEn": "Student",
+    "IsSeed": true
+  },
+
+  {
+    "Id": "1503b4ad-cd15-4069-783b-08dd8887efdc",
+    "NameAr": "مشارك",
+    "NameEn": "participant",
+    "IsSeed": true
+  },
+  {
+    "Id": "2503b4ad-cd15-4069-783b-08dd8887efdc",
+    "NameAr": "معتمد",
+    "NameEn": "Certified",
+    "IsSeed": true
+  },
+  {
+    "Id": "1504b4ad-cd15-4069-783b-08dd8887efdc",
+    "NameAr": "مشارك خارجي",
+    "NameEn": "External participant",
+    "IsSeed": true
+  }
+
+
+] 

@@ -1,0 +1,47 @@
+[
+  {
+    "Id": "1602b4ad-cd15-4269-783b-08dd8887efdc",
+    "NameAr": "هوية واهليه",
+    "NameEn": "Identity and Eligibility",
+    "IsSeed": true
+  },
+  {
+    "Id": "0601b4ad-cd15-4069-783b-08dd8887efdc",
+    "NameAr": "علاقة بين الاطراف",
+    "NameEn": "Relationship between parties",
+    "IsSeed": true
+  },
+
+  {
+    "Id": "1603b4ad-cd15-4069-783b-08dd8887efdc",
+    "NameAr": "مالية",
+    "NameEn": "Finance",
+    "IsSeed": true
+  },
+  {
+    "Id": "1503b4ad-cd15-4069-783b-08dd8887efdc",
+    "NameAr": "رسمية",
+    "NameEn": "Official",
+    "IsSeed": true
+  },
+  {
+    "Id": "1804b4ad-cd15-4069-783b-08dd8887efdc",
+    "NameAr": " مراسلات واتصالات",
+    "NameEn": "Correspondence and communications",
+    "IsSeed": true
+  },
+  {
+    "Id": "2603b4ad-cd15-4069-783b-08dd8887efdc",
+    "NameAr": "فنية",
+    "NameEn": "Artistic",
+    "IsSeed": true
+  },
+  {
+    "Id": "1704b4ad-cd15-4069-783b-08dd8887efdc",
+    "NameAr": "قضية مسبقة",
+    "NameEn": "Pre-existing case",
+    "IsSeed": true
+  }
+
+
+] 

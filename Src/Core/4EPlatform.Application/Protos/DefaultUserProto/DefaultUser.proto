@@ -1,0 +1,31 @@
+syntax = "proto3";
+option csharp_namespace = "_4EPlatform.Application.Protos.DefaultUserProto";
+import "google/protobuf/wrappers.proto";
+import "google/protobuf/empty.proto";
+import "google/protobuf/timestamp.proto";
+
+service DefaultUserProtoService {
+
+  rpc GetAllDefaultUser (RequestGetAllDefaultUser) returns (  ResponseGetAllDefaultUser);
+}
+
+message RequestGetAllDefaultUser {
+	int32 PageIndex=1 ;
+	int32 PageSize=2 ;
+	int32 OrgType=3 ;
+	int32 TeamMemberType =4;
+}
+
+message ResponseGetAllDefaultUser {
+	repeated DefaultUserProto DefaultUserRespones=1;
+}
+
+message DefaultUserProto {
+	google.protobuf.StringValue Id=1 ; 
+	google.protobuf.StringValue UserId=2 ; 
+	google.protobuf.StringValue UserfullName=3 ; 
+	google.protobuf.StringValue UserImageUel=4; 
+	int32 TeamMemberType=5 ;
+	int32 MemberWeight =6;
+	int32 OrgType = 7;
+}

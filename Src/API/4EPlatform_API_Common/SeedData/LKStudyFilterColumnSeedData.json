@@ -1,0 +1,108 @@
+﻿[
+  {
+    "Id": "bbe06b19-477d-4930-a406-957b57ac7b88",
+    "NameAr": "رقم المعاملة",
+    "NameEn": "TransactionNumber",
+    "IsSeed": true
+  },
+  {
+    "Id": "c5627f79-65c8-4332-bae5-5dbb6fe75401",
+    "NameAr": "وصف الدراسة",
+    "NameEn": "StudyDescription",
+    "IsSeed": true
+  },
+  {
+    "Id": "bf0af4e4-9904-453c-a3d5-2ce14fcef0ef",
+    "NameAr": "المدة المتبقية",
+    "NameEn": "RemainingDays",
+    "IsSeed": true
+  },
+  {
+    "Id": "f32f11e1-b0db-458d-87ec-c6fb80280ee3",
+    "NameAr": "تاريخ الاحالة",
+    "NameEn": "Referral Date",
+    "IsSeed": true
+  },
+  {
+    "Id": "c91c0df6-3282-4c1e-805e-5ff9a70c3a63",
+    "NameAr": "تاريخ الاستلام",
+    "NameEn": "Deliver Date",
+    "IsSeed": true
+  },
+  {
+    "Id": "2a706c05-99a3-4de5-bca7-87ddd074cf19",
+    "NameAr": "الدراسة",
+    "NameEn": "StudyId",
+    "IsSeed": true
+  },
+  {
+    "Id": "a99b38f6-e5bb-4bb8-bc4f-228bc732ef12",
+    "NameAr": "نوع الدراسة",
+    "NameEn": "StudyType",
+    "IsSeed": true
+  },
+  {
+    "Id": "495bcae5-6549-42c5-9e17-2482cd6dc961",
+    "NameAr": "وزن الدراسة",
+    "NameEn": "StudyWeight",
+    "IsSeed": true
+  },
+  {
+    "Id": "4a8210da-6bd4-47b6-a602-0ca6760d0566",
+    "NameAr": "حالة الدراسة",
+    "NameEn": "StudyStatus",
+    "IsSeed": true
+  },
+  {
+    "Id": "06bc75c6-6883-496d-8b75-b08320f18b3e",
+    "NameAr": "التاريخ النهائي",
+    "NameEn": "FinalDate",
+    "IsSeed": true
+  },
+  {
+    "Id": "63770998-6546-43b3-9238-47831345c94e",
+    "NameAr": "درجات المعالجة",
+    "NameEn": "LKTransactionLevel",
+    "IsSeed": true
+  },
+
+  {
+    "Id": "354bf62f-400b-4268-9c62-46af61e4d7bb",
+    "NameAr": "جهة الدراسات",
+    "NameEn": "LKStudyDicration",
+    "IsSeed": true
+  },
+
+  {
+    "Id": "66fa2323-d9b9-4463-ade6-a12a6063e22d",
+    "NameAr": "درجات السرية",
+    "NameEn": "LKSecretLevel",
+    "IsSeed": true
+  },
+
+  {
+    "Id": "481f2c3f-60dd-4333-aea0-6d55ac662b78",
+    "NameAr": "التصنيفات",
+    "NameEn": "Categories",
+    "IsSeed": true
+  },
+  {
+    "Id": "642c52bd-d72d-4ac6-8c34-ae0d7c20595f",
+    "NameAr": "الكلمات المفتاحية",
+    "NameEn": "OpeningKeys",
+    "IsSeed": true
+  },
+
+  {
+    "Id": "4dd185bd-4f1d-4626-a3fe-f66f05bbf7e2",
+    "NameAr": "المسؤوليات",
+    "NameEn": "Responsibilities",
+    "IsSeed": true
+  },
+  {
+    "Id": "21801e5c-638f-489c-97c9-57e74a3a46a3",
+    "NameAr": "أعضاء الفريق",
+    "NameEn": "TeamMembers",
+    "IsSeed": true
+  }
+] 

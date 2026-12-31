@@ -1,0 +1,125 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <RootNamespace>_4EPlatform.Application</RootNamespace>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <!-- كل خطوط Cairo تتنسخ في Build و Publish -->
+  <ItemGroup>
+    <Content Include="Fonts\*.ttf">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+      <ExcludeFromSingleFile>true</ExcludeFromSingleFile>
+    </Content>
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Remove="Features\OperationalReports\Dto\**" />
+    <Compile Remove="Features\Lookups\**" />
+    <Compile Remove="Features\MeetingFeature\**" />
+    <Compile Remove="Features\MeetingRoom\Validation\**" />
+    <Compile Remove="Protos\AgendaMeetingSchedule\**" />
+    <Compile Remove="Protos\History\**" />
+    <Compile Remove="Protos\Meeting\**" />
+    <Compile Remove="Protos\MettingAttachment\**" />
+    <EmbeddedResource Remove="Features\OperationalReports\Dto\**" />
+    <EmbeddedResource Remove="Features\Lookups\**" />
+    <EmbeddedResource Remove="Features\MeetingFeature\**" />
+    <EmbeddedResource Remove="Features\MeetingRoom\Validation\**" />
+    <EmbeddedResource Remove="Protos\AgendaMeetingSchedule\**" />
+    <EmbeddedResource Remove="Protos\History\**" />
+    <EmbeddedResource Remove="Protos\Meeting\**" />
+    <EmbeddedResource Remove="Protos\MettingAttachment\**" />
+    <None Remove="Features\OperationalReports\Dto\**" />
+    <None Remove="Features\Lookups\**" />
+    <None Remove="Features\MeetingFeature\**" />
+    <None Remove="Features\MeetingRoom\Validation\**" />
+    <None Remove="Protos\AgendaMeetingSchedule\**" />
+    <None Remove="Protos\History\**" />
+    <None Remove="Protos\Meeting\**" />
+    <None Remove="Protos\MettingAttachment\**" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Remove="Protos\DefaultUserProto\DefaultUser.proto" />
+    <None Remove="Protos\LookupsProto\LookUp.proto" />
+    <None Remove="Protos\OrgMembersProto.proto" />
+    <None Remove="Protos\OrgProto.proto" />
+    <None Remove="Protos\UserFilter.proto" />
+    <None Remove="Protos\UserOrgProto.proto" />
+    <None Remove="Protos\UserProto.proto" />
+    <None Remove="Protos\UsersServiceBog.proto" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="PdfTemplates\pdf-header.html" />
+    <EmbeddedResource Include="PdfTemplates\pdf-footer.html" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="AutoMapper" Version="14.0.0" />
+    <PackageReference Include="Ardalis.Result.AspNetCore" Version="10.1.0" />
+    <PackageReference Include="DinkToPdf" Version="1.0.8" />
+    <PackageReference Include="FluentValidation" Version="11.11.0" />
+    <PackageReference Include="Grpc.AspNetCore" Version="2.84.0" />
+    <PackageReference Include="Grpc.Core.Api" Version="2.84.0" />
+    <PackageReference Include="HtmlSanitizer" Version="9.2.1039" />
+    <PackageReference Include="itext.bouncy-castle-adapter" Version="9.5.0" />
+    <PackageReference Include="iTextSharp" Version="5.5.13.5" />
+    <PackageReference Include="MediatR" Version="12.5.0" />
+    <PackageReference Include="PuppeteerSharp" Version="20.2.5" />
+    <PackageReference Include="UglyToad.PdfPig" Version="1.7.0-custom-5" />
+    <PackageReference Include="itext7" Version="9.5.0" />
+    <PackageReference Include="Microsoft.AspNetCore.Http.Abstractions" Version="2.3.0" />
+    <PackageReference Include="Microsoft.Diagnostics.Tracing.TraceEvent" Version="3.2.8" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="8.0.33">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+    <PackageReference Include="Microsoft.Extensions.Configuration.Abstractions" Version="9.0.22" />
+    <PackageReference Include="DocumentFormat.OpenXml" Version="3.5.1" />
+    <PackageReference Include="PDFsharp" Version="6.2.4" />
+    <PackageReference Include="LinqKit.Microsoft.EntityFrameworkCore" Version="8.1.11" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\4EPlatForm.Infrastrucure\4EPlatForm.Infrastrucure.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Protobuf Include="Protos\DefaultUserProto\DefaultUser.proto" GrpcServices="Server" />
+    <Protobuf Include="Protos\LKSecretLevelProtos\RelatedLKSecretLevelForForShares.proto" GrpcServices="Client" />
+    <Protobuf Include="Protos\LKSecretLevelProtos\RelatedLKSecretLevelForTasks.proto" GrpcServices="Client" />
+    <Protobuf Include="Protos\LKSecretLevelProtos\RelatedLKSecretLevelForUserMangment.proto" GrpcServices="Client" />
+    <Protobuf Include="Protos\LKSecretLevelProtos\RelatedLKSecretLevelForDocumentArchive.proto" GrpcServices="Client" />
+    <Protobuf Include="Protos\LKSecretLevelProtos\RelatedLKSecretLevelForDefeneses.proto" GrpcServices="Client" />
+    <Protobuf Include="Protos\LKSecretLevelProtos\RelatedLKSecretLevelForStudy.proto" GrpcServices="Client" />
+    <Protobuf Include="Protos\LookupsProto\LookUp.proto" GrpcServices="Server" />
+    <Protobuf Include="Protos\OrgMembersProto.proto" GrpcServices="Client" />
+    <Protobuf Include="Protos\OrgProto.proto" GrpcServices="Client" />
+    <Protobuf Include="Protos\UserFilter.proto" GrpcServices="Client" />
+    <Protobuf Include="Protos\UserOrgProto.proto" GrpcServices="Client" />
+    <Protobuf Include="Protos\UserProto.proto" GrpcServices="Client" />
+    <Protobuf Include="Protos\UsersServiceBog.proto" GrpcServices="Client" />
+    <Protobuf Include="Protos\ReceivedNotification.proto" GrpcServices="Client" />
+    <Protobuf Include="Protos\VacationsProto\Vacations.proto" GrpcServices="Server" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Features\SettingsFeatures\DefaultUsers\Commands\Create\DTO\" />
+    <Folder Include="Features\SettingsFeatures\LKTemplateDraftTyps\Query\GetById\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="UploadFiles">
+      <HintPath>Helpers\UploadHelper\UploadFiles.dll</HintPath>
+    </Reference>
+    <Reference Include="_4EPlatform.Validation">
+      <HintPath>..\4EPlatform.Domain\CustomValidationInjection\_4EPlatform.Validation.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+
+</Project>

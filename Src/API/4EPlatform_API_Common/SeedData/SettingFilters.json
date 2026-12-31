@@ -1,0 +1,412 @@
+[
+  {
+    "Id": "d606421b-b010-43c8-bb74-57155ed226b0",
+    "UserId": "3eb17e81-ede8-4b02-90a1-3625e695af03",
+    "SettingName": "المشاركات الواردة",
+    "IsActive": true,
+    "OrgType": 2,
+    "IsSeed": true,
+    "SettingFilterContext": 1
+  },
+  {
+    "Id": "a3ec1e7f-2e55-4535-8b65-09cce3152c1d",
+    "UserId": "3eb17e81-ede8-4b02-90a1-3625e695af03",
+    "SettingName": "مشاركات قيد العمل",
+    "IsActive": true,
+    "OrgType": 2,
+    "IsSeed": true,
+    "SettingFilterContext": 2
+  },
+  {
+    "Id": "0e59cf3f-581a-4e52-b25d-0f20b84d117e",
+    "UserId": "3eb17e81-ede8-4b02-90a1-3625e695af03",
+    "SettingName": "المشاركات المؤرشفة",
+    "IsActive": true,
+    "OrgType": 2,
+    "IsSeed": true,
+    "SettingFilterContext": 3
+  },
+
+  {
+    "Id": "8f6c2b41-2a6e-4f55-9e33-91c0c2b9a701",
+    "UserId": "3eb17e81-ede8-4b02-90a1-3625e695af03",
+    "SettingName": "أرشيف الوثائق",
+    "IsActive": true,
+    "OrgType": 3,
+    "IsSeed": true,
+    "SettingFilterContext": 1
+
+  },
+  {
+    "Id": "d9a4f2c1-6b3e-4a8d-9f21-3c7e5b1a8d90",
+    "UserId": "3eb17e81-ede8-4b02-90a1-3625e695af03",
+    "SettingName": " أرشيف الوثائق قيد العمل",
+    "IsActive": true,
+    "OrgType": 3,
+    "IsSeed": true,
+    "SettingFilterContext": 2
+  },
+  {
+    "Id": "3c8f2a91-6d4e-4b7a-9e12-5a7c1d2e8f30",
+    "UserId": "3eb17e81-ede8-4b02-90a1-3625e695af03",
+    "SettingName": "أرشيف الوثائق المؤرشفة",
+    "IsActive": true,
+    "OrgType": 3,
+    "IsSeed": true,
+    "SettingFilterContext": 3
+  },
+  {
+    "Id": "5c2a9f14-7e6b-4c91-8d33-6e1a0f4b2c88",
+    "UserId": "3eb17e81-ede8-4b02-90a1-3625e695af03",
+    "SettingName": "المشاريع",
+    "IsActive": true,
+    "OrgType": 4,
+    "IsSeed": true,
+    "SettingFilterContext": 1
+  },
+  {
+    "Id": "4e8b9a2f-1c3d-4b7e-9a6f-2d5c8e1b7a3f",
+    "UserId": "3eb17e81-ede8-4b02-90a1-3625e695af03",
+    "SettingName": "صندوق الوارد للمهام",
+    "IsActive": true,
+    "OrgType": 5,
+    "IsSeed": true,
+    "SettingFilterContext": 1
+  },
+  {
+    "Id": "4e8b9a2f-1c3d-4b7e-9a6f-2d5c8e1b7a4f",
+    "UserId": "3eb17e81-ede8-4b02-90a1-3625e695af03",
+    "SettingName": "مهام قيد العمل",
+    "IsActive": true,
+    "OrgType": 5,
+    "IsSeed": true,
+    "SettingFilterContext": 2
+  },
+  {
+    "Id": "4e8b9a2f-1c3d-4b7e-9a6f-2d5c8e1b7a5f",
+    "UserId": "3eb17e81-ede8-4b02-90a1-3625e695af03",
+    "SettingName": "المهام المؤرشفة",
+    "IsActive": true,
+    "OrgType": 5,
+    "IsSeed": true,
+    "SettingFilterContext": 3
+  },
+  {
+    "Id": "9f2c4a18-6d3b-4f91-8a7e-3c5d2b1e4a90",
+    "UserId": "3eb17e81-ede8-4b02-90a1-3625e695af03",
+    "SettingName": "الإشعارات الأساسية",
+    "OrgType": 6,
+    "IsActive": true,
+    "IsSeed": true,
+    "SettingFilterContext": 4
+  },
+  {
+    "Id": "6b8f2d91-3c5a-4e72-9a14-8d2c5f7e1b30",
+    "UserId": "3eb17e81-ede8-4b02-90a1-3625e695af03",
+    "SettingName": "الإشعارات المخصصة",
+    "OrgType": 6,
+    "IsActive": true,
+    "IsSeed": true,
+    "SettingFilterContext": 5
+  },
+  {
+    "Id": "7f3a9c21-5d84-4b6e-9a72-2c1e8f4d3b90",
+    "UserId": "3eb17e81-ede8-4b02-90a1-3625e695af03",
+    "SettingName": "الصندوق الوارد للمعاملات",
+    "OrgType": 7,
+    "IsActive": true,
+    "IsSeed": true,
+    "SettingFilterContext": 1
+  },
+  {
+    "Id": "a8d4c6f1-2b73-4e9a-8c15-5f2d7b0e3a44",
+    "UserId": "3eb17e81-ede8-4b02-90a1-3625e695af03",
+    "SettingName": "معاملات قيد العمل",
+    "OrgType": 7,
+    "IsActive": true,
+    "IsSeed": true,
+    "SettingFilterContext": 2
+  },
+  {
+    "Id": "c1e9f4a7-8b32-4d6c-9a15-2f7e0b3d6c88",
+    "UserId": "3eb17e81-ede8-4b02-90a1-3625e695af03",
+    "SettingName": "المعاملات المنتهية",
+    "OrgType": 7,
+    "IsActive": true,
+    "IsSeed": true,
+    "SettingFilterContext": 3
+  },
+  {
+    "Id": "b6a2d8f4-5c91-4e32-9a77-3e1d6b9f2001",
+    "UserId": "3eb17e81-ede8-4b02-90a1-3625e695af03",
+    "SettingName": "الصندوق الوارد للقضايا",
+    "IsActive": true,
+    "OrgType": 8,
+    "IsSeed": true,
+    "SettingFilterContext": 1
+  },
+  {
+    "Id": "f2b7a6c1-8d34-4e91-9a52-1c7d5e8f3001",
+    "UserId": "3eb17e81-ede8-4b02-90a1-3625e695af03",
+    "SettingName": "قضايا قيد العمل",
+    "IsActive": true,
+    "OrgType": 8,
+    "IsSeed": true,
+    "SettingFilterContext": 2
+  },
+  {
+    "Id": "e5c1d7a3-9b24-4f71-8a66-2d8f4c1b9001",
+    "UserId": "3eb17e81-ede8-4b02-90a1-3625e695af03",
+    "SettingName": "القضايا المؤرشفة",
+    "IsActive": true,
+    "OrgType": 8,
+    "IsSeed": true,
+    "SettingFilterContext": 3
+  },
+  {
+    "Id": "a1000001-1111-4a11-8b21-123456780001",
+    "UserId": "3eb17e81-ede8-4b02-90a1-3625e695af03",
+    "SettingName": "صندوق الوارد للترافع",
+    "IsActive": true,
+    "OrgType": 9,
+    "IsSeed": true,
+    "SettingFilterContext": 1
+  },
+  {
+    "Id": "a1000002-1111-4a11-8b21-123456780002",
+    "UserId": "3eb17e81-ede8-4b02-90a1-3625e695af03",
+    "SettingName": "الترافع قيد العمل",
+    "IsActive": true,
+    "OrgType": 9,
+    "IsSeed": true,
+    "SettingFilterContext": 2
+  },
+  {
+    "Id": "a1000003-1111-4a11-8b21-123456780003",
+    "UserId": "3eb17e81-ede8-4b02-90a1-3625e695af03",
+    "SettingName": "الترافع المؤرشف",
+    "IsActive": true,
+    "OrgType": 9,
+    "IsSeed": true,
+    "SettingFilterContext": 3
+  },
+  {
+    "Id": "c1000001-1111-4a11-8b21-123456780001",
+    "UserId": "3eb17e81-ede8-4b02-90a1-3625e695af03",
+    "SettingName": "صندوق الوارد للتنفيذ",
+    "IsActive": true,
+    "OrgType": 10,
+    "IsSeed": true,
+    "SettingFilterContext": 1
+  },
+  {
+    "Id": "c1000002-1111-4a11-8b21-123456780002",
+    "UserId": "3eb17e81-ede8-4b02-90a1-3625e695af03",
+    "SettingName": "التنفيذ قيد العمل",
+    "IsActive": true,
+    "OrgType": 10,
+    "IsSeed": true,
+    "SettingFilterContext": 2
+  },
+  {
+    "Id": "c1000003-1111-4a11-8b21-123456780003",
+    "UserId": "3eb17e81-ede8-4b02-90a1-3625e695af03",
+    "SettingName": "التنفيذ المؤرشف",
+    "IsActive": true,
+    "OrgType": 10,
+    "IsSeed": true,
+    "SettingFilterContext": 3
+  },
+  {
+    "Id": "c1f8b7a2-3d6e-4f91-9a52-7e3c1b8d4a10",
+    "UserId": "3eb17e81-ede8-4b02-90a1-3625e695af03",
+    "SettingName": "المستخدمين",
+    "IsActive": true,
+    "OrgType": 11,
+    "IsSeed": true,
+    "SettingFilterContext": 1
+  },
+  {
+    "Id": "d2a9c8f3-4e7b-4a91-8a66-1c5d2b3e9f20",
+    "UserId": "3eb17e81-ede8-4b02-90a1-3625e695af03",
+    "SettingName": "الدفوع الواردة",
+    "IsActive": true,
+    "OrgType": 12,
+    "IsSeed": true,
+    "SettingFilterContext": 1
+  },
+  {
+    "Id": "d8f27c9a-7fb0-41e8-a6a5-b61ccac0b078",
+    "UserId": "3eb17e81-ede8-4b02-90a1-3625e695af03",
+    "SettingName": "الدفوع قيد العمل",
+    "IsActive": true,
+    "OrgType": 12,
+    "IsSeed": true,
+    "SettingFilterContext": 2
+  },
+  {
+    "Id": "3998f14e-2532-4ee5-b898-e25c375d44bd",
+    "UserId": "3eb17e81-ede8-4b02-90a1-3625e695af03",
+    "SettingName": "الدفوع المؤرشفة",
+    "IsActive": true,
+    "OrgType": 12,
+    "IsSeed": true,
+    "SettingFilterContext": 3
+  },
+  {
+    "Id": "8655a78f-92f7-4dee-8020-eae472eee816",
+    "UserId": "3eb17e81-ede8-4b02-90a1-3625e695af03",
+    "SettingName": "قائمة الدراسات الحالية",
+    "IsActive": true,
+    "OrgType": 21,
+    "IsSeed": true,
+    "SettingFilterContext": 11
+  },
+  {
+    "Id": "8f1b61ad-19d7-4ea4-8c4b-ad38a3b6a7e7",
+    "UserId": "3eb17e81-ede8-4b02-90a1-3625e695af03",
+    "SettingName": "تقارير الدراسات التشغيلية ",
+    "IsActive": true,
+    "OrgType": 21,
+    "IsSeed": true,
+    "SettingFilterContext": 12
+  },
+  {
+    "Id": "c78bf92f-984f-4a04-9720-38bd6b78fd23",
+    "UserId": "3eb17e81-ede8-4b02-90a1-3625e695af03",
+    "SettingName": "تقارير الاداء الاحصائيات المجمعة",
+    "IsActive": true,
+    "OrgType": 21,
+    "IsSeed": true,
+    "SettingFilterContext": 13
+  },
+  {
+    "Id": "4c1047c6-1747-40da-8516-bba968192c6f",
+    "UserId": "3eb17e81-ede8-4b02-90a1-3625e695af03",
+    "SettingName": "تقارير الاداء الاحصائيات منفصلة",
+    "IsActive": true,
+    "OrgType": 21,
+    "IsSeed": true,
+    "SettingFilterContext": 14
+  },
+  {
+    "Id": "f2a1b3c4-1111-4a12-8901-000000000015",
+    "UserId": "3eb17e81-ede8-4b02-90a1-3625e695af03",
+    "SettingName": "تقارير القضايا",
+    "IsActive": true,
+    "OrgType": 22,
+    "IsSeed": true,
+    "SettingFilterContext": 15
+  },
+  {
+    "Id": "f2a1b3c4-2222-4a12-8901-000000000016",
+    "UserId": "3eb17e81-ede8-4b02-90a1-3625e695af03",
+    "SettingName": "تقارير المهام",
+    "IsActive": true,
+    "OrgType": 22,
+    "IsSeed": true,
+    "SettingFilterContext": 16
+  },
+  {
+    "Id": "f2a1b3c4-3333-4a12-8901-000000000017",
+    "UserId": "3eb17e81-ede8-4b02-90a1-3625e695af03",
+    "SettingName": "تقارير المذكرات",
+    "IsActive": true,
+    "OrgType": 22,
+    "IsSeed": true,
+    "SettingFilterContext": 17
+  },
+  {
+    "Id": "f2a1b3c4-4444-4a12-8901-000000000018",
+    "UserId": "3eb17e81-ede8-4b02-90a1-3625e695af03",
+    "SettingName": "تقارير الجلسات",
+    "IsActive": true,
+    "OrgType": 22,
+    "IsSeed": true,
+    "SettingFilterContext": 18
+  },
+  {
+    "Id": "f2a1b3c4-5555-4a12-8901-000000000019",
+    "UserId": "3eb17e81-ede8-4b02-90a1-3625e695af03",
+    "SettingName": "تقارير الردود",
+    "IsActive": true,
+    "OrgType": 22,
+    "IsSeed": true,
+    "SettingFilterContext": 19
+  },
+  {
+    "Id": "f2a1b3c4-6666-4a12-8901-000000000020",
+    "UserId": "3eb17e81-ede8-4b02-90a1-3625e695af03",
+    "SettingName": "تقارير التنفيذ",
+    "IsActive": true,
+    "OrgType": 22,
+    "IsSeed": true,
+    "SettingFilterContext": 20
+  },
+  {
+    "Id": "f2a1b3c4-7777-4a12-8901-000000000021",
+    "UserId": "3eb17e81-ede8-4b02-90a1-3625e695af03",
+    "SettingName": "تقارير الأحكام",
+    "IsActive": true,
+    "OrgType": 22,
+    "IsSeed": true,
+    "SettingFilterContext": 21
+  },
+
+  {
+    "Id": "9d36061e-08fc-42b2-88ad-c4946e76d735",
+    "UserId": "3eb17e81-ede8-4b02-90a1-3625e695af03",
+    "SettingName": "تقارير التشغيلية الأعضاء",
+    "IsActive": true,
+    "OrgType": 23,
+    "IsSeed": true,
+    "SettingFilterContext": 22
+  },
+  {
+    "Id": "31036977-f3f8-4fd4-8099-da54c2e39233",
+    "UserId": "3eb17e81-ede8-4b02-90a1-3625e695af03",
+    "SettingName": "تقارير التشغيلية الفرق",
+    "IsActive": true,
+    "OrgType": 23,
+    "IsSeed": true,
+    "SettingFilterContext": 23
+  },
+  {
+    "Id": "44ae3c0e-07b0-46c4-b136-67e601e09956",
+    "UserId": "3eb17e81-ede8-4b02-90a1-3625e695af03",
+    "SettingName": "نظرة عامة أرشيف المدونات",
+    "IsActive": true,
+    "OrgType": 23,
+    "IsSeed": true,
+    "SettingFilterContext": 24
+  },
+  {
+    "Id": "3467a686-775b-4c58-918a-82729f582b4b",
+    "UserId": "3eb17e81-ede8-4b02-90a1-3625e695af03",
+    "SettingName": "تقارير الدراسات التشغيلية المجمعة",
+    "IsActive": true,
+    "OrgType": 21,
+    "IsSeed": true,
+    "SettingFilterContext": 25
+  },
+  {
+    "Id": "fb0f13c8-4915-43c1-b895-809ff44b5488",
+    "UserId": "3eb17e81-ede8-4b02-90a1-3625e695af03",
+    "SettingName": "تقارير الأحكام المردودة ",
+    "IsActive": true,
+    "OrgType": 23,
+    "IsSeed": true,
+    "SettingFilterContext": 26
+  },
+  {
+    "Id": "6efa6c76-e97c-41b8-aa96-ffa05ff6846b",
+    "UserId": "3eb17e81-ede8-4b02-90a1-3625e695af03",
+    "SettingName": "المدونات الحالية ",
+    "IsActive": true,
+    "OrgType": 24,
+    "IsSeed": true,
+    "SettingFilterContext": 30
+  }
+
+
+]

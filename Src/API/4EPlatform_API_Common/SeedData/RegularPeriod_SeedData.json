@@ -1,0 +1,205 @@
+﻿[
+    {
+        "Id": "f0c0841f-5d21-460e-b43f-98ac009cab76",
+        "NameAr": "دراسة داخلية",
+        "NameEn": "Internal Study",
+        "StudyType": 1,
+        "PeriodType": 2,
+        "SystematicPeriods": [
+            {
+                "Id": "0ba455bd-4a2f-4925-9034-ff101711a3be",
+                "NameAr": "المعالجة وإنشاء الفريق",
+                "NameEn": "Processing And Team Creation",
+                "SystematicType": 1,
+                "Percentage": 5,
+                "IsSeed": true
+            },
+            {
+                "Id": "2ca04c6b-afb9-4791-b24b-1c06f0efa9f7",
+                "NameAr": "إعداد الدراسة",
+                "NameEn": "Study Preparation",
+                "SystematicType": 2,
+                "Percentage": 10,
+                "IsSeed": true
+            },
+            {
+                "Id": "aaea163a-caae-444f-bfb8-cc4adf5fcd05",
+                "NameAr": "مراجعة الدراسة",
+                "NameEn": "Study Review",
+                "SystematicType": 3,
+                "Percentage": 10,
+                "IsSeed": true
+            },
+            {
+                "Id": "be30ac56-fb48-4ebe-b71c-1312b8cf8ab2",
+                "NameAr": "إعتماد الدراسة",
+                "NameEn": "Study Approval",
+                "SystematicType": 4,
+                "Percentage": 10,
+                "IsSeed": true
+            },
+            {
+                "Id": "28fb228e-d175-44e2-902e-0f7ae643cbe5",
+                "NameAr": "الإعتماد النهائي للدراسة",
+                "NameEn": "Final Study Approval",
+                "SystematicType": 5,
+                "Percentage": 10,
+                "IsSeed": true
+            },
+            {
+                "Id": "42a73f65-77f6-4977-981a-602977b7c922",
+                "NameAr": "تصنيف الدراسة",
+                "NameEn": "Study Classification",
+                "SystematicType": 9,
+                "Percentage": 5,
+                "IsSeed": true
+            },
+            {
+                "Id": "c9fec61e-eb6d-4f04-b241-7047a81aa435",
+                "NameAr": "أرشفة الدراسة",
+                "NameEn": "Study Archiving",
+                "SystematicType": 10,
+                "Percentage": 5,
+                "IsSeed": true
+            }
+        ]
+    },
+    {
+        "Id": "8aa76d97-5f05-4202-badd-6ea2a78f3629",
+        "NameAr": "دراسة خارجية",
+        "NameEn": "External Study",
+        "StudyType": 2,
+        "PeriodType": 2,
+        "SystematicPeriods": [
+            {
+                "Id": "004007e7-aa64-40e2-8bd3-985f4dc56aba",
+                "NameAr": "المعالجة وإنشاء الفريق",
+                "NameEn": "Processing And Team Creation",
+                "SystematicType": 1,
+                "Percentage": 5,
+                "IsSeed": true
+            },
+            {
+                "Id": "548db839-f5f1-46b5-9f65-c8bc99eb12c4",
+                "NameAr": "إعداد الرأي",
+                "NameEn": "Opinion Preparation",
+                "SystematicType": 6,
+                "Percentage": 10,
+                "IsSeed": true
+            },
+            {
+                "Id": "859f0a04-e6cc-42ca-8730-88e1fcd0a2e9",
+                "NameAr": "مراجعة الرأي",
+                "NameEn": "Opinion Review",
+                "SystematicType": 7,
+                "Percentage": 10,
+                "IsSeed": true
+            },
+            {
+                "Id": "a23bc0bb-8caa-4d71-b248-d35ef4bba358",
+                "NameAr": "إعتماد الرأي",
+                "NameEn": "Opinion Approval",
+                "SystematicType": 8,
+                "Percentage": 10,
+                "IsSeed": true
+            },
+            {
+                "Id": "140b9acb-9906-4110-8fbf-9a43536d6a1b",
+                "NameAr": "تصنيف الدراسة",
+                "NameEn": "Study Classification",
+                "SystematicType": 9,
+                "Percentage": 5,
+                "IsSeed": true
+            },
+            {
+                "Id": "e9296150-4787-4f2b-b96d-8efa7c616dfd",
+                "NameAr": "أرشفة الدراسة",
+                "NameEn": "Study Archiving",
+                "SystematicType": 10,
+                "Percentage": 5,
+                "IsSeed": true
+            }
+        ]
+    },
+    {
+        "Id": "40c9a618-3cd1-4c29-adba-5831838a35d6",
+        "NameAr": "دراسة مشتركة",
+        "NameEn": "Shared Study",
+        "StudyType": 3,
+        "PeriodType": 2,
+        "SystematicPeriods": [
+            {
+                "Id": "cb62f4c1-b8e7-4363-b56d-1d19aa75ef2b",
+                "NameAr": "المعالجة وإنشاء الفريق",
+                "NameEn": "Processing And Team Creation",
+                "SystematicType": 1,
+                "Percentage": 5,
+                "IsSeed": true
+            },
+            {
+                "Id": "b891ea57-7c87-4aeb-b21e-0ede8943bcf1",
+                "NameAr": "إعداد الدراسة",
+                "NameEn": "Study Preparation",
+                "SystematicType": 2,
+                "Percentage": 10,
+                "IsSeed": true
+            },
+            {
+                "Id": "88585b3b-6a8b-42f7-9899-c706df4cb175",
+                "NameAr": "مراجعة الدراسة",
+                "NameEn": "Study Review",
+                "SystematicType": 3,
+                "Percentage": 10,
+                "IsSeed": true
+            },
+            {
+                "Id": "c517bdd5-92c3-4175-99da-0561f13e175c",
+                "NameAr": "إعتماد الدراسة",
+                "NameEn": "Study Approval",
+                "SystematicType": 4,
+                "Percentage": 10,
+                "IsSeed": true
+            },
+            {
+                "Id": "b37d68f5-c3e2-4d72-9913-2eb91a1dc7e8",
+                "NameAr": "الإعتماد النهائي للدراسة",
+                "NameEn": "Final Study Approval",
+                "SystematicType": 5,
+                "Percentage": 10,
+                "IsSeed": true
+            },
+            {
+                "Id": "f395a665-2964-4d6e-a565-4b53351f8546",
+                "NameAr": "الاعاده",
+                "NameEn": "Rework",
+                "SystematicType": 11,
+                "Percentage": 10,
+                "IsSeed": true
+            },
+            {
+                "Id": "36ca77bf-36b7-4fbf-b4e6-0229c029376a",
+                "NameAr": "المراجعه الخارجية",
+                "NameEn": "External Review",
+                "SystematicType": 12,
+                "Percentage": 8,
+                "IsSeed": true
+            },
+            {
+                "Id": "173b5713-c840-4ba5-885a-fe50353e1609",
+                "NameAr": "تصنيف الدراسة",
+                "NameEn": "Study Classification",
+                "SystematicType": 9,
+                "Percentage": 5,
+                "IsSeed": true
+            },
+            {
+                "Id": "0c197794-502e-43af-a2df-6f64ca075e89",
+                "NameAr": "أرشفة الدراسة",
+                "NameEn": "Study Archiving",
+                "SystematicType": 10,
+                "Percentage": 5,
+                "IsSeed": true
+            }
+        ]
+    }
+]

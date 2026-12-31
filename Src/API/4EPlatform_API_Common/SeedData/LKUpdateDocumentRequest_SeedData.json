@@ -1,0 +1,25 @@
+[
+  {
+    "Id": "0507b4ad-cd15-4069-783b-05dd8887efdc",
+
+    "NameAr": "نص الوثيقة",
+    "NameEn": "Text of the document",
+    "FromSeed": true
+  },
+
+  {
+    "Id": "0507b4ad-cd15-4069-783b-06dd8887efdc",
+
+    "NameAr": "التصنيفات والكلمات المفتاحيه",
+    "NameEn": "Categories and keywords",
+    "FromSeed": true
+  },
+  {
+    "Id": "0507b4ad-cd15-4069-783b-07dd8887efdc",
+
+    "NameAr": "درجات السرية",
+    "NameEn": "Levels of confidentiality",
+    "FromSeed": true
+  }
+
+] 

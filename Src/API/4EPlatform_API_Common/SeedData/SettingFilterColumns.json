@@ -1,0 +1,4463 @@
+[
+  {
+    "Id": "b4a7d8f1-1c2a-4d1e-9a12-0a1b2c3d4e01",
+    "SettingFilterId": "d606421b-b010-43c8-bb74-57155ed226b0",
+    "IsVisible": true,
+    "Index": 1,
+    "NameAr": "رقم المشاركة",
+    "NameEn": "Share Number",
+    "IsSeed": true
+  },
+  {
+    "Id": "a2c9e441-5c4e-4b79-8f61-2e9d5a1b8c02",
+    "SettingFilterId": "d606421b-b010-43c8-bb74-57155ed226b0",
+    "IsVisible": true,
+    "Index": 2,
+    "NameAr": "مصدر المشاركة",
+    "NameEn": "Share Source",
+    "IsSeed": true
+  },
+  {
+    "Id": "c7b1a9d4-3e2f-4a6d-9b31-7d2f8a9c4e03",
+    "SettingFilterId": "d606421b-b010-43c8-bb74-57155ed226b0",
+    "IsVisible": true,
+    "Index": 3,
+    "NameAr": "منشئ المشاركة",
+    "NameEn": "Share Creator",
+    "IsSeed": true
+  },
+  {
+    "Id": "d1e8b2c4-9a6f-4f3b-8c12-1b9e7a2d5f04",
+    "SettingFilterId": "d606421b-b010-43c8-bb74-57155ed226b0",
+    "IsVisible": true,
+    "Index": 4,
+    "NameAr": "الإدارات المشاركة",
+    "NameEn": "Participating Departments",
+    "IsSeed": true
+  },
+  {
+    "Id": "e4c2f8a1-7b9e-4d6a-9a31-8f2c1b7d0e05",
+    "SettingFilterId": "d606421b-b010-43c8-bb74-57155ed226b0",
+    "IsVisible": true,
+    "Index": 5,
+    "NameAr": "مشاركة مع",
+    "NameEn": "Shared With",
+    "IsSeed": true
+  },
+  {
+    "Id": "f9a1c2d7-6b4e-4c8f-9e21-3a7b8d5c1f06",
+    "SettingFilterId": "d606421b-b010-43c8-bb74-57155ed226b0",
+    "IsVisible": true,
+    "Index": 6,
+    "NameAr": "الملفات المشاركة",
+    "NameEn": "Shared Files",
+    "IsSeed": true
+  },
+  {
+    "Id": "a8b9c1d2-5f6e-4e3a-8b91-2c7d1e9f4a07",
+    "SettingFilterId": "d606421b-b010-43c8-bb74-57155ed226b0",
+    "IsVisible": true,
+    "Index": 7,
+    "NameAr": "تاريخ المشاركة",
+    "NameEn": "Share Date",
+    "IsSeed": true
+  },
+  {
+    "Id": "b3d7f1e8-4a6c-4e92-9c15-7b1d8a2e5f08",
+    "SettingFilterId": "d606421b-b010-43c8-bb74-57155ed226b0",
+    "IsVisible": true,
+    "Index": 8,
+    "NameAr": "تاريخ الرد النهائي",
+    "NameEn": "Final Reply Date",
+    "IsSeed": true
+  },
+  {
+    "Id": "c6e9a4d2-1f8b-4b7d-9a52-3c8e7b1d0f09",
+    "SettingFilterId": "d606421b-b010-43c8-bb74-57155ed226b0",
+    "IsVisible": true,
+    "Index": 9,
+    "NameAr": "الحالة",
+    "NameEn": "Status",
+    "IsSeed": true
+  },
+  {
+    "Id": "1a7f4b22-6e1a-4d2b-8f01-0c2b9a710001",
+    "SettingFilterId": "a3ec1e7f-2e55-4535-8b65-09cce3152c1d",
+    "IsVisible": true,
+    "Index": 1,
+    "NameAr": "رقم المشاركة",
+    "NameEn": "Share Number",
+    "IsSeed": true
+  },
+  {
+    "Id": "2b9c6d33-7f2b-4a3c-9e12-1d3c0b820002",
+    "SettingFilterId": "a3ec1e7f-2e55-4535-8b65-09cce3152c1d",
+    "IsVisible": true,
+    "Index": 2,
+    "NameAr": "مصدر المشاركة",
+    "NameEn": "Share Source",
+    "IsSeed": true
+  },
+  {
+    "Id": "3c0d7e44-8a3c-4b4d-a023-2e4d1c930003",
+    "SettingFilterId": "a3ec1e7f-2e55-4535-8b65-09cce3152c1d",
+    "IsVisible": true,
+    "Index": 3,
+    "NameAr": "منشئ المشاركة",
+    "NameEn": "Share Creator",
+    "IsSeed": true
+  },
+  {
+    "Id": "4d1e8f55-9b4d-4c5e-b134-3f5e2da40004",
+    "SettingFilterId": "a3ec1e7f-2e55-4535-8b65-09cce3152c1d",
+    "IsVisible": true,
+    "Index": 4,
+    "NameAr": "الإدارات المشاركة",
+    "NameEn": "Participating Departments",
+    "IsSeed": true
+  },
+  {
+    "Id": "5e2f9066-ac5e-4d6f-c245-406f3eb50005",
+    "SettingFilterId": "a3ec1e7f-2e55-4535-8b65-09cce3152c1d",
+    "IsVisible": true,
+    "Index": 5,
+    "NameAr": "مشاركة مع",
+    "NameEn": "Shared With",
+    "IsSeed": true
+  },
+  {
+    "Id": "6f309177-bd6f-4e70-d356-51704fc60006",
+    "SettingFilterId": "a3ec1e7f-2e55-4535-8b65-09cce3152c1d",
+    "IsVisible": true,
+    "Index": 6,
+    "NameAr": "الملفات المشاركة",
+    "NameEn": "Shared Files",
+    "IsSeed": true
+  },
+  {
+    "Id": "7041a288-ce70-4f81-e467-62815ad70007",
+    "SettingFilterId": "a3ec1e7f-2e55-4535-8b65-09cce3152c1d",
+    "IsVisible": true,
+    "Index": 7,
+    "NameAr": "تاريخ المشاركة",
+    "NameEn": "Share Date",
+    "IsSeed": true
+  },
+  {
+    "Id": "8152b399-df81-4082-f578-73926be80008",
+    "SettingFilterId": "a3ec1e7f-2e55-4535-8b65-09cce3152c1d",
+    "IsVisible": true,
+    "Index": 8,
+    "NameAr": "تاريخ الرد النهائي",
+    "NameEn": "Final Reply Date",
+    "IsSeed": true
+  },
+  {
+    "Id": "9263c4aa-e092-4193-0689-84a37cf90009",
+    "SettingFilterId": "a3ec1e7f-2e55-4535-8b65-09cce3152c1d",
+    "IsVisible": true,
+    "Index": 9,
+    "NameAr": "الحالة",
+    "NameEn": "Status",
+    "IsSeed": true
+  },
+
+  {
+    "Id": "1f3c9a72-4b6d-4e8f-8a21-7c5d2e1b9a01",
+    "SettingFilterId": "0e59cf3f-581a-4e52-b25d-0f20b84d117e",
+    "IsVisible": true,
+    "Index": 1,
+    "NameAr": "رقم المشاركة",
+    "NameEn": "Share Number",
+    "IsSeed": true
+  },
+  {
+    "Id": "2a7e1d93-5c8f-4b2a-9b32-1d4f6c2e8b12",
+    "SettingFilterId": "0e59cf3f-581a-4e52-b25d-0f20b84d117e",
+    "IsVisible": true,
+    "Index": 2,
+    "NameAr": "مصدر المشاركة",
+    "NameEn": "Share Source",
+    "IsSeed": true
+  },
+  {
+    "Id": "3b8f2e14-6d9a-4c3b-a843-2e5f7d3c9a23",
+    "SettingFilterId": "0e59cf3f-581a-4e52-b25d-0f20b84d117e",
+    "IsVisible": true,
+    "Index": 3,
+    "NameAr": "منشئ المشاركة",
+    "NameEn": "Share Creator",
+    "IsSeed": true
+  },
+  {
+    "Id": "4c9a3f25-7e1b-4d4c-b954-3f6a8e4d0b34",
+    "SettingFilterId": "0e59cf3f-581a-4e52-b25d-0f20b84d117e",
+    "IsVisible": true,
+    "Index": 4,
+    "NameAr": "الإدارات المشاركة",
+    "NameEn": "Participating Departments",
+    "IsSeed": true
+  },
+  {
+    "Id": "5dab4a36-8f2c-4e5d-ca65-4a7b9f5e1c45",
+    "SettingFilterId": "0e59cf3f-581a-4e52-b25d-0f20b84d117e",
+    "IsVisible": true,
+    "Index": 5,
+    "NameAr": "مشاركة مع",
+    "NameEn": "Shared With",
+    "IsSeed": true
+  },
+  {
+    "Id": "6ebc5b47-9a3d-4f6e-db76-5b8c0a6f2d56",
+    "SettingFilterId": "0e59cf3f-581a-4e52-b25d-0f20b84d117e",
+    "IsVisible": true,
+    "Index": 6,
+    "NameAr": "الملفات المشاركة",
+    "NameEn": "Shared Files",
+    "IsSeed": true
+  },
+  {
+    "Id": "7fcd6c58-ab4e-407f-ec87-6c9d1b703e67",
+    "SettingFilterId": "0e59cf3f-581a-4e52-b25d-0f20b84d117e",
+    "IsVisible": true,
+    "Index": 7,
+    "NameAr": "تاريخ المشاركة",
+    "NameEn": "Share Date",
+    "IsSeed": true
+  },
+  {
+    "Id": "80de7d69-bc5f-4180-fd98-7dae2c814f78",
+    "SettingFilterId": "0e59cf3f-581a-4e52-b25d-0f20b84d117e",
+    "IsVisible": true,
+    "Index": 8,
+    "NameAr": "تاريخ الرد النهائي",
+    "NameEn": "Final Reply Date",
+    "IsSeed": true
+  },
+  {
+    "Id": "91ef8e7a-cd60-4291-0ea9-8ebf3d925089",
+    "SettingFilterId": "0e59cf3f-581a-4e52-b25d-0f20b84d117e",
+    "IsVisible": true,
+    "Index": 9,
+    "NameAr": "الحالة",
+    "NameEn": "Status",
+    "IsSeed": true
+  },
+
+
+  {
+    "Id": "a1f3c8e2-1b7d-4a12-9c44-7e8b2a3d5f01",
+    "SettingFilterId": "5c2a9f14-7e6b-4c91-8d33-6e1a0f4b2c88",
+    "IsVisible": true,
+    "Index": 1,
+    "NameAr": "رقم المعاملة",
+    "NameEn": "Transaction Number",
+    "IsSeed": true
+  },
+  {
+    "Id": "b2d4a9f1-2c8e-4b23-8d55-6f9c1e4a7b02",
+    "SettingFilterId": "5c2a9f14-7e6b-4c91-8d33-6e1a0f4b2c88",
+    "IsVisible": true,
+    "Index": 2,
+    "NameAr": "رقم الدراسة",
+    "NameEn": "Study Number",
+    "IsSeed": true
+  },
+  {
+    "Id": "c3e5b1a7-3d9f-4c34-9e66-5a8d2f6c1b03",
+    "SettingFilterId": "5c2a9f14-7e6b-4c91-8d33-6e1a0f4b2c88",
+    "IsVisible": true,
+    "Index": 3,
+    "NameAr": "عنوان المشروع",
+    "NameEn": "Project Title",
+    "IsSeed": true
+  },
+  {
+    "Id": "d4f6c2b8-4e0a-4d45-8f77-4b9e3a7d2c04",
+    "SettingFilterId": "5c2a9f14-7e6b-4c91-8d33-6e1a0f4b2c88",
+    "IsVisible": true,
+    "Index": 4,
+    "NameAr": "نوع الدراسة",
+    "NameEn": "Study Type",
+    "IsSeed": true
+  },
+  {
+    "Id": "e5a7d3c9-5f1b-4e56-9a88-3c0f4b8e1d05",
+    "SettingFilterId": "5c2a9f14-7e6b-4c91-8d33-6e1a0f4b2c88",
+    "IsVisible": true,
+    "Index": 5,
+    "NameAr": "فريق العمل",
+    "NameEn": "Project Team",
+    "IsSeed": true
+
+  },
+  {
+    "Id": "f6b8e4d0-6a2c-4f67-8b99-2d1a5c9f4e06",
+    "SettingFilterId": "5c2a9f14-7e6b-4c91-8d33-6e1a0f4b2c88",
+    "IsVisible": true,
+    "Index": 6,
+    "NameAr": "تاريخ المشروع",
+    "NameEn": "Project Date",
+    "IsSeed": true
+  },
+  {
+    "Id": "a7c9f5e1-7b3d-4068-9caa-1e2b6d0a5f07",
+    "SettingFilterId": "5c2a9f14-7e6b-4c91-8d33-6e1a0f4b2c88",
+    "IsVisible": true,
+    "Index": 7,
+    "NameAr": "حالة الدراسة",
+    "NameEn": "Study Status",
+    "IsSeed": true
+  },
+  {
+    "Id": "b8d0a6f2-8c4e-4179-8dbb-0f3c7e1b6a08",
+    "SettingFilterId": "5c2a9f14-7e6b-4c91-8d33-6e1a0f4b2c88",
+    "IsVisible": true,
+    "Index": 8,
+    "NameAr": "جهة الدراسة",
+    "NameEn": "Study Authority",
+    "IsSeed": true
+  },
+  {
+    "Id": "11938b22-7488-46ae-ab8c-c1675d994dea",
+    "SettingFilterId": "5c2a9f14-7e6b-4c91-8d33-6e1a0f4b2c88",
+    "IsVisible": true,
+    "Index": 9,
+    "NameAr": "درجة السرية",
+    "NameEn": "Confidentiality Level",
+    "IsSeed": true
+  },
+  {
+    "Id": "c9e1b7a3-9d5f-428a-9ecc-9a4d8f2c7e09",
+    "SettingFilterId": "4e8b9a2f-1c3d-4b7e-9a6f-2d5c8e1b7a3f",
+    "IsVisible": true,
+    "Index": 1,
+    "NameAr": "رقم المهمة",
+    "NameEn": "Task number",
+    "IsSeed": true
+  },
+  {
+    "Id": "5a7c1d2e-9b4f-4f8a-6e3b-dc9a5f2e7b2f",
+    "SettingFilterId": "4e8b9a2f-1c3d-4b7e-9a6f-2d5c8e1b7a3f",
+    "IsVisible": true,
+    "Index": 2,
+    "NameAr": "عنوان المهمة",
+    "NameEn": "Task title",
+    "IsSeed": true
+  },
+  {
+    "Id": "5a7c1d2e-9b4f-4f8a-6e3b-dc9a5f2e7b3f",
+    "SettingFilterId": "4e8b9a2f-1c3d-4b7e-9a6f-2d5c8e1b7a3f",
+    "IsVisible": true,
+    "Index": 3,
+    "NameAr": "المسند اليه",
+    "NameEn": "Assign For",
+    "IsSeed": true
+  },
+  {
+    "Id": "5a7c1d2e-9b4f-4f8a-6e3b-dc9a5f2e7b4f",
+    "SettingFilterId": "4e8b9a2f-1c3d-4b7e-9a6f-2d5c8e1b7a3f",
+    "IsVisible": true,
+    "Index": 4,
+    "NameAr": "نوع المهمة",
+    "NameEn": "Task type",
+    "IsSeed": true
+  },
+  {
+    "Id": "5a7c1d2e-9b4f-4f8a-6e3b-dc9a5f2e7b5f",
+    "SettingFilterId": "4e8b9a2f-1c3d-4b7e-9a6f-2d5c8e1b7a3f",
+    "IsVisible": true,
+    "Index": 5,
+    "NameAr": "وزن المهمة",
+    "NameEn": "Task weight",
+    "IsSeed": true
+  },
+  {
+    "Id": "5a7c1d2e-9b4f-4f8a-6e3b-dc9a5f2e7b6f",
+    "SettingFilterId": "4e8b9a2f-1c3d-4b7e-9a6f-2d5c8e1b7a3f",
+    "IsVisible": true,
+    "Index": 6,
+    "NameAr": "تاريخ الاحالة",
+    "NameEn": "Date of referral",
+    "IsSeed": true
+  },
+  {
+    "Id": "5a7c1d2e-9b4f-4f8a-6e3b-dc9a5f2e7b7f",
+    "SettingFilterId": "4e8b9a2f-1c3d-4b7e-9a6f-2d5c8e1b7a3f",
+    "IsVisible": true,
+    "Index": 7,
+    "NameAr": "تاريخ الاستحقاق",
+    "NameEn": "Deliever date",
+    "IsSeed": true
+  },
+  {
+    "Id": "5a7c1d2e-9b4f-4f8a-6e3b-dc9a5f2e7b8f",
+    "SettingFilterId": "4e8b9a2f-1c3d-4b7e-9a6f-2d5c8e1b7a3f",
+    "IsVisible": true,
+    "Index": 8,
+    "NameAr": "حالة المهمة",
+    "NameEn": "Task status",
+    "IsSeed": true
+  },
+
+  {
+    "Id": "7ef3d3ee-bfde-4ed7-a019-7526aeed0b66",
+    "SettingFilterId": "4e8b9a2f-1c3d-4b7e-9a6f-2d5c8e1b7a4f",
+    "IsVisible": true,
+    "Index": 1,
+    "NameAr": "رقم المهمة",
+    "NameEn": "Task number",
+    "IsSeed": true
+  },
+  {
+    "Id": "ee5a9e65-7d43-4e67-8fa9-14d31c1bc8d7",
+    "SettingFilterId": "4e8b9a2f-1c3d-4b7e-9a6f-2d5c8e1b7a4f",
+    "IsVisible": true,
+    "Index": 2,
+    "NameAr": "عنوان المهمة",
+    "NameEn": "Task title",
+    "IsSeed": true
+  },
+  {
+    "Id": "dde9e654-6cad-4f78-ad6a-b198c101d93d",
+    "SettingFilterId": "4e8b9a2f-1c3d-4b7e-9a6f-2d5c8e1b7a4f",
+    "IsVisible": true,
+    "Index": 3,
+    "NameAr": "المسند اليه",
+    "NameEn": "Assign For",
+    "IsSeed": true
+  },
+  {
+    "Id": "ace5e6d6-9f1d-45bd-a931-4ef545767757",
+    "SettingFilterId": "4e8b9a2f-1c3d-4b7e-9a6f-2d5c8e1b7a4f",
+    "IsVisible": true,
+    "Index": 4,
+    "NameAr": "نوع المهمة",
+    "NameEn": "Task type",
+    "IsSeed": true
+  },
+  {
+    "Id": "b03c2167-daf5-4c41-9c86-5eee74ca5769",
+    "SettingFilterId": "4e8b9a2f-1c3d-4b7e-9a6f-2d5c8e1b7a4f",
+    "IsVisible": true,
+    "Index": 5,
+    "NameAr": "وزن المهمة",
+    "NameEn": "Task weight",
+    "IsSeed": true
+  },
+  {
+    "Id": "9c5de0dd-74f4-4eb8-81c4-a8d9e9747285",
+    "SettingFilterId": "4e8b9a2f-1c3d-4b7e-9a6f-2d5c8e1b7a4f",
+    "IsVisible": true,
+    "Index": 6,
+    "NameAr": "تاريخ الاحالة",
+    "NameEn": "Date of referral",
+    "IsSeed": true
+  },
+  {
+    "Id": "021c2b2b-21ad-4044-a425-6290fdc0fa2a",
+    "SettingFilterId": "4e8b9a2f-1c3d-4b7e-9a6f-2d5c8e1b7a4f",
+    "IsVisible": true,
+    "Index": 7,
+    "NameAr": "تاريخ الرد النهائي",
+    "NameEn": "Final date",
+    "IsSeed": true
+  },
+  {
+    "Id": "75796900-d99a-4c6f-bb25-78dcb5f7c93d",
+    "SettingFilterId": "4e8b9a2f-1c3d-4b7e-9a6f-2d5c8e1b7a4f",
+    "IsVisible": true,
+    "Index": 8,
+    "NameAr": "حالة المهمة",
+    "NameEn": "Task Status",
+    "IsSeed": true
+  },
+  {
+    "Id": "ce1b2c57-4fdc-436c-90f6-cbdf7384a5a2",
+    "SettingFilterId": "4e8b9a2f-1c3d-4b7e-9a6f-2d5c8e1b7a5f",
+    "IsVisible": true,
+    "Index": 1,
+    "NameAr": "رقم المهمة",
+    "NameEn": "Task number",
+    "IsSeed": true
+  },
+  {
+    "Id": "191aa5dc-ce46-46da-ba0d-b49f703e5e47",
+    "SettingFilterId": "4e8b9a2f-1c3d-4b7e-9a6f-2d5c8e1b7a5f",
+    "IsVisible": true,
+    "Index": 2,
+    "NameAr": "عنوان المهمة",
+    "NameEn": "Task title",
+    "IsSeed": true
+  },
+  {
+    "Id": "55bf47e6-da08-4c6b-b71f-4e4fc7fa22dc",
+    "SettingFilterId": "4e8b9a2f-1c3d-4b7e-9a6f-2d5c8e1b7a5f",
+    "IsVisible": true,
+    "Index": 3,
+    "NameAr": "المسند اليه",
+    "NameEn": "Assign For",
+    "IsSeed": true
+  },
+  {
+    "Id": "078decfe-56a2-4462-bc62-32c6f17122ac",
+    "SettingFilterId": "4e8b9a2f-1c3d-4b7e-9a6f-2d5c8e1b7a5f",
+    "IsVisible": true,
+    "Index": 4,
+    "NameAr": "نوع المهمة",
+    "NameEn": "Task type",
+    "IsSeed": true
+  },
+  {
+    "Id": "1038af17-a85e-46e9-885c-71bbca925b55",
+    "SettingFilterId": "4e8b9a2f-1c3d-4b7e-9a6f-2d5c8e1b7a5f",
+    "IsVisible": true,
+    "Index": 5,
+    "NameAr": "وزن المهمة",
+    "NameEn": "Task weight",
+    "IsSeed": true
+  },
+  {
+    "Id": "daffeabb-d20e-461e-880d-437a63ed0a20",
+    "SettingFilterId": "4e8b9a2f-1c3d-4b7e-9a6f-2d5c8e1b7a5f",
+    "IsVisible": true,
+    "Index": 6,
+    "NameAr": "تاريخ الاحالة",
+    "NameEn": "Date of referral",
+    "IsSeed": true
+  },
+  {
+    "Id": "cc71118f-a7c9-4c98-b83b-3552c144c411",
+    "SettingFilterId": "4e8b9a2f-1c3d-4b7e-9a6f-2d5c8e1b7a5f",
+    "IsVisible": true,
+    "Index": 7,
+    "NameAr": "تاريخ الرد النهائي",
+    "NameEn": "Final response date",
+    "IsSeed": true
+  },
+  {
+    "Id": "bfb8a162-eb7e-441c-b0dc-2a74cccc1262",
+    "SettingFilterId": "4e8b9a2f-1c3d-4b7e-9a6f-2d5c8e1b7a5f",
+    "IsVisible": true,
+    "Index": 8,
+    "NameAr": "حالة المهمة",
+    "NameEn": "Task Status",
+    "IsSeed": true
+  },
+  {
+    "Id": "a3e91b24-1c7d-4e88-9b6f-102938475610",
+    "SettingFilterId": "9f2c4a18-6d3b-4f91-8a7e-3c5d2b1e4a90",
+    "IsVisible": true,
+    "Index": 1,
+    "NameAr": "عنوان الإشعار",
+    "NameEn": "Notification Title",
+    "IsSeed": true
+  },
+  {
+    "Id": "b4f0c2d1-2a8e-4c19-8e73-564738291011",
+    "SettingFilterId": "9f2c4a18-6d3b-4f91-8a7e-3c5d2b1e4a90",
+    "IsVisible": true,
+    "Index": 2,
+    "NameAr": "نص الإشعار",
+    "NameEn": "Notification Body",
+    "IsSeed": true
+  },
+  {
+    "Id": "c5d6a1f3-3b9c-4d2e-9a14-918273645012",
+    "SettingFilterId": "9f2c4a18-6d3b-4f91-8a7e-3c5d2b1e4a90",
+    "IsVisible": true,
+    "Index": 3,
+    "NameAr": "المستلم الافتراضي",
+    "NameEn": "Default Receiver",
+    "IsSeed": true
+  },
+  {
+    "Id": "d7e8b9a0-4c1d-4e33-8f25-019283746513",
+    "SettingFilterId": "9f2c4a18-6d3b-4f91-8a7e-3c5d2b1e4a90",
+    "IsVisible": true,
+    "Index": 4,
+    "NameAr": "المستلم المخصص",
+    "NameEn": "Custom Receiver",
+    "IsSeed": true
+  },
+  {
+    "Id": "e0f1a2b3-5d2e-4f44-9a36-564738291514",
+    "SettingFilterId": "9f2c4a18-6d3b-4f91-8a7e-3c5d2b1e4a90",
+    "IsVisible": true,
+    "Index": 5,
+    "NameAr": "وسائل الإرسال",
+    "NameEn": "Delivery Channels",
+    "IsSeed": true
+  },
+  {
+    "Id": "f1234567-6e3f-4a55-8b47-918273645615",
+    "SettingFilterId": "9f2c4a18-6d3b-4f91-8a7e-3c5d2b1e4a90",
+    "IsVisible": true,
+    "Index": 6,
+    "NameAr": "الحالة",
+    "NameEn": "Status",
+    "IsSeed": true
+  },
+  {
+    "Id": "1a2b3c4d-1010-4a11-8b21-123456789001",
+    "SettingFilterId": "6b8f2d91-3c5a-4e72-9a14-8d2c5f7e1b30",
+    "IsVisible": true,
+    "Index": 1,
+    "NameAr": "عنوان الإشعار",
+    "NameEn": "Notification Title",
+    "IsSeed": true
+  },
+  {
+    "Id": "2b3c4d5e-2020-4b22-9c32-123456789002",
+    "SettingFilterId": "6b8f2d91-3c5a-4e72-9a14-8d2c5f7e1b30",
+    "IsVisible": true,
+    "Index": 2,
+    "NameAr": "المستلم المخصص",
+    "NameEn": "Custom Receiver",
+    "IsSeed": true
+  },
+  {
+    "Id": "3c4d5e6f-3030-4c33-8d43-123456789003",
+    "SettingFilterId": "6b8f2d91-3c5a-4e72-9a14-8d2c5f7e1b30",
+    "IsVisible": true,
+    "Index": 3,
+    "NameAr": "وقت الإرسال",
+    "NameEn": "Send Time",
+    "IsSeed": true
+  },
+  {
+    "Id": "4d5e6f7a-4040-4d44-9e54-123456789004",
+    "SettingFilterId": "6b8f2d91-3c5a-4e72-9a14-8d2c5f7e1b30",
+    "IsVisible": true,
+    "Index": 4,
+    "NameAr": "نمط الإرسال",
+    "NameEn": "Sending Pattern",
+    "IsSeed": true
+  },
+  {
+    "Id": "5e6f7a8b-5050-4e55-8f65-123456789005",
+    "SettingFilterId": "6b8f2d91-3c5a-4e72-9a14-8d2c5f7e1b30",
+    "IsVisible": true,
+    "Index": 5,
+    "NameAr": "موعد انتهاء التكرار",
+    "NameEn": "Recurrence End Date",
+    "IsSeed": true
+  },
+  {
+    "Id": "6f7a8b9c-6060-4f66-9a76-123456789006",
+    "SettingFilterId": "6b8f2d91-3c5a-4e72-9a14-8d2c5f7e1b30",
+    "IsVisible": true,
+    "Index": 6,
+    "NameAr": "وسائل الإرسال",
+    "NameEn": "Delivery Channels",
+    "IsSeed": true
+  },
+  {
+    "Id": "7a8b9c0d-7070-4a77-8b87-123456789007",
+    "SettingFilterId": "6b8f2d91-3c5a-4e72-9a14-8d2c5f7e1b30",
+    "IsVisible": true,
+    "Index": 7,
+    "NameAr": "الحالة",
+    "NameEn": "Status",
+    "IsSeed": true
+  },
+  {
+    "Id": "d4b7c1e2-9a31-4f5e-8b77-1c2d3e4f5001",
+    "SettingFilterId": "7f3a9c21-5d84-4b6e-9a72-2c1e8f4d3b90",
+    "IsVisible": true,
+    "Index": 1,
+    "NameAr": "رقم المعاملة",
+    "NameEn": "Transaction Number",
+    "IsSeed": true
+  },
+  {
+    "Id": "a1f2b3c4-d5e6-47a8-9b10-2c3d4e5f6002",
+    "SettingFilterId": "7f3a9c21-5d84-4b6e-9a72-2c1e8f4d3b90",
+    "IsVisible": true,
+    "Index": 2,
+    "NameAr": "غرض المعاملة",
+    "NameEn": "Transaction Subject",
+    "IsSeed": true
+  },
+  {
+    "Id": "b2c3d4e5-f6a7-48b9-8c11-3d4e5f6a7003",
+    "SettingFilterId": "7f3a9c21-5d84-4b6e-9a72-2c1e8f4d3b90",
+    "IsVisible": true,
+    "Index": 3,
+    "NameAr": "الجهة المرسلة",
+    "NameEn": "Sender Entity",
+    "IsSeed": true
+  },
+  {
+    "Id": "c3d4e5f6-a7b8-49c0-9d12-4e5f6a7b8004",
+    "SettingFilterId": "7f3a9c21-5d84-4b6e-9a72-2c1e8f4d3b90",
+    "IsVisible": true,
+    "Index": 4,
+    "NameAr": "تاريخ المعاملة",
+    "NameEn": "Transaction Date",
+    "IsSeed": true
+  },
+  {
+    "Id": "e4f5a6b7-c8d9-40e1-8f13-5f6a7b8c9005",
+    "SettingFilterId": "7f3a9c21-5d84-4b6e-9a72-2c1e8f4d3b90",
+    "IsVisible": true,
+    "Index": 5,
+    "NameAr": "الإجراء",
+    "NameEn": "Action",
+    "IsSeed": true
+  },
+  {
+    "Id": "f5a6b7c8-d9e0-41f2-9a14-6a7b8c9d0006",
+    "SettingFilterId": "7f3a9c21-5d84-4b6e-9a72-2c1e8f4d3b90",
+    "IsVisible": true,
+    "Index": 6,
+    "NameAr": "طبيعة المعاملة",
+    "NameEn": "Transaction Type",
+    "IsSeed": true
+  },
+  {
+    "Id": "a6b7c8d9-e0f1-42a3-8b15-7b8c9d0e1007",
+    "SettingFilterId": "7f3a9c21-5d84-4b6e-9a72-2c1e8f4d3b90",
+    "IsVisible": true,
+    "Index": 7,
+    "NameAr": "درجة السرية",
+    "NameEn": "Confidentiality Level",
+    "IsSeed": true
+  },
+  //{
+  //  "Id": "b7c8d9e0-f1a2-43b4-9c16-8c9d0e1f2008",
+  //  "SettingFilterId": "7f3a9c21-5d84-4b6e-9a72-2c1e8f4d3b90",
+  //  "IsVisible": true,
+  //  "Index": 8,
+  //  "NameAr": "المشفوعات",
+  //  "NameEn": "Attachments",
+  //  "IsSeed": true
+  //},
+  {
+    "Id": "c8d9e0f1-a2b3-44c5-8d17-9d0e1f2a3009",
+    "SettingFilterId": "7f3a9c21-5d84-4b6e-9a72-2c1e8f4d3b90",
+    "IsVisible": true,
+    "Index": 9,
+    "NameAr": "المسئول الحالي",
+    "NameEn": "Current Responsible",
+    "IsSeed": true
+  },
+  {
+    "Id": "d9e0f1a2-b3c4-45d6-9e18-0e1f2a3b4010",
+    "SettingFilterId": "7f3a9c21-5d84-4b6e-9a72-2c1e8f4d3b90",
+    "IsVisible": true,
+    "Index": 10,
+    "NameAr": "حالة المعاملة",
+    "NameEn": "Transaction Status",
+    "IsSeed": true
+  },
+  {
+    "Id": "b1f3d7a9-6c24-4e8f-9a31-2d5c7e0b1001",
+    "SettingFilterId": "a8d4c6f1-2b73-4e9a-8c15-5f2d7b0e3a44",
+    "IsVisible": true,
+    "Index": 1,
+    "NameAr": "رقم المعاملة",
+    "NameEn": "Transaction Number",
+    "IsSeed": true
+  },
+  {
+    "Id": "c2a6e8b1-7d35-4f90-8b42-3e6d8f1a2002",
+    "SettingFilterId": "a8d4c6f1-2b73-4e9a-8c15-5f2d7b0e3a44",
+    "IsVisible": true,
+    "Index": 2,
+    "NameAr": "غرض المعاملة",
+    "NameEn": "Transaction Subject",
+    "IsSeed": true
+  },
+  {
+    "Id": "d3b7f9c2-8e46-4a01-9c53-4f7e9a2b3003",
+    "SettingFilterId": "a8d4c6f1-2b73-4e9a-8c15-5f2d7b0e3a44",
+    "IsVisible": true,
+    "Index": 3,
+    "NameAr": "الجهة المرسلة",
+    "NameEn": "Sender Entity",
+    "IsSeed": true
+  },
+  {
+    "Id": "e4c8a1d3-9f57-4b12-8d64-5a8f0b3c4004",
+    "SettingFilterId": "a8d4c6f1-2b73-4e9a-8c15-5f2d7b0e3a44",
+    "IsVisible": true,
+    "Index": 4,
+    "NameAr": "تاريخ المعاملة",
+    "NameEn": "Transaction Date",
+    "IsSeed": true
+  },
+  {
+    "Id": "f5d9b2e4-0a68-4c23-9e75-6b9a1c4d5005",
+    "SettingFilterId": "a8d4c6f1-2b73-4e9a-8c15-5f2d7b0e3a44",
+    "IsVisible": true,
+    "Index": 5,
+    "NameAr": "الإجراء",
+    "NameEn": "Action",
+    "IsSeed": true
+  },
+  {
+    "Id": "a6e0c3f5-1b79-4d34-8f86-7c0b2d5e6006",
+    "SettingFilterId": "a8d4c6f1-2b73-4e9a-8c15-5f2d7b0e3a44",
+    "IsVisible": true,
+    "Index": 6,
+    "NameAr": "طبيعة المعاملة",
+    "NameEn": "Transaction Type",
+    "IsSeed": true
+  },
+  {
+    "Id": "b7f1d4a6-2c8a-4e45-9a97-8d1c3e6f7007",
+    "SettingFilterId": "a8d4c6f1-2b73-4e9a-8c15-5f2d7b0e3a44",
+    "IsVisible": true,
+    "Index": 7,
+    "NameAr": "درجة السرية",
+    "NameEn": "Confidentiality Level",
+    "IsSeed": true
+  },
+  {
+    "Id": "c8a2e5b7-3d9b-4f56-8ba8-9e2d4f7a8008",
+    "SettingFilterId": "a8d4c6f1-2b73-4e9a-8c15-5f2d7b0e3a44",
+    "IsVisible": true,
+    "Index": 8,
+    "NameAr": "المشفوعات",
+    "NameEn": "Attachments",
+    "IsSeed": true
+  },
+  {
+    "Id": "d9b3f6c8-4eac-4067-9cb9-0f3e5a8b9009",
+    "SettingFilterId": "a8d4c6f1-2b73-4e9a-8c15-5f2d7b0e3a44",
+    "IsVisible": true,
+    "Index": 9,
+    "NameAr": "المسئول الحالي",
+    "NameEn": "Current Responsible",
+    "IsSeed": true
+  },
+  {
+    "Id": "e0c4a7d9-5fbd-4178-8dca-1a4f6b9c1010",
+    "SettingFilterId": "a8d4c6f1-2b73-4e9a-8c15-5f2d7b0e3a44",
+    "IsVisible": true,
+    "Index": 10,
+    "NameAr": "حالة المعاملة",
+    "NameEn": "Transaction Status",
+    "IsSeed": true
+  },
+  {
+    "Id": "a4d2c6f9-1b73-4e8a-9c21-5f7d0b3e1001",
+    "SettingFilterId": "c1e9f4a7-8b32-4d6c-9a15-2f7e0b3d6c88",
+    "IsVisible": true,
+    "Index": 1,
+    "NameAr": "رقم المعاملة",
+    "NameEn": "Transaction Number",
+    "IsSeed": true
+  },
+  {
+    "Id": "b5e3d7a1-2c84-4f9b-8d32-6a8e1c4f2002",
+    "SettingFilterId": "c1e9f4a7-8b32-4d6c-9a15-2f7e0b3d6c88",
+    "IsVisible": true,
+    "Index": 2,
+    "NameAr": "غرض المعاملة",
+    "NameEn": "Transaction Subject",
+    "IsSeed": true
+  },
+  {
+    "Id": "c6f4e8b2-3d95-4a0c-9e43-7b9f2d5a3003",
+    "SettingFilterId": "c1e9f4a7-8b32-4d6c-9a15-2f7e0b3d6c88",
+    "IsVisible": true,
+    "Index": 3,
+    "NameAr": "الجهة المرسلة",
+    "NameEn": "Sender Entity",
+    "IsSeed": true
+  },
+  {
+    "Id": "d7a5f9c3-4ea6-4b1d-8f54-8c0a3e6b4004",
+    "SettingFilterId": "c1e9f4a7-8b32-4d6c-9a15-2f7e0b3d6c88",
+    "IsVisible": true,
+    "Index": 4,
+    "NameAr": "تاريخ المعاملة",
+    "NameEn": "Transaction Date",
+    "IsSeed": true
+  },
+  {
+    "Id": "e8b6a1d4-5fb7-4c2e-9a65-9d1b4f7c5005",
+    "SettingFilterId": "c1e9f4a7-8b32-4d6c-9a15-2f7e0b3d6c88",
+    "IsVisible": true,
+    "Index": 5,
+    "NameAr": "الإجراء",
+    "NameEn": "Action",
+    "IsSeed": true
+  },
+  {
+    "Id": "f9c7b2e5-6ac8-4d3f-8b76-0e2c5a8d6006",
+    "SettingFilterId": "c1e9f4a7-8b32-4d6c-9a15-2f7e0b3d6c88",
+    "IsVisible": true,
+    "Index": 6,
+    "NameAr": "طبيعة المعاملة",
+    "NameEn": "Transaction Type",
+    "IsSeed": true
+  },
+  {
+    "Id": "a0d8c3f6-7bd9-4e40-9c87-1f3d6b9e7007",
+    "SettingFilterId": "c1e9f4a7-8b32-4d6c-9a15-2f7e0b3d6c88",
+    "IsVisible": true,
+    "Index": 7,
+    "NameAr": "درجة السرية",
+    "NameEn": "Confidentiality Level",
+    "IsSeed": true
+  },
+  {
+    "Id": "b1e9d4a7-8cea-4f51-8d98-2a4e7c0f8008",
+    "SettingFilterId": "c1e9f4a7-8b32-4d6c-9a15-2f7e0b3d6c88",
+    "IsVisible": true,
+    "Index": 8,
+    "NameAr": "المشفوعات",
+    "NameEn": "Attachments",
+    "IsSeed": true
+  },
+  {
+    "Id": "c2f0e5b8-9dfb-4062-9ea9-3b5f8d1a9009",
+    "SettingFilterId": "c1e9f4a7-8b32-4d6c-9a15-2f7e0b3d6c88",
+    "IsVisible": true,
+    "Index": 9,
+    "NameAr": "المسئول الحالي",
+    "NameEn": "Current Responsible",
+    "IsSeed": true
+  },
+  {
+    "Id": "d3a1f6c9-a0ac-4173-8fba-4c6a9e2b1010",
+    "SettingFilterId": "c1e9f4a7-8b32-4d6c-9a15-2f7e0b3d6c88",
+    "IsVisible": true,
+    "Index": 10,
+    "NameAr": "حالة المعاملة",
+    "NameEn": "Transaction Status",
+    "IsSeed": true
+  },
+  {
+    "Id": "a1b2c3d4-1001-4a11-8b21-123456780001",
+    "SettingFilterId": "f2b7a6c1-8d34-4e91-9a52-1c7d5e8f3001",
+    "IsVisible": true,
+    "Index": 1,
+    "NameAr": "رقم القضية / الطلب",
+    "NameEn": "Case / Request Number",
+    "IsSeed": true
+  },
+  {
+    "Id": "a1b2c3d4-1002-4a11-8b21-123456780002",
+    "SettingFilterId": "f2b7a6c1-8d34-4e91-9a52-1c7d5e8f3001",
+    "IsVisible": true,
+    "Index": 2,
+    "NameAr": "عنوان القضية",
+    "NameEn": "Case Title",
+    "IsSeed": true
+  },
+  {
+    "Id": "a1b2c3d4-1003-4a11-8b21-123456780003",
+    "SettingFilterId": "f2b7a6c1-8d34-4e91-9a52-1c7d5e8f3001",
+    "IsVisible": true,
+    "Index": 3,
+    "NameAr": "صفة الديوان",
+    "NameEn": "Diwan Role",
+    "IsSeed": true
+  },
+  {
+    "Id": "a1b2c3d4-1004-4a11-8b21-123456780004",
+    "SettingFilterId": "f2b7a6c1-8d34-4e91-9a52-1c7d5e8f3001",
+    "IsVisible": true,
+    "Index": 4,
+    "NameAr": "حالة القضية",
+    "NameEn": "Case Status",
+    "IsSeed": true
+  },
+  {
+    "Id": "a1b2c3d4-1005-4a11-8b21-123456780005",
+    "SettingFilterId": "f2b7a6c1-8d34-4e91-9a52-1c7d5e8f3001",
+    "IsVisible": true,
+    "Index": 5,
+    "NameAr": "مرحلة الترافع / التنفيذ",
+    "NameEn": "Litigation / Execution Stage",
+    "IsSeed": true
+  },
+  {
+    "Id": "a1b2c3d4-1006-4a11-8b21-123456780006",
+    "SettingFilterId": "f2b7a6c1-8d34-4e91-9a52-1c7d5e8f3001",
+    "IsVisible": true,
+    "Index": 6,
+    "NameAr": "حالة الترافع",
+    "NameEn": "Litigation Status",
+    "IsSeed": true
+  },
+  {
+    "Id": "a1b2c3d4-1007-4a11-8b21-123456780007",
+    "SettingFilterId": "f2b7a6c1-8d34-4e91-9a52-1c7d5e8f3001",
+    "IsVisible": true,
+    "Index": 7,
+    "NameAr": "حالة التنفيذ",
+    "NameEn": "Execution Status",
+    "IsSeed": true
+  },
+  {
+    "Id": "a1b2c3d4-1008-4a11-8b21-123456780008",
+    "SettingFilterId": "f2b7a6c1-8d34-4e91-9a52-1c7d5e8f3001",
+    "IsVisible": true,
+    "Index": 8,
+    "NameAr": "المدد النظامية",
+    "NameEn": "Legal Deadlines",
+    "IsSeed": true
+  },
+  {
+    "Id": "a1b2c3d4-1009-4a11-8b21-123456780009",
+    "SettingFilterId": "f2b7a6c1-8d34-4e91-9a52-1c7d5e8f3001",
+    "IsVisible": true,
+    "Index": 9,
+    "NameAr": "تاريخ الجلسة القادمة",
+    "NameEn": "Next Hearing Date",
+    "IsSeed": true
+  },
+  {
+    "Id": "a1b2c3d4-1010-4a11-8b21-123456780010",
+    "SettingFilterId": "f2b7a6c1-8d34-4e91-9a52-1c7d5e8f3001",
+    "IsVisible": true,
+    "Index": 10,
+    "NameAr": "نوع الدعوى",
+    "NameEn": "Case Type",
+    "IsSeed": true
+  },
+  {
+    "Id": "a1b2c3d4-1011-4a11-8b21-123456780011",
+    "SettingFilterId": "f2b7a6c1-8d34-4e91-9a52-1c7d5e8f3001",
+    "IsVisible": true,
+    "Index": 11,
+    "NameAr": "نتيجة القضية",
+    "NameEn": "Case Result",
+    "IsSeed": true
+  },
+  {
+    "Id": "a1b2c3d4-1012-4a11-8b21-123456780012",
+    "SettingFilterId": "f2b7a6c1-8d34-4e91-9a52-1c7d5e8f3001",
+    "IsVisible": true,
+    "Index": 12,
+    "NameAr": "فريق العمل",
+    "NameEn": "Work Team",
+    "IsSeed": true
+  },
+
+  {
+    "Id": "a1b2c3d4-1014-4a11-8b21-123456780014",
+    "SettingFilterId": "f2b7a6c1-8d34-4e91-9a52-1c7d5e8f3001",
+    "IsVisible": true,
+    "Index": 13,
+    "NameAr": "المسئول الحالي",
+    "NameEn": "Current Responsible",
+    "IsSeed": true
+  },
+  {
+    "Id": "a1b2c3d4-1015-4a11-8b21-123456780015",
+    "SettingFilterId": "f2b7a6c1-8d34-4e91-9a52-1c7d5e8f3001",
+    "IsVisible": true,
+    "Index": 14,
+    "NameAr": "الحالة النسبية",
+    "NameEn": "Relative Status",
+    "IsSeed": true
+  },
+  {
+    "Id": "73268ba4-fa56-44fb-b7e6-4764eca751a2",
+    "SettingFilterId": "f2b7a6c1-8d34-4e91-9a52-1c7d5e8f3001",
+    "IsVisible": true,
+    "Index": 15,
+    "NameAr": "عام الدعوي هجري",
+    "NameEn": "The Year of the Case Hijri",
+    "IsSeed": true
+  },
+  {
+    "Id": "125a6391-d586-4bc0-b18d-952d60ee6f87",
+    "SettingFilterId": "f2b7a6c1-8d34-4e91-9a52-1c7d5e8f3001",
+    "IsVisible": true,
+    "Index": 16,
+    "NameAr": "عام الدعوي الميلادي ",
+    "NameEn": "The Year of case ",
+    "IsSeed": true
+  },
+  {
+    "Id": "bfb2b355-53f5-4e05-bacd-021be085a640",
+    "SettingFilterId": "f2b7a6c1-8d34-4e91-9a52-1c7d5e8f3001",
+    "IsVisible": true,
+    "Index": 17,
+    "NameAr": "عام الاعتراض",
+    "NameEn": "The Year Of Rejected",
+    "IsSeed": true
+  },
+  {
+    "Id": "45dfc8ae-dc74-498e-8325-82cdbe277d8f",
+    "SettingFilterId": "f2b7a6c1-8d34-4e91-9a52-1c7d5e8f3001",
+    "IsVisible": true,
+    "Index": 18,
+    "NameAr": "المحكمة او اللجنة ناظرة الدعوي",
+    "NameEn": "The Court or Committee hearing the case",
+    "IsSeed": true
+  },
+  {
+    "Id": "dc97a36a-27c9-445b-b095-20ae1b95bcb5",
+    "SettingFilterId": "f2b7a6c1-8d34-4e91-9a52-1c7d5e8f3001",
+    "IsVisible": true,
+    "Index": 19,
+    "NameAr": "المدعى عليه",
+    "NameEn": "The Defendant",
+    "IsSeed": true
+  },
+  {
+    "Id": "13ef85f3-c53d-4ceb-8b26-dced7f1d9c10",
+    "SettingFilterId": "f2b7a6c1-8d34-4e91-9a52-1c7d5e8f3001",
+    "IsVisible": true,
+    "Index": 20,
+    "NameAr": "رقم الاستئناف",
+    "NameEn": "Review Number of the Appeal",
+    "IsSeed": true
+  },
+  {
+    "Id": "b34b0982-ef3d-4b49-93bf-086896651c72",
+    "SettingFilterId": "f2b7a6c1-8d34-4e91-9a52-1c7d5e8f3001",
+    "IsVisible": true,
+    "Index": 21,
+    "NameAr": "مختصر منطوق الحكم",
+    "NameEn": "Summary of the Judgment",
+    "IsSeed": true
+  },
+  {
+    "Id": "99f95323-0ecd-492a-a4de-e1649677b2b3",
+    "SettingFilterId": "f2b7a6c1-8d34-4e91-9a52-1c7d5e8f3001",
+    "IsVisible": true,
+    "Index": 22,
+    "NameAr": "تصنيف الدعوي",
+    "NameEn": "Case Category",
+    "IsSeed": true
+  },
+  {
+    "Id": "678bc841-9fcd-41ec-ba88-bf0e7e0f46e4",
+    "SettingFilterId": "f2b7a6c1-8d34-4e91-9a52-1c7d5e8f3001",
+    "IsVisible": true,
+    "Index": 23,
+    "NameAr": "منطوق الحكم",
+    "NameEn": "Spoken Judgment",
+    "IsSeed": true
+  },
+  {
+    "Id": "8d5bf29a-73b3-43cd-896e-8bc10edf5cd1",
+    "SettingFilterId": "f2b7a6c1-8d34-4e91-9a52-1c7d5e8f3001",
+    "IsVisible": true,
+    "Index": 24,
+    "NameAr": "تاريخ الحكم",
+    "NameEn": "Judgment Date",
+    "IsSeed": true
+  },
+  {
+    "Id": "b20df2cc-f573-43bf-b0ce-db0dc6e0af19",
+    "SettingFilterId": "f2b7a6c1-8d34-4e91-9a52-1c7d5e8f3001",
+    "IsVisible": true,
+    "Index": 25,
+    "NameAr": "رقم الاعتراض",
+    "NameEn": "Appeal Number",
+    "IsSeed": true
+  },
+
+  {
+    "Id": "a1b2c3d4-1026-4a11-8b21-123456780026",
+    "SettingFilterId": "f2b7a6c1-8d34-4e91-9a52-1c7d5e8f3001",
+    "IsVisible": true,
+    "Index": 26,
+    "NameAr": "تاريخ قيد الدعوى",
+    "NameEn": "Case Registration Date",
+    "IsSeed": true
+  },
+  {
+    "Id": "a1b2c3d4-1027-4a11-8b21-123456780027",
+    "SettingFilterId": "f2b7a6c1-8d34-4e91-9a52-1c7d5e8f3001",
+    "IsVisible": true,
+    "Index": 27,
+    "NameAr": "الحكم / مبلغ المطالبة",
+    "NameEn": "Judgment / Claim Amount",
+    "IsSeed": true
+  },
+  {
+    "Id": "a1b2c3d4-1028-4a11-8b21-123456780028",
+    "SettingFilterId": "f2b7a6c1-8d34-4e91-9a52-1c7d5e8f3001",
+    "IsVisible": true,
+    "Index": 28,
+    "NameAr": "ملخص موضوع الدعوى",
+    "NameEn": "Case Subject Summary",
+    "IsSeed": true
+  },
+  {
+    "Id": "c1000001-1111-4a11-8b21-123456780001",
+    "SettingFilterId": "b6a2d8f4-5c91-4e32-9a77-3e1d6b9f2001",
+    "IsVisible": true,
+    "Index": 1,
+    "NameAr": "رقم القضية / الطلب",
+    "NameEn": "Case / Request Number",
+    "IsSeed": true
+  },
+  {
+    "Id": "c1000002-1111-4a11-8b21-123456780002",
+    "SettingFilterId": "b6a2d8f4-5c91-4e32-9a77-3e1d6b9f2001",
+    "IsVisible": true,
+    "Index": 2,
+    "NameAr": "ملخص موضوع الدعوى",
+    "NameEn": "Case Subject Summary",
+    "IsSeed": true
+  },
+  {
+    "Id": "c1000003-1111-4a11-8b21-123456780003",
+    "SettingFilterId": "b6a2d8f4-5c91-4e32-9a77-3e1d6b9f2001",
+    "IsVisible": true,
+    "Index": 3,
+    "NameAr": "صفة الديوان",
+    "NameEn": "Diwan Role",
+    "IsSeed": true
+  },
+  {
+    "Id": "c1000004-1111-4a11-8b21-123456780004",
+    "SettingFilterId": "b6a2d8f4-5c91-4e32-9a77-3e1d6b9f2001",
+    "IsVisible": true,
+    "Index": 4,
+    "NameAr": "حالة القضية",
+    "NameEn": "Case Status",
+    "IsSeed": true
+  },
+  {
+    "Id": "c1000005-1111-4a11-8b21-123456780005",
+    "SettingFilterId": "b6a2d8f4-5c91-4e32-9a77-3e1d6b9f2001",
+    "IsVisible": true,
+    "Index": 5,
+    "NameAr": "مرحلة الترافع / التنفيذ",
+    "NameEn": "Litigation / Execution Stage",
+    "IsSeed": true
+  },
+  {
+    "Id": "c1000006-1111-4a11-8b21-123456780006",
+    "SettingFilterId": "b6a2d8f4-5c91-4e32-9a77-3e1d6b9f2001",
+    "IsVisible": true,
+    "Index": 6,
+    "NameAr": "حالة الترافع",
+    "NameEn": "Litigation Status",
+    "IsSeed": true
+  },
+  {
+    "Id": "c1000007-1111-4a11-8b21-123456780007",
+    "SettingFilterId": "b6a2d8f4-5c91-4e32-9a77-3e1d6b9f2001",
+    "IsVisible": true,
+    "Index": 7,
+    "NameAr": "حالة التنفيذ",
+    "NameEn": "Execution Status",
+    "IsSeed": true
+  },
+  {
+    "Id": "c1000008-1111-4a11-8b21-123456780008",
+    "SettingFilterId": "b6a2d8f4-5c91-4e32-9a77-3e1d6b9f2001",
+    "IsVisible": true,
+    "Index": 8,
+    "NameAr": "المدد النظامية",
+    "NameEn": "Legal Deadlines",
+    "IsSeed": true
+  },
+  {
+    "Id": "c1000009-1111-4a11-8b21-123456780009",
+    "SettingFilterId": "b6a2d8f4-5c91-4e32-9a77-3e1d6b9f2001",
+    "IsVisible": true,
+    "Index": 9,
+    "NameAr": "تاريخ الجلسة القادمة",
+    "NameEn": "Next Hearing Date",
+    "IsSeed": true
+  },
+  {
+    "Id": "c1000010-1111-4a11-8b21-123456780010",
+    "SettingFilterId": "b6a2d8f4-5c91-4e32-9a77-3e1d6b9f2001",
+    "IsVisible": true,
+    "Index": 10,
+    "NameAr": "نوع الدعوى",
+    "NameEn": "Case Type",
+    "IsSeed": true
+  },
+  {
+    "Id": "c1000011-1111-4a11-8b21-123456780011",
+    "SettingFilterId": "b6a2d8f4-5c91-4e32-9a77-3e1d6b9f2001",
+    "IsVisible": true,
+    "Index": 11,
+    "NameAr": "المدعي",
+    "NameEn": "Plaintiff",
+    "IsSeed": true
+  },
+  //{
+  //  "Id": "c1000013-1111-4a11-8b21-123456780013",
+  //  "SettingFilterId": "b6a2d8f4-5c91-4e32-9a77-3e1d6b9f2001",
+  //  "IsVisible": true,
+  //  "Index": 13,
+  //  "NameAr": "جهة التقاضي المحكمة / اللجنة ناظرة الدعوى",
+  //  "NameEn": "Litigation Authority",
+  //  "IsSeed": true
+  //},
+  {
+    "Id": "c1000019-1111-4a11-8b21-123456780019",
+    "SettingFilterId": "b6a2d8f4-5c91-4e32-9a77-3e1d6b9f2001",
+    "IsVisible": true,
+    "Index": 14,
+    "NameAr": "الحكم / مبلغ المطالبة",
+    "NameEn": "Judgment / Claim Amount",
+    "IsSeed": true
+  },
+
+
+  //{
+  //  "Id": "c1000023-1111-4a11-8b21-123456780023",
+  //  "SettingFilterId": "b6a2d8f4-5c91-4e32-9a77-3e1d6b9f2001",
+  //  "IsVisible": true,
+  //  "Index": 15,
+  //  "NameAr": "مختصر منطوق الحكم",
+  //  "NameEn": "Judgment Summary",
+  //  "IsSeed": true
+  //},
+  {
+    "Id": "c1000024-1111-4a11-8b21-123456780024",
+    "SettingFilterId": "b6a2d8f4-5c91-4e32-9a77-3e1d6b9f2001",
+    "IsVisible": true,
+    "Index": 16,
+    "NameAr": "نتيجة القضية",
+    "NameEn": "Case Result",
+    "IsSeed": true
+  },
+  {
+    "Id": "c1000025-1111-4a11-8b21-123456780025",
+    "SettingFilterId": "b6a2d8f4-5c91-4e32-9a77-3e1d6b9f2001",
+    "IsVisible": true,
+    "Index": 17,
+    "NameAr": "فريق العمل",
+    "NameEn": "Work Team",
+    "IsSeed": true
+  },
+  {
+    "Id": "c1000026-1111-4a11-8b21-123456780026",
+    "SettingFilterId": "b6a2d8f4-5c91-4e32-9a77-3e1d6b9f2001",
+    "IsVisible": true,
+    "Index": 18,
+    "NameAr": "المسئول الحالي",
+    "NameEn": "Current Responsible",
+    "IsSeed": true
+  },
+  {
+    "Id": "c1000027-1111-4a11-8b21-123456780027",
+    "SettingFilterId": "b6a2d8f4-5c91-4e32-9a77-3e1d6b9f2001",
+    "IsVisible": true,
+    "Index": 19,
+    "NameAr": "الحالة النسبية",
+    "NameEn": "Relative Status",
+    "IsSeed": true
+  },
+  {
+    "Id": "50c1c615-7bac-4b0d-b157-9c7ab83ecf0f",
+    "SettingFilterId": "b6a2d8f4-5c91-4e32-9a77-3e1d6b9f2001",
+    "IsVisible": true,
+    "Index": 20,
+    "NameAr": "عام الدعوي هجري",
+    "NameEn": "The Year of the Case Hijri",
+    "IsSeed": true
+  },
+  {
+    "Id": "113263e9-b433-4ff1-96d9-35a2f00cdffc",
+    "SettingFilterId": "b6a2d8f4-5c91-4e32-9a77-3e1d6b9f2001",
+    "IsVisible": true,
+    "Index": 21,
+    "NameAr": "عام الدعوي الميلادي ",
+    "NameEn": "The Year of case",
+    "IsSeed": true
+  },
+  {
+    "Id": "2bf0ff83-4135-46e1-8cda-35b73f5c3899",
+    "SettingFilterId": "b6a2d8f4-5c91-4e32-9a77-3e1d6b9f2001",
+    "IsVisible": true,
+    "Index": 22,
+    "NameAr": "عام الاعتراض",
+    "NameEn": "The Year Of Rejected",
+    "IsSeed": true
+  },
+  {
+    "Id": "0907089d-4352-444c-8f23-eaef50a4223a",
+    "SettingFilterId": "b6a2d8f4-5c91-4e32-9a77-3e1d6b9f2001",
+    "IsVisible": true,
+    "Index": 23,
+    "NameAr": "المحكمة او اللجنة ناظرة الدعوي",
+    "NameEn": "The Court or Committee hearing the case",
+    "IsSeed": true
+  },
+  {
+    "Id": "818338c2-f694-4e4f-aadc-dadc715261c2",
+    "SettingFilterId": "b6a2d8f4-5c91-4e32-9a77-3e1d6b9f2001",
+    "IsVisible": true,
+    "Index": 24,
+    "NameAr": "المدعى عليه",
+    "NameEn": "The Defendant",
+    "IsSeed": true
+  },
+  {
+    "Id": "58a61850-c52d-41d3-bbe9-776802f4e3e2",
+    "SettingFilterId": "b6a2d8f4-5c91-4e32-9a77-3e1d6b9f2001",
+    "IsVisible": true,
+    "Index": 25,
+    "NameAr": "رقم الاستئناف",
+    "NameEn": "Review of the appeal number",
+    "IsSeed": true
+  },
+  {
+    "Id": "1ec975e1-28a2-46b2-8088-0a1d881d4bb8",
+    "SettingFilterId": "b6a2d8f4-5c91-4e32-9a77-3e1d6b9f2001",
+    "IsVisible": true,
+    "Index": 26,
+    "NameAr": "مختصر منطوق الحكم",
+    "NameEn": "Summary of the Judgment",
+    "IsSeed": true
+  },
+  {
+    "Id": "a2ab0e51-0b59-4add-a1be-155f03dbcdfe",
+    "SettingFilterId": "b6a2d8f4-5c91-4e32-9a77-3e1d6b9f2001",
+    "IsVisible": true,
+    "Index": 27,
+    "NameAr": "تصنيف الدعوي",
+    "NameEn": "Lawsuit Category",
+    "IsSeed": true
+  },
+  {
+    "Id": "f687cf6d-1343-4bc8-bb7d-b5edc31ef206",
+    "SettingFilterId": "b6a2d8f4-5c91-4e32-9a77-3e1d6b9f2001",
+    "IsVisible": true,
+    "Index": 28,
+    "NameAr": "منطوق الحكم",
+    "NameEn": "Spoken Judgment",
+    "IsSeed": true
+  },
+  {
+    "Id": "0f0220c1-9025-4939-ae52-930f03b276fc",
+    "SettingFilterId": "b6a2d8f4-5c91-4e32-9a77-3e1d6b9f2001",
+    "IsVisible": true,
+    "Index": 29,
+    "NameAr": "رقم الاعتراض",
+    "NameEn": "Appeal Number",
+    "IsSeed": true
+  },
+  {
+    "Id": "e1be7fb6-9006-4cac-a598-a1bb948b0705",
+    "SettingFilterId": "b6a2d8f4-5c91-4e32-9a77-3e1d6b9f2001",
+    "IsVisible": true,
+    "Index": 30,
+    "NameAr": "تاريخ الحكم",
+    "NameEn": "Judgment Date",
+    "IsSeed": true
+  },
+  {
+    "Id": "c1000031-1111-4a11-8b21-123456780031",
+    "SettingFilterId": "b6a2d8f4-5c91-4e32-9a77-3e1d6b9f2001",
+    "IsVisible": true,
+    "Index": 31,
+    "NameAr": "تاريخ قيد الدعوى",
+    "NameEn": "Case Registration Date",
+    "IsSeed": true
+  },
+  {
+    "Id": "d1000001-1111-4a11-8b21-123456780001",
+    "SettingFilterId": "e5c1d7a3-9b24-4f71-8a66-2d8f4c1b9001",
+    "IsVisible": true,
+    "Index": 1,
+    "NameAr": "رقم القضية / الطلب",
+    "NameEn": "Case / Request Number",
+    "IsSeed": true
+  },
+  {
+    "Id": "d1000002-1111-4a11-8b21-123456780002",
+    "SettingFilterId": "e5c1d7a3-9b24-4f71-8a66-2d8f4c1b9001",
+    "IsVisible": true,
+    "Index": 2,
+    "NameAr": "عنوان القضية",
+    "NameEn": "Case Title",
+    "IsSeed": true
+  },
+  {
+    "Id": "d1000003-1111-4a11-8b21-123456780003",
+    "SettingFilterId": "e5c1d7a3-9b24-4f71-8a66-2d8f4c1b9001",
+    "IsVisible": true,
+    "Index": 3,
+    "NameAr": "صفة الديوان",
+    "NameEn": "Diwan Role",
+    "IsSeed": true
+  },
+  {
+    "Id": "d1000004-1111-4a11-8b21-123456780004",
+    "SettingFilterId": "e5c1d7a3-9b24-4f71-8a66-2d8f4c1b9001",
+    "IsVisible": true,
+    "Index": 4,
+    "NameAr": "حالة القضية",
+    "NameEn": "Case Status",
+    "IsSeed": true
+  },
+  {
+    "Id": "d1000005-1111-4a11-8b21-123456780005",
+    "SettingFilterId": "e5c1d7a3-9b24-4f71-8a66-2d8f4c1b9001",
+    "IsVisible": true,
+    "Index": 5,
+    "NameAr": "مرحلة الترافع / التنفيذ",
+    "NameEn": "Pleading / Execution Stage",
+    "IsSeed": true
+  },
+  {
+    "Id": "d1000006-1111-4a11-8b21-123456780006",
+    "SettingFilterId": "e5c1d7a3-9b24-4f71-8a66-2d8f4c1b9001",
+    "IsVisible": true,
+    "Index": 6,
+    "NameAr": "حالة الترافع",
+    "NameEn": "Pleading Status",
+    "IsSeed": true
+  },
+  {
+    "Id": "d1000007-1111-4a11-8b21-123456780007",
+    "SettingFilterId": "e5c1d7a3-9b24-4f71-8a66-2d8f4c1b9001",
+    "IsVisible": true,
+    "Index": 7,
+    "NameAr": "حالة التنفيذ",
+    "NameEn": "Execution Status",
+    "IsSeed": true
+  },
+  {
+    "Id": "d1000008-1111-4a11-8b21-123456780008",
+    "SettingFilterId": "e5c1d7a3-9b24-4f71-8a66-2d8f4c1b9001",
+    "IsVisible": true,
+    "Index": 8,
+    "NameAr": "نوع الدعوى",
+    "NameEn": "Case Type",
+    "IsSeed": true
+  },
+  {
+    "Id": "d1000009-1111-4a11-8b21-123456780009",
+    "SettingFilterId": "e5c1d7a3-9b24-4f71-8a66-2d8f4c1b9001",
+    "IsVisible": true,
+    "Index": 9,
+    "NameAr": "نتيجة القضية",
+    "NameEn": "Case Result",
+    "IsSeed": true
+  },
+  {
+    "Id": "d1000010-1111-4a11-8b21-123456780010",
+    "SettingFilterId": "e5c1d7a3-9b24-4f71-8a66-2d8f4c1b9001",
+    "IsVisible": true,
+    "Index": 10,
+    "NameAr": "فريق العمل",
+    "NameEn": "Work Team",
+    "IsSeed": true
+  },
+  {
+    "Id": "71df1831-60c5-49d0-8c8a-a16f0fe712e2",
+    "SettingFilterId": "e5c1d7a3-9b24-4f71-8a66-2d8f4c1b9001",
+    "IsVisible": true,
+    "Index": 11,
+    "NameAr": "عام الدعوي ه",
+    "NameEn": "The Year of the Case Gregorian",
+    "IsSeed": true
+  },
+  {
+    "Id": "b146152b-c904-4cd5-8620-974736d321da",
+    "SettingFilterId": "e5c1d7a3-9b24-4f71-8a66-2d8f4c1b9001",
+    "IsVisible": true,
+    "Index": 12,
+    "NameAr": "عام الدعوي الميلادي ",
+    "NameEn": "The Year of case",
+    "IsSeed": true
+  },
+  {
+    "Id": "e12110c5-5458-41e7-bfba-cf2c001c46ee",
+    "SettingFilterId": "e5c1d7a3-9b24-4f71-8a66-2d8f4c1b9001",
+    "IsVisible": true,
+    "Index": 13,
+    "NameAr": "عام الاعتراض",
+    "NameEn": "The Year Of Rejected",
+    "IsSeed": true
+  },
+  {
+    "Id": "3cc9ad0a-5856-4fe8-94c9-441450daf851",
+    "SettingFilterId": "e5c1d7a3-9b24-4f71-8a66-2d8f4c1b9001",
+    "IsVisible": true,
+    "Index": 14,
+    "NameAr": "المحكمة او اللجنة ناظرة الدعوي",
+    "NameEn": "The Court or Committee hearing the case",
+    "IsSeed": true
+  },
+  {
+    "Id": "ac129dca-1849-4fbe-a9cf-004f17926846",
+    "SettingFilterId": "e5c1d7a3-9b24-4f71-8a66-2d8f4c1b9001",
+    "IsVisible": true,
+    "Index": 15,
+    "NameAr": "المدعى عليه",
+    "NameEn": "The Defendant",
+    "IsSeed": true
+  },
+  {
+    "Id": "99945465-6a9b-4227-bf0b-1279ab3696eb",
+    "SettingFilterId": "e5c1d7a3-9b24-4f71-8a66-2d8f4c1b9001",
+    "IsVisible": true,
+    "Index": 16,
+    "NameAr": "رقم الاستئناف",
+    "NameEn": "Review Number of the Appeal",
+    "IsSeed": true
+  },
+  {
+    "Id": "adc2553f-f490-4658-86b9-082610966bd2",
+    "SettingFilterId": "e5c1d7a3-9b24-4f71-8a66-2d8f4c1b9001",
+    "IsVisible": true,
+    "Index": 17,
+    "NameAr": "مختصر منطوق الحكم",
+    "NameEn": "Summary of the Judgment",
+    "IsSeed": true
+  },
+  {
+    "Id": "8faf13b0-9b29-4f3b-8392-3378a080340d",
+    "SettingFilterId": "e5c1d7a3-9b24-4f71-8a66-2d8f4c1b9001",
+    "IsVisible": true,
+    "Index": 18,
+    "NameAr": "تصنيف الدعوي",
+    "NameEn": "Lawsuit Category",
+    "IsSeed": true
+  },
+  {
+    "Id": "e21fbc06-128a-4a66-aa28-c1da81a62440",
+    "SettingFilterId": "e5c1d7a3-9b24-4f71-8a66-2d8f4c1b9001",
+    "IsVisible": true,
+    "Index": 19,
+    "NameAr": "منطوق الحكم",
+    "NameEn": "Spoken Judgment",
+    "IsSeed": true
+  },
+  {
+    "Id": "a5fb04a5-54ed-400b-8133-6e04012e6b54",
+    "SettingFilterId": "e5c1d7a3-9b24-4f71-8a66-2d8f4c1b9001",
+    "IsVisible": true,
+    "Index": 20,
+    "NameAr": "رقم الاعتراض",
+    "NameEn": "Appeal Number",
+    "IsSeed": true
+  },
+  {
+    "Id": "2050dae0-c955-4034-8daa-6b1c1b865d5e",
+    "SettingFilterId": "e5c1d7a3-9b24-4f71-8a66-2d8f4c1b9001",
+    "IsVisible": true,
+    "Index": 21,
+    "NameAr": "تاريخ الحكم",
+    "NameEn": "Judgment Date",
+    "IsSeed": true
+  },
+
+  {
+    "Id": "d1000021-1111-4a11-8b21-123456780021",
+    "SettingFilterId": "e5c1d7a3-9b24-4f71-8a66-2d8f4c1b9001",
+    "IsVisible": true,
+    "Index": 22,
+    "NameAr": "تاريخ قيد الدعوى",
+    "NameEn": "Case Registration Date",
+    "IsSeed": true
+  },
+  {
+    "Id": "d1000022-1111-4a11-8b21-123456780022",
+    "SettingFilterId": "e5c1d7a3-9b24-4f71-8a66-2d8f4c1b9001",
+    "IsVisible": true,
+    "Index": 23,
+    "NameAr": "الحكم / مبلغ المطالبة",
+    "NameEn": "Judgment / Claim Amount",
+    "IsSeed": true
+  },
+  {
+    "Id": "d1000023-1111-4a11-8b21-123456780023",
+    "SettingFilterId": "e5c1d7a3-9b24-4f71-8a66-2d8f4c1b9001",
+    "IsVisible": true,
+    "Index": 24,
+    "NameAr": "ملخص موضوع الدعوى",
+    "NameEn": "Case Subject Summary",
+    "IsSeed": true
+  },
+  //صندوق الوارد
+  {
+    "Id": "a2000001-1111-4a11-8b21-123456780001",
+    "SettingFilterId": "a1000001-1111-4a11-8b21-123456780001",
+    "IsVisible": true,
+    "Index": 1,
+    "NameAr": "رقم القضية / الطلب",
+    "NameEn": "Case/Request Number",
+    "IsSeed": true
+  },
+  {
+    "Id": "a2000002-1111-4a11-8b21-123456780002",
+    "SettingFilterId": "a1000001-1111-4a11-8b21-123456780001",
+    "IsVisible": true,
+    "Index": 2,
+    "NameAr": "عنوان القضية",
+    "NameEn": "Case Title",
+    "IsSeed": true
+  },
+  {
+    "Id": "a2000003-1111-4a11-8b21-123456780003",
+    "SettingFilterId": "a1000001-1111-4a11-8b21-123456780001",
+    "IsVisible": true,
+    "Index": 3,
+    "NameAr": "صفة الديوان",
+    "NameEn": "Court Role",
+    "IsSeed": true
+  },
+  {
+    "Id": "a2000004-1111-4a11-8b21-123456780004",
+    "SettingFilterId": "a1000001-1111-4a11-8b21-123456780001",
+    "IsVisible": true,
+    "Index": 4,
+    "NameAr": "حالة القضية",
+    "NameEn": "Case Status",
+    "IsSeed": true
+  },
+  {
+    "Id": "a2000005-1111-4a11-8b21-123456780005",
+    "SettingFilterId": "a1000001-1111-4a11-8b21-123456780001",
+    "IsVisible": true,
+    "Index": 5,
+    "NameAr": "مرحلة الترافع",
+    "NameEn": "Pleading Stage",
+    "IsSeed": true
+  },
+  {
+    "Id": "a2000006-1111-4a11-8b21-123456780006",
+    "SettingFilterId": "a1000001-1111-4a11-8b21-123456780001",
+    "IsVisible": true,
+    "Index": 6,
+    "NameAr": "حالة الترافع",
+    "NameEn": "Pleading Status",
+    "IsSeed": true
+  },
+  {
+    "Id": "a2000007-1111-4a11-8b21-123456780007",
+    "SettingFilterId": "a1000001-1111-4a11-8b21-123456780001",
+    "IsVisible": true,
+    "Index": 7,
+    "NameAr": "المدد النظامية",
+    "NameEn": "Legal Deadlines",
+    "IsSeed": true
+  },
+  {
+    "Id": "a2000007-1111-4a11-8b21-123456780008",
+    "SettingFilterId": "a1000001-1111-4a11-8b21-123456780001",
+    "IsVisible": true,
+    "Index": 8,
+    "NameAr": " تاريخ الجلسة القادمة",
+    "NameEn": " Next Hearing Date",
+    "IsSeed": true
+  },
+  {
+    "Id": "a2000007-1111-4a11-8b21-123456780009",
+    "SettingFilterId": "a1000001-1111-4a11-8b21-123456780001",
+    "IsVisible": true,
+    "Index": 9,
+    "NameAr": " نوع الدعوي",
+    "NameEn": "Lawsuit Type",
+    "IsSeed": true
+  },
+  {
+    "Id": "a2000007-1111-4a11-8b21-234567800010",
+    "SettingFilterId": "a1000001-1111-4a11-8b21-123456780001",
+    "IsVisible": true,
+    "Index": 10,
+    "NameAr": " نتيجة القضية",
+    "NameEn": "Case Outcome",
+    "IsSeed": true
+  },
+  {
+    "Id": "a2000007-1111-4a11-8b21-124567800011",
+    "SettingFilterId": "a1000001-1111-4a11-8b21-123456780001",
+    "IsVisible": true,
+    "Index": 11,
+    "NameAr": " فريق العمل",
+    "NameEn": "Work Team",
+    "IsSeed": true
+  },
+
+  {
+    "Id": "a2000007-1111-4a11-8b21-123456780013",
+    "SettingFilterId": "a1000001-1111-4a11-8b21-123456780001",
+    "IsVisible": true,
+    "Index": 12,
+    "NameAr": " المسئول الحالي",
+    "NameEn": "Current Officer",
+    "IsSeed": true
+  },
+  {
+    "Id": "a2000007-1111-4a11-8b21-123456780014",
+    "SettingFilterId": "a1000001-1111-4a11-8b21-123456780001",
+    "IsVisible": true,
+    "Index": 13,
+    "NameAr": " حالة النسبية",
+    "NameEn": "Relative Status",
+    "IsSeed": true
+  },
+  // قيد العمل
+  {
+    "Id": "a2000011-1111-4a11-8b21-123456780011",
+    "SettingFilterId": "a1000002-1111-4a11-8b21-123456780002",
+    "IsVisible": true,
+    "Index": 1,
+    "NameAr": "رقم القضية / الطلب",
+    "NameEn": "Case/Request Number",
+    "IsSeed": true
+  },
+  {
+    "Id": "a2000012-1111-4a11-8b21-123456780012",
+    "SettingFilterId": "a1000002-1111-4a11-8b21-123456780002",
+    "IsVisible": true,
+    "Index": 2,
+    "NameAr": " رقم المرحله",
+    "NameEn": "Stage Number",
+    "IsSeed": true
+  },
+  {
+    "Id": "a2000013-1111-4a11-8b21-123456780013",
+    "SettingFilterId": "a1000002-1111-4a11-8b21-123456780002",
+    "IsVisible": true,
+    "Index": 3,
+    "NameAr": "عنوان القضية ",
+    "NameEn": "Case Title ",
+    "IsSeed": true
+  },
+  {
+    "Id": "a2000014-1111-4a11-8b21-123456780014",
+    "SettingFilterId": "a1000002-1111-4a11-8b21-123456780002",
+    "IsVisible": true,
+    "Index": 4,
+    "NameAr": "صفة الديوان ",
+    "NameEn": "Court Role",
+    "IsSeed": true
+  },
+  {
+    "Id": "a2000015-1111-4a11-8b21-123456780015",
+    "SettingFilterId": "a1000002-1111-4a11-8b21-123456780002",
+    "IsVisible": true,
+    "Index": 5,
+    "NameAr": " حالة القضية",
+    "NameEn": "Case Status",
+    "IsSeed": true
+  },
+  {
+    "Id": "a2000016-1111-4a11-8b21-123456780016",
+    "SettingFilterId": "a1000002-1111-4a11-8b21-123456780002",
+    "IsVisible": true,
+    "Index": 6,
+    "NameAr": " مرحلة الترافع",
+    "NameEn": "Pleading Stage",
+    "IsSeed": true
+  },
+  {
+    "Id": "a2000017-1111-4a11-8b21-123456780017",
+    "SettingFilterId": "a1000002-1111-4a11-8b21-123456780002",
+    "IsVisible": true,
+    "Index": 7,
+    "NameAr": "حالة الترافع",
+    "NameEn": "Pleading Status",
+    "IsSeed": true
+  },
+  {
+    "Id": "a2000017-1111-4a11-8b21-123456780018",
+    "SettingFilterId": "a1000002-1111-4a11-8b21-123456780002",
+    "IsVisible": true,
+    "Index": 8,
+    "NAMEAr": "حاله التنفيذ",
+    "NameEn": " Execution Status"
+  },
+  {
+    "Id": "a2000017-1111-4a11-8b21-123456780019",
+    "SettingFilterId": "a1000002-1111-4a11-8b21-123456780002",
+    "IsVisible": true,
+    "Index": 9,
+    "NAMEAr": " المدد النظامية",
+    "NameEn": "Legal Deadlines"
+  },
+  {
+    "Id": "a8b949d6-2541-4851-ac62-276de9092d3b",
+    "SettingFilterId": "a1000002-1111-4a11-8b21-123456780002",
+    "IsVisible": true,
+    "Index": 10,
+    "NAMEAr": "تاريخ الجلسه القادمة ",
+    "NameEn": "Next Hearing Date"
+  },
+  {
+    "Id": "a8b949d6-2541-4851-ac62-276de9092d4b",
+    "SettingFilterId": "a1000002-1111-4a11-8b21-123456780002",
+    "IsVisible": true,
+    "Index": 11,
+    "NAMEAr": " نوع الدعوي",
+    "NameEn": "Lawsuit Type"
+  },
+  {
+    "Id": "a8b949d6-2541-4851-ac62-276de9092d5b",
+    "SettingFilterId": "a1000002-1111-4a11-8b21-123456780002",
+    "IsVisible": true,
+    "Index": 12,
+    "NAMEAr": " نتيجة القضية",
+    "NameEn": "Case Result"
+  },
+  {
+    "Id": "a8b949d6-2541-4851-ac62-276de9092d6b",
+    "SettingFilterId": "a1000002-1111-4a11-8b21-123456780002",
+    "IsVisible": true,
+    "Index": 13,
+    "NAMEAr": " فريق العمل",
+    "NameEn": "Work Team"
+  },
+
+  {
+    "Id": "a8b949d6-2541-4851-ac62-276de9092d8b",
+    "SettingFilterId": "a1000002-1111-4a11-8b21-123456780002",
+    "IsVisible": true,
+    "Index": 14,
+    "NAMEAr": "المسئول الحالي",
+    "NameEn": "Current Assignee"
+  },
+  {
+    "Id": "a8b949d6-2541-4851-ac62-276de9092d9b",
+    "SettingFilterId": "a1000002-1111-4a11-8b21-123456780002",
+    "IsVisible": true,
+    "Index": 15,
+    "NAMEAr": " الحاله النسبية",
+    "NameEn": "Relative State"
+  },
+
+
+
+  //المؤرشفه
+  {
+    "Id": "a2000021-1111-4a11-8b21-123456780021",
+    "SettingFilterId": "a1000003-1111-4a11-8b21-123456780003",
+    "IsVisible": true,
+    "Index": 1,
+    "NameAr": "رقم القضية / الطلب",
+    "NameEn": "Case/Request Number",
+    "IsSeed": true
+  },
+  {
+    "Id": "a2000022-1111-4a11-8b21-123456780022",
+    "SettingFilterId": "a1000003-1111-4a11-8b21-123456780003",
+    "IsVisible": true,
+    "Index": 2,
+    "NameAr": "عنوان القضية",
+    "NameEn": "Case Title",
+    "IsSeed": true
+  },
+  {
+    "Id": "a2000023-1111-4a11-8b21-123456780023",
+    "SettingFilterId": "a1000003-1111-4a11-8b21-123456780003",
+    "IsVisible": true,
+    "Index": 3,
+    "NameAr": "صفة الديوان",
+    "NameEn": "Court Role",
+    "IsSeed": true
+  },
+  {
+    "Id": "a2000024-1111-4a11-8b21-123456780024",
+    "SettingFilterId": "a1000003-1111-4a11-8b21-123456780003",
+    "IsVisible": true,
+    "Index": 4,
+    "NameAr": "حالة القضية",
+    "NameEn": "Case Status",
+    "IsSeed": true
+  },
+  {
+    "Id": "a2000025-1111-4a11-8b21-123456780025",
+    "SettingFilterId": "a1000003-1111-4a11-8b21-123456780003",
+    "IsVisible": true,
+    "Index": 5,
+    "NameAr": "مرحلة الترافع",
+    "NameEn": "Pleading Stage",
+    "IsSeed": true
+  },
+  {
+    "Id": "a2000026-1111-4a11-8b21-123456780026",
+    "SettingFilterId": "a1000003-1111-4a11-8b21-123456780003",
+    "IsVisible": true,
+    "Index": 6,
+    "NameAr": "حالة الترافع",
+    "NameEn": "Pleading Status",
+    "IsSeed": true
+  },
+  {
+    "Id": "a2000027-1111-4a11-8b21-123456780027",
+    "SettingFilterId": "a1000003-1111-4a11-8b21-123456780003",
+    "IsVisible": true,
+    "Index": 7,
+    "NameAr": "نوع الدعوى",
+    "NameEn": "Lawsuit Type",
+    "IsSeed": true
+  },
+  {
+    "Id": "a2000027-1111-4a11-8b21-123456780028",
+    "SettingFilterId": "a1000003-1111-4a11-8b21-123456780003",
+    "IsVisible": true,
+    "Index": 8,
+    "NameAr": "نتيجة القضية ",
+    "NameEn": "Case Outcome",
+    "IsSeed": true
+  },
+  {
+    "Id": "a2000027-1111-4a11-8b21-123456780029",
+    "SettingFilterId": "a1000003-1111-4a11-8b21-123456780003",
+    "IsVisible": true,
+    "Index": 9,
+    "NameAr": " فريق العمل",
+    "NameEn": "Work Team ",
+    "IsSeed": true
+  },
+
+  // الصندوق الوارد للتنفيذ
+  {
+    "Id": "a8b949d6-2541-6521-ac62-276de9092d3b",
+    "SettingFilterId": "c1000001-1111-4a11-8b21-123456780001",
+    "IsVisible": true,
+    "Index": 1,
+    "NameAr": "رقم القضية / الطلب",
+    "NameEn": "Case/Request Number",
+    "IsSeed": true
+  },
+  {
+    "Id": "a8b949d6-2541-4851-ac92-276de9092d3b",
+    "SettingFilterId": "c1000001-1111-4a11-8b21-123456780001",
+    "IsVisible": true,
+    "Index": 2,
+    "NameAr": "عنوان القضية",
+    "NameEn": "Case Title",
+    "IsSeed": true
+  },
+  {
+    "Id": "a8b949d6-2541-4851-ac62-826de9092d3b",
+    "SettingFilterId": "c1000001-1111-4a11-8b21-123456780001",
+    "IsVisible": true,
+    "Index": 3,
+    "NameAr": "صفة الديوان",
+    "NameEn": "Court Role",
+    "IsSeed": true
+  },
+  {
+    "Id": "a8b949d6-1254-4851-ac62-276de9092d3b",
+    "SettingFilterId": "c1000001-1111-4a11-8b21-123456780001",
+    "IsVisible": true,
+    "Index": 4,
+    "NameAr": "حالة القضية",
+    "NameEn": "Case Status",
+    "IsSeed": true
+  },
+  {
+    "Id": "a8b949d6-2541-4851-ac62-276de7292d3b",
+    "SettingFilterId": "c1000001-1111-4a11-8b21-123456780001",
+    "IsVisible": true,
+    "Index": 5,
+    "NameAr": "مرحلة التنفيذ",
+    "NameEn": "Execution Stage",
+    "IsSeed": true
+  },
+  {
+    "Id": "a8b949d6-2541-4851-ac62-276de8092d3b",
+    "SettingFilterId": "c1000001-1111-4a11-8b21-123456780001",
+    "IsVisible": true,
+    "Index": 6,
+    "NameAr": "حالة التنفيذ",
+    "NameEn": "Execution Status",
+    "IsSeed": true
+  },
+  {
+    "Id": "a8b946d5-2541-4851-ac62-276de9092d3b",
+    "SettingFilterId": "c1000001-1111-4a11-8b21-123456780001",
+    "IsVisible": true,
+    "Index": 7,
+    "NameAr": "المدد النظامية",
+    "NameEn": "Legal Deadlines",
+    "IsSeed": true
+  },
+  {
+    "Id": "a8b949d6-2541-4851-ac47-276de9092d3b",
+    "SettingFilterId": "c1000001-1111-4a11-8b21-123456780001",
+    "IsVisible": true,
+    "Index": 8,
+    "NameAr": " تاريخ الجلسه القادمة",
+    "NameEn": "Next Hearing Date",
+    "IsSeed": true
+  },
+  {
+    "Id": "a8b949d6-2541-4826-ac62-276de9092d3b",
+    "SettingFilterId": "c1000001-1111-4a11-8b21-123456780001",
+    "IsVisible": true,
+    "Index": 9,
+    "NameAr": " نوع الدعوي",
+    "NameEn": "Lawsuit Type",
+    "IsSeed": true
+  },
+  {
+    "Id": "a8b949d6-2541-4651-ac62-276de9092d3b",
+    "SettingFilterId": "c1000001-1111-4a11-8b21-123456780001",
+    "IsVisible": true,
+    "Index": 10,
+    "NameAr": " نتيجة القضية",
+    "NameEn": "Case Outcome",
+    "IsSeed": true
+  },
+  {
+    "Id": "a8b949d6-2541-4851-ac12-276de9092d3b",
+    "SettingFilterId": "c1000001-1111-4a11-8b21-123456780001",
+    "IsVisible": true,
+    "Index": 11,
+    "NameAr": " فريق العمل",
+    "NameEn": "Work Team",
+    "IsSeed": true
+  },
+
+  {
+    "Id": "a9b849d6-2541-4851-ac62-276de9092d3b",
+    "SettingFilterId": "c1000001-1111-4a11-8b21-123456780001",
+    "IsVisible": true,
+    "Index": 12,
+    "NameAr": " المسئول الحالي",
+    "NameEn": "Current Assignee",
+    "IsSeed": true
+  },
+  {
+    "Id": "a8b949d6-2541-4851-ac22-276de9092d3b",
+    "SettingFilterId": "c1000001-1111-4a11-8b21-123456780001",
+    "IsVisible": true,
+    "Index": 13,
+    "NameAr": " حالة النسبية",
+    "NameEn": "Relative Status",
+    "IsSeed": true
+  },
+  // التنفيذ مراحل قيد العمل
+  {
+    "Id": "a8b949d6-2541-1851-ac62-276de9092d3b",
+    "SettingFilterId": "c1000002-1111-4a11-8b21-123456780002",
+    "IsVisible": true,
+    "Index": 1,
+    "NameAr": " رقم القضية / الطلب",
+    "NameEn": "Case/Request Number",
+    "IsSeed": true
+  },
+  {
+    "Id": "a8b949d6-2541-4851-ac62-276de4092d3b",
+    "SettingFilterId": "c1000002-1111-4a11-8b21-123456780002",
+    "IsVisible": true,
+    "Index": 2,
+    "NameAr": "عنوان القضية",
+    "NameEn": "Case Title",
+    "IsSeed": true
+  },
+  {
+    "Id": "a8b949d2-2741-4851-ac62-276de9092d3b",
+    "SettingFilterId": "c1000002-1111-4a11-8b21-123456780002",
+    "IsVisible": true,
+    "Index": 3,
+    "NameAr": "صفة الديوان",
+    "NameEn": "Court Role",
+    "IsSeed": true
+  },
+  {
+    "Id": "a8b949d6-2541-4658-ac62-276de9092d3b",
+    "SettingFilterId": "c1000002-1111-4a11-8b21-123456780002",
+    "IsVisible": true,
+    "Index": 4,
+    "NameAr": "حالة القضية",
+    "NameEn": "Case Status",
+    "IsSeed": true
+  },
+  {
+    "Id": "a8b949d6-2541-4851-ac62-276de8292d3b",
+    "SettingFilterId": "c1000002-1111-4a11-8b21-123456780002",
+    "IsVisible": true,
+    "Index": 5,
+    "NameAr": "مرحلة التنفيذ",
+    "NameEn": "Execution Stage",
+    "IsSeed": true
+  },
+  {
+    "Id": "a8b949d6-2541-1961-ac62-276de9092d3b",
+    "SettingFilterId": "c1000002-1111-4a11-8b21-123456780002",
+    "IsVisible": true,
+    "Index": 6,
+    "NameAr": "حالة التنفيذ",
+    "NameEn": "Execution Status",
+    "IsSeed": true
+  },
+  {
+    "Id": "a8b949d6-2541-8051-ac62-276de9092d3b",
+    "SettingFilterId": "c1000002-1111-4a11-8b21-123456780002",
+    "IsVisible": true,
+    "Index": 7,
+    "NameAr": "المدد النظامية",
+    "NameEn": "Legal Deadlines",
+    "IsSeed": true
+  },
+  {
+    "Id": "a8b949d6-1231-4851-ac62-276de9092d3b",
+    "SettingFilterId": "c1000002-1111-4a11-8b21-123456780002",
+    "IsVisible": true,
+    "Index": 8,
+    "NameAr": " تاريخ الجلسه القادمة",
+    "NameEn": "Next Hearing Date",
+    "IsSeed": true
+  },
+  {
+    "Id": "a8b949d6-6321-4851-ac62-276de9092d3b",
+    "SettingFilterId": "c1000002-1111-4a11-8b21-123456780002",
+    "IsVisible": true,
+    "Index": 9,
+    "NameAr": " نوع الدعوي",
+    "NameEn": "Lawsuit Type",
+    "IsSeed": true
+  },
+  {
+    "Id": "a8b949d6-2541-4851-ac62-316de9092d3b",
+    "SettingFilterId": "c1000002-1111-4a11-8b21-123456780002",
+    "IsVisible": true,
+    "Index": 10,
+    "NameAr": " نتيجة القضية",
+    "NameEn": "Case Outcome",
+    "IsSeed": true
+  },
+  {
+    "Id": "a8b949d6-2541-4851-ac62-654de9092d3b",
+    "SettingFilterId": "c1000002-1111-4a11-8b21-123456780002",
+    "IsVisible": true,
+    "Index": 11,
+    "NameAr": " فريق العمل",
+    "NameEn": "Work Team",
+    "IsSeed": true
+  },
+
+  {
+    "Id": "a8b949d6-2541-4851-ac57-276de9092d3b",
+    "SettingFilterId": "c1000002-1111-4a11-8b21-123456780002",
+    "IsVisible": true,
+    "Index": 12,
+    "NameAr": " المسئول الحالي",
+    "NameEn": "Current Assignee",
+    "IsSeed": true
+  },
+  {
+    "Id": "a8b949d6-2541-4851-ac92-274de9092d3b",
+    "SettingFilterId": "c1000002-1111-4a11-8b21-123456780002",
+    "IsVisible": true,
+    "Index": 13,
+    "NameAr": " حالة نسبية",
+    "NameEn": "Relative Status",
+    "IsSeed": true
+  },
+
+  {
+    "Id": "a8b526d6-2541-4851-ac62-276de9092d3b",
+    "SettingFilterId": "c1000003-1111-4a11-8b21-123456780003",
+    "IsVisible": true,
+    "Index": 1,
+    "NameAr": "رقم القضية / الطلب",
+    "NameEn": "Case/Request Number",
+    "IsSeed": true
+  },
+  {
+    "Id": "a8b949d6-2541-4851-ac52-276de9092d3b",
+    "SettingFilterId": "c1000003-1111-4a11-8b21-123456780003",
+    "IsVisible": true,
+    "Index": 2,
+    "NameAr": "عنوان القضية",
+    "NameEn": "Case Title",
+    "IsSeed": true
+  },
+  {
+    "Id": "a8b949d6-2541-4851-ac62-726de9092d3b",
+    "SettingFilterId": "c1000003-1111-4a11-8b21-123456780003",
+    "IsVisible": true,
+    "Index": 3,
+    "NameAr": "صفة الديوان",
+    "NameEn": "Court Role",
+    "IsSeed": true
+  },
+  {
+    "Id": "a8b949d6-2654-4851-ac62-276de9092d3b",
+    "SettingFilterId": "c1000003-1111-4a11-8b21-123456780003",
+    "IsVisible": true,
+    "Index": 4,
+    "NameAr": "حالة القضية",
+    "NameEn": "Case Status",
+    "IsSeed": true
+  },
+  {
+    "Id": "a8b949d6-2132-4851-ac62-276de9092d3b",
+    "SettingFilterId": "c1000003-1111-4a11-8b21-123456780003",
+    "IsVisible": true,
+    "Index": 5,
+    "NameAr": "مرحلة التنفيذ",
+    "NameEn": "Execution Stage",
+    "IsSeed": true
+  },
+  {
+    "Id": "a8b949d6-2216-4851-ac62-276de9092d3b",
+    "SettingFilterId": "c1000003-1111-4a11-8b21-123456780003",
+    "IsVisible": true,
+    "Index": 6,
+    "NameAr": "حالة التنفيذ",
+    "NameEn": "Execution Status",
+    "IsSeed": true
+  },
+  {
+    "Id": "a8b949d6-2878-4851-ac62-276de9092d3b",
+    "SettingFilterId": "c1000003-1111-4a11-8b21-123456780003",
+    "IsVisible": true,
+    "Index": 7,
+    "NameAr": "نوع الدعوى",
+    "NameEn": "Case Type",
+    "IsSeed": true
+  },
+  {
+    "Id": "a8b949d6-2566-4851-ac62-276de9092d3b",
+    "SettingFilterId": "c1000003-1111-4a11-8b21-123456780003",
+    "IsVisible": true,
+    "Index": 8,
+    "NameAr": "نتيجة القضيه",
+    "NameEn": "Case Outcome ",
+    "IsSeed": true
+  },
+  {
+    "Id": "a8b949d6-2986-4851-ac62-276de9092d3b",
+    "SettingFilterId": "c1000003-1111-4a11-8b21-123456780003",
+    "IsVisible": true,
+    "Index": 9,
+    "NameAr": " فريق العمل",
+    "NameEn": "Work Team ",
+    "IsSeed": true
+  },
+
+
+  {
+    "Id": "a2d4f6b8-1c3e-4a9b-8d21-5f7e3c1a0001",
+    "SettingFilterId": "c1f8b7a2-3d6e-4f91-9a52-7e3c1b8d4a10",
+    "IsVisible": true,
+    "Index": 1,
+    "NameAr": "رقم المستخدم",
+    "NameEn": "User Number",
+    "IsSeed": true
+  },
+  {
+    "Id": "b3e5a7c9-2d4f-4b0c-9e32-6a8f4d2b0002",
+    "SettingFilterId": "c1f8b7a2-3d6e-4f91-9a52-7e3c1b8d4a10",
+    "IsVisible": true,
+    "Index": 2,
+    "NameAr": "المستخدم",
+    "NameEn": "User Name",
+    "IsSeed": true
+  },
+  {
+    "Id": "c4f6b8d0-3e5a-4c1d-af43-7b9a5e3c0003",
+    "SettingFilterId": "c1f8b7a2-3d6e-4f91-9a52-7e3c1b8d4a10",
+    "IsVisible": true,
+    "Index": 3,
+    "NameAr": "الأدوار",
+    "NameEn": "Roles",
+    "IsSeed": true
+  },
+  {
+    "Id": "d5a7c9e1-4f6b-4d2e-b054-8c0b6f4d0004",
+    "SettingFilterId": "c1f8b7a2-3d6e-4f91-9a52-7e3c1b8d4a10",
+    "IsVisible": true,
+    "Index": 4,
+    "NameAr": "عدد الصلاحيات",
+    "NameEn": "Permissions Count",
+    "IsSeed": true
+  },
+  {
+    "Id": "e6b8d0f2-5a7c-4e3f-c165-9d1c7a5e0005",
+    "SettingFilterId": "c1f8b7a2-3d6e-4f91-9a52-7e3c1b8d4a10",
+    "IsVisible": true,
+    "Index": 5,
+    "NameAr": "حالة الدور",
+    "NameEn": "Role Status",
+    "IsSeed": true
+  },
+  {
+    "Id": "f7c9e1a3-6b8d-4f40-d276-ae2d8b6f0006",
+    "SettingFilterId": "c1f8b7a2-3d6e-4f91-9a52-7e3c1b8d4a10",
+    "IsVisible": true,
+    "Index": 6,
+    "NameAr": "تاريخ الإضافة",
+    "NameEn": "Created Date",
+    "IsSeed": true
+  },
+  // الصندوق الوارد للدفوع
+  {
+    "Id": "9d382624-5f6d-40fd-bd21-653e25f832d0",
+    "SettingFilterId": "d2a9c8f3-4e7b-4a91-8a66-1c5d2b3e9f20",
+    "IsVisible": true,
+    "Index": 1,
+    "NameAr": "رقم الدفع",
+    "NameEn": "Defence Number",
+    "IsSeed": true
+  },
+  {
+    "Id": "6d6b87e8-dbe3-48a8-b9f4-da6b64c7b758",
+    "SettingFilterId": "d2a9c8f3-4e7b-4a91-8a66-1c5d2b3e9f20",
+    "IsVisible": true,
+    "Index": 2,
+    "NameAr": "نص الدفع",
+    "NameEn": "Defence description",
+    "IsSeed": true
+  },
+  {
+    "Id": "ebee6a05-4811-4321-a620-c65621c820d7",
+    "SettingFilterId": "d2a9c8f3-4e7b-4a91-8a66-1c5d2b3e9f20",
+    "IsVisible": true,
+    "Index": 3,
+    "NameAr": "عنوان القضية المرتبطة",
+    "NameEn": "defence case title",
+    "IsSeed": true
+  },
+  {
+    "Id": "c27a78d6-9275-488d-a5f0-7a4ebeba06c7",
+    "SettingFilterId": "d2a9c8f3-4e7b-4a91-8a66-1c5d2b3e9f20",
+    "IsVisible": true,
+    "Index": 4,
+    "NameAr": "مصدر الدفع",
+    "NameEn": "Defence Source",
+    "IsSeed": true
+  },
+  {
+    "Id": "a9f13839-6f45-4974-a6ed-72cd87b3d44a",
+    "SettingFilterId": "d2a9c8f3-4e7b-4a91-8a66-1c5d2b3e9f20",
+    "IsVisible": true,
+    "Index": 5,
+    "NameAr": "نوع الدفع",
+    "NameEn": "Defence Type",
+    "IsSeed": true
+  },
+  {
+    "Id": "c44081a8-580b-4027-b3d0-5af666698b6b",
+    "SettingFilterId": "d2a9c8f3-4e7b-4a91-8a66-1c5d2b3e9f20",
+    "IsVisible": true,
+    "Index": 6,
+    "NameAr": "التصنيف الموضوعي",
+    "NameEn": "Classification",
+    "IsSeed": true
+  },
+  {
+    "Id": "5fc0bdcb-fc7d-4fca-8651-6d765f37368c",
+    "SettingFilterId": "d2a9c8f3-4e7b-4a91-8a66-1c5d2b3e9f20",
+    "IsVisible": true,
+    "Index": 7,
+    "NameAr": "نوع القضية المرتبطة",
+    "NameEn": " defence casetype",
+    "IsSeed": true
+  },
+  {
+    "Id": "23ff5eef-da0b-4d64-8333-1bd1f4889573",
+    "SettingFilterId": "d2a9c8f3-4e7b-4a91-8a66-1c5d2b3e9f20",
+    "IsVisible": true,
+    "Index": 8,
+    "NameAr": "الكلمات المفتاحية",
+    "NameEn": "Opening Keys",
+    "IsSeed": true
+  },
+  {
+    "Id": "40d3d622-5b75-4a30-a4a9-c379da429b3f",
+    "SettingFilterId": "d2a9c8f3-4e7b-4a91-8a66-1c5d2b3e9f20",
+    "IsVisible": true,
+    "Index": 9,
+    "NameAr": "تاريخ الإضافة",
+    "NameEn": "Created Date",
+    "IsSeed": true
+  },
+  {
+    "Id": "74475099-7b18-40d6-b12c-05ba2e7e7276",
+    "SettingFilterId": "d2a9c8f3-4e7b-4a91-8a66-1c5d2b3e9f20",
+    "IsVisible": true,
+    "Index": 10,
+    "NameAr": "حالة الدفع",
+    "NameEn": "Defence Status",
+    "IsSeed": true
+  },
+  {
+    "Id": "b5ccaade-c3bc-40d4-b96e-a4a1b8673230",
+    "SettingFilterId": "d2a9c8f3-4e7b-4a91-8a66-1c5d2b3e9f20",
+    "IsVisible": true,
+    "Index": 11,
+    "NameAr": "المسئول الحالي",
+    "NameEn": "Current Responsible",
+    "IsSeed": true
+  },
+  // الصندوق قيد العمل للدفوع 
+  {
+    "Id": "a1b2c3d4-1111-4a11-b111-111111111101",
+    "SettingFilterId": "d8f27c9a-7fb0-41e8-a6a5-b61ccac0b078",
+    "IsVisible": true,
+    "Index": 1,
+    "NameAr": "رقم الدفع",
+    "NameEn": "Defence Number",
+    "IsSeed": true
+  },
+  {
+    "Id": "a1b2c3d4-2222-4a22-b222-222222222202",
+    "SettingFilterId": "d8f27c9a-7fb0-41e8-a6a5-b61ccac0b078",
+    "IsVisible": true,
+    "Index": 2,
+    "NameAr": "نص الدفع",
+    "NameEn": "Defence description",
+    "IsSeed": true
+  },
+  {
+    "Id": "a1b2c3d4-3333-4a33-b333-333333333303",
+    "SettingFilterId": "d8f27c9a-7fb0-41e8-a6a5-b61ccac0b078",
+    "IsVisible": true,
+    "Index": 3,
+    "NameAr": "عنوان القضية المرتبطة",
+    "NameEn": "defence case title",
+    "IsSeed": true
+  },
+  {
+    "Id": "a1b2c3d4-4444-4a44-b444-444444444404",
+    "SettingFilterId": "d8f27c9a-7fb0-41e8-a6a5-b61ccac0b078",
+    "IsVisible": true,
+    "Index": 4,
+    "NameAr": "مصدر الدفع",
+    "NameEn": "Defence Source",
+    "IsSeed": true
+  },
+  {
+    "Id": "a1b2c3d4-5555-4a55-b555-555555555505",
+    "SettingFilterId": "d8f27c9a-7fb0-41e8-a6a5-b61ccac0b078",
+    "IsVisible": true,
+    "Index": 5,
+    "NameAr": "نوع الدفع",
+    "NameEn": "Defence Type",
+    "IsSeed": true
+  },
+  {
+    "Id": "a1b2c3d4-6666-4a66-b666-666666666606",
+    "SettingFilterId": "d8f27c9a-7fb0-41e8-a6a5-b61ccac0b078",
+    "IsVisible": true,
+    "Index": 6,
+    "NameAr": "التصنيف الموضوعي",
+    "NameEn": "Classification",
+    "IsSeed": true
+  },
+  {
+    "Id": "a1b2c3d4-7777-4a77-b777-777777777707",
+    "SettingFilterId": "d8f27c9a-7fb0-41e8-a6a5-b61ccac0b078",
+    "IsVisible": true,
+    "Index": 7,
+    "NameAr": "نوع القضية المرتبطة",
+    "NameEn": "defence casetype",
+    "IsSeed": true
+  },
+  {
+    "Id": "a1b2c3d4-0000-4a00-b000-000000000010",
+    "SettingFilterId": "d8f27c9a-7fb0-41e8-a6a5-b61ccac0b078",
+    "IsVisible": true,
+    "Index": 8,
+    "NameAr": "الكلمات المفتاحية",
+    "NameEn": "Opening Keys",
+    "IsSeed": true
+  },
+  {
+    "Id": "a1b2c3d4-8888-4a88-b888-888888888808",
+    "SettingFilterId": "d8f27c9a-7fb0-41e8-a6a5-b61ccac0b078",
+    "IsVisible": true,
+    "Index": 9,
+    "NameAr": "تاريخ الإضافة",
+    "NameEn": "Created Date",
+    "IsSeed": true
+  },
+  {
+    "Id": "a1b2c3d4-9999-4a99-b999-999999999909",
+    "SettingFilterId": "d8f27c9a-7fb0-41e8-a6a5-b61ccac0b078",
+    "IsVisible": true,
+    "Index": 10,
+    "NameAr": "حالة الدفع",
+    "NameEn": "Defence Status",
+    "IsSeed": true
+  },
+  {
+    "Id": "fb712646-f129-4617-b265-d70b47e448aa",
+    "SettingFilterId": "d8f27c9a-7fb0-41e8-a6a5-b61ccac0b078",
+    "IsVisible": true,
+    "Index": 11,
+    "NameAr": "المسئول الحالي",
+    "NameEn": "Current Responsible",
+    "IsSeed": true
+  },
+  // الصندوق المؤرشف للدفوع
+  {
+    "Id": "b2c3d4e5-1111-4b11-c111-111111111111",
+    "SettingFilterId": "3998f14e-2532-4ee5-b898-e25c375d44bd",
+    "IsVisible": true,
+    "Index": 1,
+    "NameAr": "رقم الدفع",
+    "NameEn": "Defence Number",
+    "IsSeed": true
+  },
+  {
+    "Id": "b2c3d4e5-2222-4b22-c222-222222222222",
+    "SettingFilterId": "3998f14e-2532-4ee5-b898-e25c375d44bd",
+    "IsVisible": true,
+    "Index": 2,
+    "NameAr": "نص الدفع",
+    "NameEn": "Defence description",
+    "IsSeed": true
+  },
+  {
+    "Id": "b2c3d4e5-3333-4b33-c333-333333333333",
+    "SettingFilterId": "3998f14e-2532-4ee5-b898-e25c375d44bd",
+    "IsVisible": true,
+    "Index": 3,
+    "NameAr": "عنوان القضية المرتبطة",
+    "NameEn": "defence case title",
+    "IsSeed": true
+  },
+  {
+    "Id": "b2c3d4e5-4444-4b44-c444-444444444444",
+    "SettingFilterId": "3998f14e-2532-4ee5-b898-e25c375d44bd",
+    "IsVisible": true,
+    "Index": 4,
+    "NameAr": "مصدر الدفع",
+    "NameEn": "Defence Source",
+    "IsSeed": true
+  },
+  {
+    "Id": "b2c3d4e5-5555-4b55-c555-555555555555",
+    "SettingFilterId": "3998f14e-2532-4ee5-b898-e25c375d44bd",
+    "IsVisible": true,
+    "Index": 5,
+    "NameAr": "نوع الدفع",
+    "NameEn": "Defence Type",
+    "IsSeed": true
+  },
+  {
+    "Id": "b2c3d4e5-6666-4b66-c666-666666666666",
+    "SettingFilterId": "3998f14e-2532-4ee5-b898-e25c375d44bd",
+    "IsVisible": true,
+    "Index": 6,
+    "NameAr": "التصنيف الموضوعي",
+    "NameEn": "Classification",
+    "IsSeed": true
+  },
+  {
+    "Id": "b2c3d4e5-7777-4b77-c777-777777777777",
+    "SettingFilterId": "3998f14e-2532-4ee5-b898-e25c375d44bd",
+    "IsVisible": true,
+    "Index": 7,
+    "NameAr": "نوع القضية المرتبطة",
+    "NameEn": "defence casetype",
+    "IsSeed": true
+  },
+  {
+    "Id": "b2c3d4e5-0000-4b00-c000-000000000010",
+    "SettingFilterId": "3998f14e-2532-4ee5-b898-e25c375d44bd",
+    "IsVisible": true,
+    "Index": 8,
+    "NameAr": "الكلمات المفتاحية",
+    "NameEn": "Opening Keys",
+    "IsSeed": true
+  },
+  {
+    "Id": "b2c3d4e5-8888-4b88-c888-888888888888",
+    "SettingFilterId": "3998f14e-2532-4ee5-b898-e25c375d44bd",
+    "IsVisible": true,
+    "Index": 9,
+    "NameAr": "تاريخ الإضافة",
+    "NameEn": "Created Date",
+    "IsSeed": true
+  },
+  {
+    "Id": "b2c3d4e5-9999-4b99-c999-999999999999",
+    "SettingFilterId": "3998f14e-2532-4ee5-b898-e25c375d44bd",
+    "IsVisible": true,
+    "Index": 10,
+    "NameAr": "المسئول",
+    "NameEn": "Responsible",
+    "IsSeed": true
+  },
+  {
+    "Id": "d5b47b32-96f7-4570-938b-5f269adf8904",
+    "SettingFilterId": "3998f14e-2532-4ee5-b898-e25c375d44bd",
+    "IsVisible": true,
+    "Index": 11,
+    "NameAr": "حالة الدفع",
+    "NameEn": "Defence Status",
+    "IsSeed": true
+  },
+  {
+    "Id": "e6c58c43-7a8d-4f81-a9b2-6a3e8b7f9015",
+    "SettingFilterId": "3998f14e-2532-4ee5-b898-e25c375d44bd",
+    "IsVisible": true,
+    "Index": 12,
+    "NameAr": "أنواع القضايا المعتمده",
+    "NameEn": "Certified Case Types",
+    "IsSeed": true
+  },
+  {
+    "Id": "a374d5bb-f1a3-42a4-179a-95b48d0a000a",
+    "SettingFilterId": "8f6c2b41-2a6e-4f55-9e33-91c0c2b9a701",
+    "IsVisible": true,
+    "Index": 10,
+    "NameAr": "الكلمات المفتاحية",
+    "NameEn": "Keywords",
+    "IsSeed": true
+  },
+  {
+    "Id": "b485e6cc-02b4-43b5-28ab-a6c59e1b000b",
+    "SettingFilterId": "8f6c2b41-2a6e-4f55-9e33-91c0c2b9a701",
+    "IsVisible": true,
+    "Index": 11,
+    "NameAr": "رقم الادارة المشاركة",
+    "NameEn": "Related Case Number",
+    "IsSeed": true
+  },
+  {
+    "Id": "c596f7dd-13c5-44c6-39bc-b7d6af2c000c",
+    "SettingFilterId": "8f6c2b41-2a6e-4f55-9e33-91c0c2b9a701",
+    "IsVisible": true,
+    "Index": 12,
+    "NameAr": "تاريخ الإضافة",
+    "NameEn": "Created Date",
+    "IsSeed": true
+  },
+  {
+    "Id": "d6a708ee-24d6-45d7-4acd-c8e7b03d000d",
+    "SettingFilterId": "8f6c2b41-2a6e-4f55-9e33-91c0c2b9a701",
+    "IsVisible": true,
+    "Index": 13,
+    "NameAr": "تاريخ التصنيف",
+    "NameEn": "Classification Date",
+    "IsSeed": true
+  },
+  {
+    "Id": "e7b819ff-35e7-46e8-5bde-d9f8c14e000e",
+    "SettingFilterId": "8f6c2b41-2a6e-4f55-9e33-91c0c2b9a701",
+    "IsVisible": true,
+    "Index": 14,
+    "NameAr": "اسم الوثيقة",
+    "NameEn": "Document Name",
+    "IsSeed": true
+  },
+  {
+    "Id": "f8c92a10-46f8-47f9-6cef-ea09d25f000f",
+    "SettingFilterId": "8f6c2b41-2a6e-4f55-9e33-91c0c2b9a701",
+    "IsVisible": true,
+    "Index": 15,
+    "NameAr": "التصنيف الشجري",
+    "NameEn": "Tree Classification",
+    "IsSeed": true
+  },
+  {
+    "Id": "09da3b21-5709-480a-7d10-fb1ae3600010",
+    "SettingFilterId": "8f6c2b41-2a6e-4f55-9e33-91c0c2b9a701",
+    "IsVisible": true,
+    "Index": 16,
+    "NameAr": "درجة السرية",
+    "NameEn": "Confidentiality Level",
+    "IsSeed": true
+  },
+  {
+    "Id": "1aeb4c32-681a-491b-8e21-0c2bf4710011",
+    "SettingFilterId": "8f6c2b41-2a6e-4f55-9e33-91c0c2b9a701",
+    "IsVisible": true,
+    "Index": 17,
+    "NameAr": "مقدم الطلب",
+    "NameEn": "Applicant",
+    "IsSeed": true
+  },
+  {
+    "Id": "2bfc5d43-792b-4a2c-9f32-1d3c05820012",
+    "SettingFilterId": "8f6c2b41-2a6e-4f55-9e33-91c0c2b9a701",
+    "IsVisible": true,
+    "Index": 18,
+    "NameAr": "المصنف",
+    "NameEn": "Classifier",
+    "IsSeed": true
+  },
+
+
+  {
+    "Id": "a2f09f8b-de71-43a2-1fba-9fc04ea3619a",
+    "SettingFilterId": "d9a4f2c1-6b3e-4a8d-9f21-3c7e5b1a8d90",
+    "IsVisible": true,
+    "Index": 10,
+    "NameAr": "الكلمات المفتاحية",
+    "NameEn": "Keywords",
+    "IsSeed": true
+  },
+  {
+    "Id": "b310a09c-ef82-44b3-20cb-a0d15fb472ab",
+    "SettingFilterId": "d9a4f2c1-6b3e-4a8d-9f21-3c7e5b1a8d90",
+    "IsVisible": true,
+    "Index": 11,
+    "NameAr": "رقم الادارة المشاركة",
+    "NameEn": "Related Case Number",
+    "IsSeed": true
+  },
+  {
+    "Id": "c421b1ad-f093-45c4-31dc-b1e26fc583bc",
+    "SettingFilterId": "d9a4f2c1-6b3e-4a8d-9f21-3c7e5b1a8d90",
+    "IsVisible": true,
+    "Index": 12,
+    "NameAr": "تاريخ الإضافة",
+    "NameEn": "Created Date",
+    "IsSeed": true
+  },
+  {
+    "Id": "d532c2be-01a4-46d5-42ed-c2f37fd694cd",
+    "SettingFilterId": "d9a4f2c1-6b3e-4a8d-9f21-3c7e5b1a8d90",
+    "IsVisible": true,
+    "Index": 13,
+    "NameAr": "تاريخ التصنيف",
+    "NameEn": "Classification Date",
+    "IsSeed": true
+  },
+  {
+    "Id": "e643d3cf-12b5-47e6-53fe-d30480e7a5de",
+    "SettingFilterId": "d9a4f2c1-6b3e-4a8d-9f21-3c7e5b1a8d90",
+    "IsVisible": true,
+    "Index": 14,
+    "NameAr": "اسم الوثيقة",
+    "NameEn": "Document Name",
+    "IsSeed": true
+  },
+  {
+    "Id": "f754e4d0-23c6-48f7-64af-e41591f8b6ef",
+    "SettingFilterId": "d9a4f2c1-6b3e-4a8d-9f21-3c7e5b1a8d90",
+    "IsVisible": true,
+    "Index": 15,
+    "NameAr": "التصنيف الشجري",
+    "NameEn": "Tree Classification",
+    "IsSeed": true
+  },
+  {
+    "Id": "0865f5e1-34d7-49a8-75b0-f526a209c7f0",
+    "SettingFilterId": "d9a4f2c1-6b3e-4a8d-9f21-3c7e5b1a8d90",
+    "IsVisible": true,
+    "Index": 16,
+    "NameAr": "درجة السرية",
+    "NameEn": "Confidentiality Level",
+    "IsSeed": true
+  },
+  {
+    "Id": "197606f2-45e8-4ab9-86c1-0637b31ad801",
+    "SettingFilterId": "d9a4f2c1-6b3e-4a8d-9f21-3c7e5b1a8d90",
+    "IsVisible": true,
+    "Index": 17,
+    "NameAr": "مقدم الطلب",
+    "NameEn": "Applicant",
+    "IsSeed": true
+  },
+  {
+    "Id": "2a871703-56f9-4bca-97d2-1748c42be912",
+    "SettingFilterId": "d9a4f2c1-6b3e-4a8d-9f21-3c7e5b1a8d90",
+    "IsVisible": true,
+    "Index": 18,
+    "NameAr": "المصنف",
+    "NameEn": "Classifier",
+    "IsSeed": true
+  },
+
+
+  {
+    "Id": "e3a08f0b-cee1-423d-15ba-9011928e92da",
+    "SettingFilterId": "3c8f2a91-6d4e-4b7a-9e12-5a7c1d2e8f30",
+    "IsVisible": true,
+    "Index": 10,
+    "NameAr": "الكلمات المفتاحية",
+    "NameEn": "Keywords",
+    "IsSeed": true
+  },
+  {
+    "Id": "f4b1901c-dff2-434e-26cb-a112a39fa3eb",
+    "SettingFilterId": "3c8f2a91-6d4e-4b7a-9e12-5a7c1d2e8f30",
+    "IsVisible": true,
+    "Index": 11,
+    "NameAr": "رقم الادارة المشاركة",
+    "NameEn": "Related Case Number",
+    "IsSeed": true
+  },
+  {
+    "Id": "05c2a12d-e103-445f-37dc-b223b4a0b4fc",
+    "SettingFilterId": "3c8f2a91-6d4e-4b7a-9e12-5a7c1d2e8f30",
+    "IsVisible": true,
+    "Index": 12,
+    "NameAr": "تاريخ الإضافة",
+    "NameEn": "Created Date",
+    "IsSeed": true
+  },
+  {
+    "Id": "16d3b23e-f214-4670-48ed-c334c5b1c50d",
+    "SettingFilterId": "3c8f2a91-6d4e-4b7a-9e12-5a7c1d2e8f30",
+    "IsVisible": true,
+    "Index": 13,
+    "NameAr": "تاريخ التصنيف",
+    "NameEn": "Classification Date",
+    "IsSeed": true
+  },
+  {
+    "Id": "27e4c34f-0325-4781-59fe-d445d6c2d61e",
+    "SettingFilterId": "3c8f2a91-6d4e-4b7a-9e12-5a7c1d2e8f30",
+    "IsVisible": true,
+    "Index": 14,
+    "NameAr": "اسم الوثيقة",
+    "NameEn": "Document Name",
+    "IsSeed": true
+  },
+  {
+    "Id": "38f5d560-1436-4892-6a0f-e556e7d3e72f",
+    "SettingFilterId": "3c8f2a91-6d4e-4b7a-9e12-5a7c1d2e8f30",
+    "IsVisible": true,
+    "Index": 15,
+    "NameAr": "التصنيف الشجري",
+    "NameEn": "Tree Classification",
+    "IsSeed": true
+  },
+  {
+    "Id": "49a6e671-2547-49a3-7b10-f667f8e4f840",
+    "SettingFilterId": "3c8f2a91-6d4e-4b7a-9e12-5a7c1d2e8f30",
+    "IsVisible": true,
+    "Index": 16,
+    "NameAr": "درجة السرية",
+    "NameEn": "Confidentiality Level",
+    "IsSeed": true
+  },
+  {
+    "Id": "5aa7f782-3658-4ab4-8c21-07880afa0951",
+    "SettingFilterId": "3c8f2a91-6d4e-4b7a-9e12-5a7c1d2e8f30",
+    "IsVisible": true,
+    "Index": 17,
+    "NameAr": "مقدم الطلب",
+    "NameEn": "Applicant",
+    "IsSeed": true
+  },
+  {
+    "Id": "6ba8a893-4769-4bc5-9d32-18991a0b1a62",
+    "SettingFilterId": "3c8f2a91-6d4e-4b7a-9e12-5a7c1d2e8f30",
+    "IsVisible": true,
+    "Index": 18,
+    "NameAr": "المصنف",
+    "NameEn": "Classifier",
+    "IsSeed": true
+  },
+  {
+    "Id": "f4041200-3622-45a0-acf6-d8a7662985a1",
+    "SettingFilterId": "8655a78f-92f7-4dee-8020-eae472eee816",
+    "IsVisible": true,
+    "Index": 1,
+    "NameAr": "رقم المعاملة",
+    "NameEn": "Transaction Number",
+    "IsSeed": true
+  },
+  {
+    "Id": "804bce00-fa05-4894-b93c-1cba1848a490",
+    "SettingFilterId": "8655a78f-92f7-4dee-8020-eae472eee816",
+    "IsVisible": true,
+    "Index": 2,
+    "NameAr": "عنوان الدراسة",
+    "NameEn": "Study Title",
+    "IsSeed": true
+  },
+  {
+    "Id": "4c972f08-c455-4246-867c-8690dc25a78a",
+    "SettingFilterId": "8655a78f-92f7-4dee-8020-eae472eee816",
+    "IsVisible": true,
+    "Index": 3,
+    "NameAr": "رقم الدراسة",
+    "NameEn": "Study Number",
+    "IsSeed": true
+  },
+  {
+    "Id": "8f4d26ea-b514-46e9-8744-d0e2b55c027a",
+    "SettingFilterId": "8655a78f-92f7-4dee-8020-eae472eee816",
+    "IsVisible": true,
+    "Index": 4,
+    "NameAr": "نوع الدراسة",
+    "NameEn": "Study Type",
+    "IsSeed": true
+  },
+  {
+    "Id": "47e51486-7d4e-47b5-a07a-27b972c1e181",
+    "SettingFilterId": "8655a78f-92f7-4dee-8020-eae472eee816",
+    "IsVisible": true,
+    "Index": 5,
+    "NameAr": "وزن الدراسة",
+    "NameEn": "Study Weight",
+    "IsSeed": true
+  },
+  {
+    "Id": "76695e90-f5f2-4bdb-a564-e2fae5220512",
+    "SettingFilterId": "8655a78f-92f7-4dee-8020-eae472eee816",
+    "IsVisible": true,
+    "Index": 6,
+    "NameAr": "طبيعة المعاملة",
+    "NameEn": "Nature of the transaction",
+    "IsSeed": true
+  },
+  {
+    "Id": "baedab5d-f465-438e-a86b-a64986f4984c",
+    "SettingFilterId": "8655a78f-92f7-4dee-8020-eae472eee816",
+    "IsVisible": true,
+    "Index": 7,
+    "NameAr": "الحالة",
+    "NameEn": "Status",
+    "IsSeed": true
+  },
+  {
+    "Id": "60f6bb5d-7b32-4ff2-b806-0ecd24727ca9",
+    "SettingFilterId": "8655a78f-92f7-4dee-8020-eae472eee816",
+    "IsVisible": true,
+    "Index": 8,
+    "NameAr": "تاريخ الرد النهائي",
+    "NameEn": "Final Response Date",
+    "IsSeed": true
+  },
+  {
+    "Id": "b9cf6e44-f39b-469e-aa15-5e2218c5a08f",
+    "SettingFilterId": "8655a78f-92f7-4dee-8020-eae472eee816",
+    "IsVisible": true,
+    "Index": 9,
+    "NameAr": "درجة المعاملة",
+    "NameEn": "Treatment level",
+    "IsSeed": true
+  },
+  {
+    "Id": "65a3ee35-e78c-4d3d-bc61-111a713e45b0",
+    "SettingFilterId": "8655a78f-92f7-4dee-8020-eae472eee816",
+    "IsVisible": true,
+    "Index": 10,
+    "NameAr": "جهة الدراسة",
+    "NameEn": "Study Entity",
+    "IsSeed": true
+  },
+  {
+    "Id": "1bc9c81b-bc40-4e46-8d82-bacece42e589",
+    "SettingFilterId": "8655a78f-92f7-4dee-8020-eae472eee816",
+    "IsVisible": true,
+    "Index": 11,
+    "NameAr": "درجة السرية",
+    "NameEn": "Confidentiality Level",
+    "IsSeed": true
+  },
+  {
+    "Id": "d30b368a-f969-40e9-9399-8d5f733a37e8",
+    "SettingFilterId": "8f1b61ad-19d7-4ea4-8c4b-ad38a3b6a7e7",
+    "IsVisible": true,
+    "Index": 1,
+    "NameAr": "اسم الموظف",
+    "NameEn": "Employee Name",
+    "IsSeed": true
+  },
+  {
+    "Id": "d3dafeb4-3039-47ea-99c2-10e34886c199",
+    "SettingFilterId": "8f1b61ad-19d7-4ea4-8c4b-ad38a3b6a7e7",
+    "IsVisible": true,
+    "Index": 2,
+    "NameAr": "الدور الوظيفي",
+    "NameEn": "Job Role",
+    "IsSeed": true
+  },
+  {
+    "Id": "1371b9c3-f3e9-45a5-8d92-aad3837819dd",
+    "SettingFilterId": "8f1b61ad-19d7-4ea4-8c4b-ad38a3b6a7e7",
+    "IsVisible": true,
+    "Index": 3,
+    "NameAr": "عدد الدراسات",
+    "NameEn": "Number of Studies",
+    "IsSeed": true
+  },
+  {
+    "Id": "6e94f267-3b57-4fdc-a2fe-19c8cfefba2c",
+    "SettingFilterId": "8f1b61ad-19d7-4ea4-8c4b-ad38a3b6a7e7",
+    "IsVisible": true,
+    "Index": 4,
+    "NameAr": "عبء العمل",
+    "NameEn": "work load",
+    "IsSeed": true
+  },
+  {
+    "Id": "16303472-d51c-433e-bf19-ad3d68959b4c",
+    "SettingFilterId": "8f1b61ad-19d7-4ea4-8c4b-ad38a3b6a7e7",
+    "IsVisible": true,
+    "Index": 5,
+    "NameAr": "متوسط عبء العمل",
+    "NameEn": "Average Work load",
+    "IsSeed": true
+  },
+  {
+    "Id": "f6b753dc-b7ff-41b1-8cee-39a662d29b8f",
+    "SettingFilterId": "c78bf92f-984f-4a04-9720-38bd6b78fd23",
+    "IsVisible": true,
+    "Index": 1,
+    "NameAr": "اسم الموظف",
+    "NameEn": "Employee Name",
+    "IsSeed": true
+  },
+  {
+    "Id": "46587ac9-621d-482d-819a-a59ffe6cca67",
+    "SettingFilterId": "c78bf92f-984f-4a04-9720-38bd6b78fd23",
+    "IsVisible": true,
+    "Index": 2,
+    "NameAr": "الدور الوظيفي",
+    "NameEn": "Job Role",
+    "IsSeed": true
+  },
+  {
+    "Id": "6fd8e530-ab45-4b1b-8291-8ea90c94e0ee",
+    "SettingFilterId": "c78bf92f-984f-4a04-9720-38bd6b78fd23",
+    "IsVisible": true,
+    "Index": 3,
+    "NameAr": "عدد الدراسات المكتملة",
+    "NameEn": "Number of Completed Studies",
+    "IsSeed": true
+  },
+  {
+    "Id": "b1a3688a-df9f-4228-bba5-a102518afbb5",
+    "SettingFilterId": "c78bf92f-984f-4a04-9720-38bd6b78fd23",
+    "IsVisible": true,
+    "Index": 4,
+    "NameAr": "عدد الدراسات المتاخرة",
+    "NameEn": "Number of Delayed Studies",
+    "IsSeed": true
+  },
+  {
+    "Id": "beedde9d-b9a3-465c-bb79-b12db661eedd",
+    "SettingFilterId": "c78bf92f-984f-4a04-9720-38bd6b78fd23",
+    "IsVisible": true,
+    "Index": 5,
+    "NameAr": "نسبة الاعتماد من اول مرة",
+    "NameEn": "First time approval rate",
+    "IsSeed": true
+  },
+  {
+    "Id": "c0cc42e6-4446-4e3d-a39f-f96dfa8adb77",
+    "SettingFilterId": "c78bf92f-984f-4a04-9720-38bd6b78fd23",
+    "IsVisible": true,
+    "Index": 6,
+    "NameAr": "عبء العمل الحالي",
+    "NameEn": "Current Workload",
+    "IsSeed": true
+  },
+  {
+    "Id": "cc30e70f-866e-4f15-a881-090dc9f4b33a",
+    "SettingFilterId": "c78bf92f-984f-4a04-9720-38bd6b78fd23",
+    "IsVisible": true,
+    "Index": 7,
+    "NameAr": "الكفاءة الاجمالية",
+    "NameEn": "Overall efficiency",
+    "IsSeed": true
+  },
+  {
+    "Id": "f222ad82-9f04-438e-9518-8a6782eab163",
+    "SettingFilterId": "4c1047c6-1747-40da-8516-bba968192c6f",
+    "IsVisible": true,
+    "Index": 1,
+    "NameAr": "اسم الموظف",
+    "NameEn": "Employee Name",
+    "IsSeed": true
+  },
+  {
+    "Id": "42a0e9bf-04b4-43bf-a36a-0768d3950fb1",
+    "SettingFilterId": "4c1047c6-1747-40da-8516-bba968192c6f",
+    "IsVisible": true,
+    "Index": 2,
+    "NameAr": "الدور الوظيفي",
+    "NameEn": "Job Role",
+    "IsSeed": true
+  },
+  {
+    "Id": "a34d1e2d-5218-42de-9ea1-3a42ad0f7e35",
+    "SettingFilterId": "4c1047c6-1747-40da-8516-bba968192c6f",
+    "IsVisible": true,
+    "Index": 3,
+    "NameAr": "عدد الدراسات المكتملة",
+    "NameEn": "Number of Completed Studies",
+    "IsSeed": true
+  },
+  {
+    "Id": "8c87d087-65af-4a1a-9c3f-61781ab8494b",
+    "SettingFilterId": "4c1047c6-1747-40da-8516-bba968192c6f",
+    "IsVisible": true,
+    "Index": 4,
+    "NameAr": "عدد الدراسات المتاخرة",
+    "NameEn": "Number of Delayed Studies",
+    "IsSeed": true
+  },
+  {
+    "Id": "77a1d8e8-e579-4999-914f-27d5634b7576",
+    "SettingFilterId": "4c1047c6-1747-40da-8516-bba968192c6f",
+    "IsVisible": true,
+    "Index": 5,
+    "NameAr": "نسبة الاعتماد من اول مرة",
+    "NameEn": "First time approval rate",
+    "IsSeed": true
+  },
+  {
+    "Id": "a8988a73-6521-456b-a91f-6dad8f802b74",
+    "SettingFilterId": "4c1047c6-1747-40da-8516-bba968192c6f",
+    "IsVisible": true,
+    "Index": 6,
+    "NameAr": "عبء العمل الحالي",
+    "NameEn": "Current Workload",
+    "IsSeed": true
+  },
+  {
+    "Id": "a1b2c3d4-0001-4a12-8901-000000000001",
+    "SettingFilterId": "f2a1b3c4-1111-4a12-8901-000000000015",
+    "IsVisible": true,
+    "Index": 1,
+    "NameAr": "رقم القضية / الطلب",
+    "NameEn": "Case / Request Number",
+    "IsSeed": true
+  },
+  {
+    "Id": "a1b2c3d4-0001-4a12-8901-000000000002",
+    "SettingFilterId": "f2a1b3c4-1111-4a12-8901-000000000015",
+    "IsVisible": true,
+    "Index": 2,
+    "NameAr": "عنوان القضية",
+    "NameEn": "Case Title",
+    "IsSeed": true
+  },
+  {
+    "Id": "a1b2c3d4-0001-4a12-8901-000000000003",
+    "SettingFilterId": "f2a1b3c4-1111-4a12-8901-000000000015",
+    "IsVisible": true,
+    "Index": 3,
+    "NameAr": "حالة الديوان",
+    "NameEn": "Bureau Status",
+    "IsSeed": true
+  },
+  {
+    "Id": "a1b2c3d4-0001-4a12-8901-000000000004",
+    "SettingFilterId": "f2a1b3c4-1111-4a12-8901-000000000015",
+    "IsVisible": true,
+    "Index": 4,
+    "NameAr": "حالة القضية",
+    "NameEn": "Case Status",
+    "IsSeed": true
+  },
+  {
+    "Id": "a1b2c3d4-0001-4a12-8901-000000000005",
+    "SettingFilterId": "f2a1b3c4-1111-4a12-8901-000000000015",
+    "IsVisible": true,
+    "Index": 5,
+    "NameAr": "مرحلة الترافع / التنفيذ",
+    "NameEn": "Litigation / Execution Stage",
+    "IsSeed": true
+  },
+  {
+    "Id": "a1b2c3d4-0001-4a12-8901-000000000006",
+    "SettingFilterId": "f2a1b3c4-1111-4a12-8901-000000000015",
+    "IsVisible": true,
+    "Index": 6,
+    "NameAr": "حالة الترافع",
+    "NameEn": "Litigation Status",
+    "IsSeed": true
+  },
+  {
+    "Id": "a1b2c3d4-0001-4a12-8901-000000000007",
+    "SettingFilterId": "f2a1b3c4-1111-4a12-8901-000000000015",
+    "IsVisible": true,
+    "Index": 7,
+    "NameAr": "حالة التنفيذ",
+    "NameEn": "Execution Status",
+    "IsSeed": true
+  },
+  {
+    "Id": "a1b2c3d4-0001-4a12-8901-000000000008",
+    "SettingFilterId": "f2a1b3c4-1111-4a12-8901-000000000015",
+    "IsVisible": true,
+    "Index": 8,
+    "NameAr": "المدد النظامية",
+    "NameEn": "Statutory Deadlines",
+    "IsSeed": true
+  },
+  {
+    "Id": "a1b2c3d4-0001-4a12-8901-000000000009",
+    "SettingFilterId": "f2a1b3c4-1111-4a12-8901-000000000015",
+    "IsVisible": true,
+    "Index": 9,
+    "NameAr": "تاريخ الجلسة القادمة",
+    "NameEn": "Next Hearing Date",
+    "IsSeed": true
+  },
+  {
+    "Id": "a1b2c3d4-0001-4a12-8901-000000000010",
+    "SettingFilterId": "f2a1b3c4-1111-4a12-8901-000000000015",
+    "IsVisible": true,
+    "Index": 10,
+    "NameAr": "نوع الدعوى",
+    "NameEn": "Case Type",
+    "IsSeed": true
+  },
+  {
+    "Id": "a1b2c3d4-0001-4a12-8901-000000000011",
+    "SettingFilterId": "f2a1b3c4-1111-4a12-8901-000000000015",
+    "IsVisible": true,
+    "Index": 11,
+    "NameAr": "نتيجة القضية",
+    "NameEn": "Case Outcome",
+    "IsSeed": true
+  },
+  {
+    "Id": "a1b2c3d4-0001-4a12-8901-000000000012",
+    "SettingFilterId": "f2a1b3c4-1111-4a12-8901-000000000015",
+    "IsVisible": true,
+    "Index": 12,
+    "NameAr": "فريق العمل",
+    "NameEn": "Work Team",
+    "IsSeed": true
+  },
+  {
+    "Id": "a1b2c3d4-0001-4a12-8901-000000000013",
+    "SettingFilterId": "f2a1b3c4-1111-4a12-8901-000000000015",
+    "IsVisible": true,
+    "Index": 13,
+    "NameAr": "الخصوم",
+    "NameEn": "Opponents",
+    "IsSeed": true
+  },
+  {
+    "Id": "a1b2c3d4-0001-4a12-8901-000000000014",
+    "SettingFilterId": "f2a1b3c4-1111-4a12-8901-000000000015",
+    "IsVisible": true,
+    "Index": 14,
+    "NameAr": "المسؤول الحالي",
+    "NameEn": "Current Responsible",
+    "IsSeed": true
+  },
+  {
+    "Id": "a1b2c3d4-0001-4a12-8901-000000000015",
+    "SettingFilterId": "f2a1b3c4-1111-4a12-8901-000000000015",
+    "IsVisible": true,
+    "Index": 15,
+    "NameAr": "مدة القضية",
+    "NameEn": "Case Duration",
+    "IsSeed": true
+  },
+  {
+    "Id": "a1b2c3d4-0001-4a12-8901-000000000016",
+    "SettingFilterId": "f2a1b3c4-1111-4a12-8901-000000000015",
+    "IsVisible": true,
+    "Index": 16,
+    "NameAr": "الحالة النسبية",
+    "NameEn": "Relative Status",
+    "IsSeed": true
+  },
+
+  {
+    "Id": "a1b2c3d4-0001-4a12-8901-000000000017",
+    "SettingFilterId": "f2a1b3c4-1111-4a12-8901-000000000015",
+    "IsVisible": true,
+    "Index": 17,
+    "NameAr": "تاريخ الحكم",
+    "NameEn": "Judgment Date",
+    "IsSeed": true
+  },
+  {
+    "Id": "a1b2c3d4-0001-4a12-8901-000000000018",
+    "SettingFilterId": "f2a1b3c4-1111-4a12-8901-000000000015",
+    "IsVisible": true,
+    "Index": 18,
+    "NameAr": "مختصر منطوق الحكم",
+    "NameEn": "Judgment Summary",
+    "IsSeed": true
+  },
+  {
+    "Id": "a1b2c3d4-0001-4a12-8901-000000000019",
+    "SettingFilterId": "f2a1b3c4-1111-4a12-8901-000000000015",
+    "IsVisible": true,
+    "Index": 19,
+    "NameAr": "منطوق الحكم",
+    "NameEn": "Judgment Text",
+    "IsSeed": true
+  },
+  {
+    "Id": "a1b2c3d4-0001-4a12-8901-000000000020",
+    "SettingFilterId": "f2a1b3c4-1111-4a12-8901-000000000015",
+    "IsVisible": true,
+    "Index": 20,
+    "NameAr": "رقم الاعتراض",
+    "NameEn": "Objection Number",
+    "IsSeed": true
+  },
+  {
+    "Id": "a1b2c3d4-0001-4a12-8901-000000000021",
+    "SettingFilterId": "f2a1b3c4-1111-4a12-8901-000000000015",
+    "IsVisible": true,
+    "Index": 21,
+    "NameAr": "رقم الاستئناف",
+    "NameEn": "Appeal Number",
+    "IsSeed": true
+  },
+  {
+    "Id": "a1b2c3d4-0001-4a12-8901-000000000022",
+    "SettingFilterId": "f2a1b3c4-1111-4a12-8901-000000000015",
+    "IsVisible": true,
+    "Index": 22,
+    "NameAr": "تصنيف الدعوى",
+    "NameEn": "Case Classification",
+    "IsSeed": true
+  },
+  {
+    "Id": "a1b2c3d4-0001-4a12-8901-000000000023",
+    "SettingFilterId": "f2a1b3c4-1111-4a12-8901-000000000015",
+    "IsVisible": true,
+    "Index": 23,
+    "NameAr": "الحكم / مبلغ المطالبة",
+    "NameEn": "Judgment / Claim Amount",
+    "IsSeed": true
+  },
+  {
+    "Id": "a1b2c3d4-0001-4a12-8901-000000000024",
+    "SettingFilterId": "f2a1b3c4-1111-4a12-8901-000000000015",
+    "IsVisible": true,
+    "Index": 24,
+    "NameAr": "المحكمة / اللجنة الناظرة للدعوى",
+    "NameEn": "Court / Committee Hearing the Case",
+    "IsSeed": true
+  },
+  {
+    "Id": "a1b2c3d4-0001-4a12-8901-000000000025",
+    "SettingFilterId": "f2a1b3c4-1111-4a12-8901-000000000015",
+    "IsVisible": true,
+    "Index": 25,
+    "NameAr": "عام الاعتراض",
+    "NameEn": "Objection Year",
+    "IsSeed": true
+  },
+  {
+    "Id": "a1b2c3d4-0001-4a12-8901-000000000026",
+    "SettingFilterId": "f2a1b3c4-1111-4a12-8901-000000000015",
+    "IsVisible": true,
+    "Index": 26,
+    "NameAr": "المدعى",
+    "NameEn": "Plaintiff",
+    "IsSeed": true
+  },
+  {
+    "Id": "a1b2c3d4-0001-4a12-8901-000000000027",
+    "SettingFilterId": "f2a1b3c4-1111-4a12-8901-000000000015",
+    "IsVisible": true,
+    "Index": 27,
+    "NameAr": "المدعى عليه",
+    "NameEn": "Defendant",
+    "IsSeed": true
+  },
+  //{
+  //  "Id": "c1d2e3f4-0002-4a12-8901-000000000001",
+  //  "SettingFilterId": "f2a1b3c4-2222-4a12-8901-000000000016",
+  //  "IsVisible": true,
+  //  "Index": 1,
+  //  "NameAr": "رقم المذكرة / الصحيفة",
+  //  "NameEn": "Memo / Pleading Number",
+  //  "IsSeed": true
+  //},
+  {
+    "Id": "c1d2e3f4-0002-4a12-8901-000000000002",
+    "SettingFilterId": "f2a1b3c4-2222-4a12-8901-000000000016",
+    "IsVisible": true,
+    "Index": 2,
+    "NameAr": "رقم القضية",
+    "NameEn": "Case Number",
+    "IsSeed": true
+  },
+  {
+    "Id": "c1d2e3f4-0002-4a12-8901-000000000003",
+    "SettingFilterId": "f2a1b3c4-2222-4a12-8901-000000000016",
+    "IsVisible": true,
+    "Index": 3,
+    "NameAr": "عنوان المهمة",
+    "NameEn": "Task Title",
+    "IsSeed": true
+  },
+  {
+    "Id": "c1d2e3f4-0002-4a12-8901-000000000004",
+    "SettingFilterId": "f2a1b3c4-2222-4a12-8901-000000000016",
+    "IsVisible": true,
+    "Index": 4,
+    "NameAr": "المسؤول",
+    "NameEn": "Responsible",
+    "IsSeed": true
+  },
+  {
+    "Id": "c1d2e3f4-0002-4a12-8901-000000000005",
+    "SettingFilterId": "f2a1b3c4-2222-4a12-8901-000000000016",
+    "IsVisible": true,
+    "Index": 5,
+    "NameAr": "تاريخ الإنشاء",
+    "NameEn": "Creation Date",
+    "IsSeed": true
+  },
+  {
+    "Id": "c1d2e3f4-0002-4a12-8901-000000000006",
+    "SettingFilterId": "f2a1b3c4-2222-4a12-8901-000000000016",
+    "IsVisible": true,
+    "Index": 6,
+    "NameAr": "تاريخ الإستلام",
+    "NameEn": "Receipt Date",
+    "IsSeed": true
+  },
+  {
+    "Id": "c1d2e3f4-0002-4a12-8901-000000000007",
+    "SettingFilterId": "f2a1b3c4-2222-4a12-8901-000000000016",
+    "IsVisible": true,
+    "Index": 7,
+    "NameAr": "تاريخ الإستحقاق",
+    "NameEn": "Due Date",
+    "IsSeed": true
+  },
+  //{
+  //  "Id": "c1d2e3f4-0002-4a12-8901-000000000008",
+  //  "SettingFilterId": "f2a1b3c4-2222-4a12-8901-000000000016",
+  //  "IsVisible": true,
+  //  "Index": 8,
+  //  "NameAr": "وقت الإنجاز",
+  //  "NameEn": "Completion Time",
+  //  "IsSeed": true
+  //},
+  //{
+  //  "Id": "c1d2e3f4-0002-4a12-8901-000000000009",
+  //  "SettingFilterId": "f2a1b3c4-2222-4a12-8901-000000000016",
+  //  "IsVisible": true,
+  //  "Index": 9,
+  //  "NameAr": "الوقت الكامل للمذكرة",
+  //  "NameEn": "Total Memo Time",
+  //  "IsSeed": true
+  //},
+  {
+    "Id": "c1d2e3f4-0002-4a12-8901-000000000010",
+    "SettingFilterId": "f2a1b3c4-2222-4a12-8901-000000000016",
+    "IsVisible": true,
+    "Index": 10,
+    "NameAr": "حالة المهمة",
+    "NameEn": "Task Status",
+    "IsSeed": true
+  },
+  //{
+  //  "Id": "d1e2f3a4-0003-4a12-8901-000000000001",
+  //  "SettingFilterId": "f2a1b3c4-3333-4a12-8901-000000000017",
+  //  "IsVisible": true,
+  //  "Index": 1,
+  //  "NameAr": "رقم المذكرة / الصحيفة",
+  //  "NameEn": "Memo / Pleading Number",
+  //  "IsSeed": true
+  //},
+  {
+    "Id": "d1e2f3a4-0003-4a12-8901-000000000002",
+    "SettingFilterId": "f2a1b3c4-3333-4a12-8901-000000000017",
+    "IsVisible": true,
+    "Index": 2,
+    "NameAr": "رقم القضية",
+    "NameEn": "Case Number",
+    "IsSeed": true
+  },
+  {
+    "Id": "d1e2f3a4-0003-4a12-8901-000000000003",
+    "SettingFilterId": "f2a1b3c4-3333-4a12-8901-000000000017",
+    "IsVisible": true,
+    "Index": 3,
+    "NameAr": "عنوان القضية",
+    "NameEn": "Case Title",
+    "IsSeed": true
+  },
+  {
+    "Id": "d1e2f3a4-0003-4a12-8901-000000000004",
+    "SettingFilterId": "f2a1b3c4-3333-4a12-8901-000000000017",
+    "IsVisible": true,
+    "Index": 4,
+    "NameAr": "المسؤول",
+    "NameEn": "Responsible",
+    "IsSeed": true
+  },
+  {
+    "Id": "d1e2f3a4-0003-4a12-8901-000000000005",
+    "SettingFilterId": "f2a1b3c4-3333-4a12-8901-000000000017",
+    "IsVisible": true,
+    "Index": 5,
+    "NameAr": "تاريخ الإنشاء",
+    "NameEn": "Creation Date",
+    "IsSeed": true
+  },
+  {
+    "Id": "d1e2f3a4-0003-4a12-8901-000000000006",
+    "SettingFilterId": "f2a1b3c4-3333-4a12-8901-000000000017",
+    "IsVisible": true,
+    "Index": 6,
+    "NameAr": "تاريخ الإستلام",
+    "NameEn": "Receipt Date",
+    "IsSeed": true
+  },
+  {
+    "Id": "d1e2f3a4-0003-4a12-8901-000000000007",
+    "SettingFilterId": "f2a1b3c4-3333-4a12-8901-000000000017",
+    "IsVisible": true,
+    "Index": 7,
+    "NameAr": "تاريخ الإستحقاق",
+    "NameEn": "Due Date",
+    "IsSeed": true
+  },
+  //{
+  //  "Id": "d1e2f3a4-0003-4a12-8901-000000000008",
+  //  "SettingFilterId": "f2a1b3c4-3333-4a12-8901-000000000017",
+  //  "IsVisible": true,
+  //  "Index": 8,
+  //  "NameAr": "وقت الإنجاز",
+  //  "NameEn": "Completion Time",
+  //  "IsSeed": true
+  //},
+  {
+    "Id": "d1e2f3a4-0003-4a12-8901-000000000009",
+    "SettingFilterId": "f2a1b3c4-3333-4a12-8901-000000000017",
+    "IsVisible": true,
+    "Index": 9,
+    "NameAr": "الوقت الكامل للمذكرة",
+    "NameEn": "Total Memo Time",
+    "IsSeed": true
+  },
+  {
+    "Id": "d1e2f3a4-0003-4a12-8901-000000000010",
+    "SettingFilterId": "f2a1b3c4-3333-4a12-8901-000000000017",
+    "IsVisible": true,
+    "Index": 10,
+    "NameAr": "حالة المذكرة",
+    "NameEn": "Memo Status",
+    "IsSeed": true
+  },
+  {
+    "Id": "e1f2a3b4-0004-4a12-8901-000000000001",
+    "SettingFilterId": "f2a1b3c4-4444-4a12-8901-000000000018",
+    "IsVisible": true,
+    "Index": 1,
+    "NameAr": "رقم الجلسة",
+    "NameEn": "Session Number",
+    "IsSeed": true
+  },
+  {
+    "Id": "e1f2a3b4-0004-4a12-8901-000000000002",
+    "SettingFilterId": "f2a1b3c4-4444-4a12-8901-000000000018",
+    "IsVisible": true,
+    "Index": 2,
+    "NameAr": "رقم القضية / الطلب",
+    "NameEn": "Case / Request Number",
+    "IsSeed": true
+  },
+  {
+    "Id": "e1f2a3b4-0004-4a12-8901-000000000003",
+    "SettingFilterId": "f2a1b3c4-4444-4a12-8901-000000000018",
+    "IsVisible": true,
+    "Index": 3,
+    "NameAr": "عنوان القضية",
+    "NameEn": "Case Title",
+    "IsSeed": true
+  },
+  {
+    "Id": "e1f2a3b4-0004-4a12-8901-000000000004",
+    "SettingFilterId": "f2a1b3c4-4444-4a12-8901-000000000018",
+    "IsVisible": true,
+    "Index": 4,
+    "NameAr": "حالة الديوان",
+    "NameEn": "Bureau Status",
+    "IsSeed": true
+  },
+  {
+    "Id": "e1f2a3b4-0004-4a12-8901-000000000005",
+    "SettingFilterId": "f2a1b3c4-4444-4a12-8901-000000000018",
+    "IsVisible": true,
+    "Index": 5,
+    "NameAr": "المرحلة",
+    "NameEn": "Stage",
+    "IsSeed": true
+  },
+  {
+    "Id": "e1f2a3b4-0004-4a12-8901-000000000006",
+    "SettingFilterId": "f2a1b3c4-4444-4a12-8901-000000000018",
+    "IsVisible": true,
+    "Index": 6,
+    "NameAr": "تاريخ الجلسة",
+    "NameEn": "Hearing Date",
+    "IsSeed": true
+  },
+  {
+    "Id": "e1f2a3b4-0004-4a12-8901-000000000007",
+    "SettingFilterId": "f2a1b3c4-4444-4a12-8901-000000000018",
+    "IsVisible": true,
+    "Index": 7,
+    "NameAr": "نتيجة الجلسة",
+    "NameEn": "Hearing Outcome",
+    "IsSeed": true
+  },
+  {
+    "Id": "e1f2a3b4-0004-4a12-8901-000000000008",
+    "SettingFilterId": "f2a1b3c4-4444-4a12-8901-000000000018",
+    "IsVisible": true,
+    "Index": 8,
+    "NameAr": "تقرير الجلسة",
+    "NameEn": "Hearing Report",
+    "IsSeed": true
+  },
+  {
+    "Id": "e1f2a3b4-0004-4a12-8901-000000000009",
+    "SettingFilterId": "f2a1b3c4-4444-4a12-8901-000000000018",
+    "IsVisible": true,
+    "Index": 9,
+    "NameAr": "الدارس",
+    "NameEn": "Researcher",
+    "IsSeed": true
+  },
+  {
+    "Id": "e1f2a3b4-0004-4a12-8901-000000000010",
+    "SettingFilterId": "f2a1b3c4-4444-4a12-8901-000000000018",
+    "IsVisible": true,
+    "Index": 10,
+    "NameAr": "الممثل",
+    "NameEn": "Representative",
+    "IsSeed": true
+  },
+  {
+    "Id": "e1f2a3b4-0004-4a12-8901-000000000011",
+    "SettingFilterId": "f2a1b3c4-4444-4a12-8901-000000000018",
+    "IsVisible": true,
+    "Index": 11,
+    "NameAr": "حضور الجلسة",
+    "NameEn": "Hearing Attendance",
+    "IsSeed": true
+  },
+  {
+    "Id": "e1f2a3b4-0004-4a12-8901-000000000012",
+    "SettingFilterId": "f2a1b3c4-4444-4a12-8901-000000000018",
+    "IsVisible": true,
+    "Index": 12,
+    "NameAr": "المدد النظامية",
+    "NameEn": "Statutory Deadlines",
+    "IsSeed": true
+  },
+  {
+    "Id": "e1f2a3b4-0004-4a12-8901-000000000013",
+    "SettingFilterId": "f2a1b3c4-4444-4a12-8901-000000000018",
+    "IsVisible": true,
+    "Index": 13,
+    "NameAr": "نوع الدعوى",
+    "NameEn": "Case Type",
+    "IsSeed": true
+  },
+  {
+    "Id": "e1f2a3b4-0004-4a12-8901-000000000014",
+    "SettingFilterId": "f2a1b3c4-4444-4a12-8901-000000000018",
+    "IsVisible": true,
+    "Index": 14,
+    "NameAr": "نتيجة القضية",
+    "NameEn": "Case Outcome",
+    "IsSeed": true
+  },
+  {
+    "Id": "e1f2a3b4-0004-4a12-8901-000000000015",
+    "SettingFilterId": "f2a1b3c4-4444-4a12-8901-000000000018",
+    "IsVisible": true,
+    "Index": 15,
+    "NameAr": "الخصوم",
+    "NameEn": "Opponents",
+    "IsSeed": true
+  },
+  {
+    "Id": "f1a2b3c4-0005-4a12-8901-000000000001",
+    "SettingFilterId": "f2a1b3c4-5555-4a12-8901-000000000019",
+    "IsVisible": true,
+    "Index": 1,
+    "NameAr": "رقم المشاركة",
+    "NameEn": "Participation Number",
+    "IsSeed": true
+  },
+  {
+    "Id": "f1a2b3c4-0005-4a12-8901-000000000002",
+    "SettingFilterId": "f2a1b3c4-5555-4a12-8901-000000000019",
+    "IsVisible": true,
+    "Index": 2,
+    "NameAr": "رقم القضية / الطلب",
+    "NameEn": "Case / Request Number",
+    "IsSeed": true
+  },
+  {
+    "Id": "f1a2b3c4-0005-4a12-8901-000000000003",
+    "SettingFilterId": "f2a1b3c4-5555-4a12-8901-000000000019",
+    "IsVisible": true,
+    "Index": 3,
+    "NameAr": "عنوان القضية",
+    "NameEn": "Case Title",
+    "IsSeed": true
+  },
+  {
+    "Id": "f1a2b3c4-0005-4a12-8901-000000000004",
+    "SettingFilterId": "f2a1b3c4-5555-4a12-8901-000000000019",
+    "IsVisible": true,
+    "Index": 4,
+    "NameAr": "منشئ المشاركة",
+    "NameEn": "Participation Creator",
+    "IsSeed": true
+  },
+  {
+    "Id": "f1a2b3c4-0005-4a12-8901-000000000005",
+    "SettingFilterId": "f2a1b3c4-5555-4a12-8901-000000000019",
+    "IsVisible": true,
+    "Index": 5,
+    "NameAr": "جهة المشاركة",
+    "NameEn": "Participation Entity",
+    "IsSeed": true
+  },
+  {
+    "Id": "f1a2b3c4-0005-4a12-8901-000000000006",
+    "SettingFilterId": "f2a1b3c4-5555-4a12-8901-000000000019",
+    "IsVisible": true,
+    "Index": 6,
+    "NameAr": "تاريخ المشاركة",
+    "NameEn": "Participation Date",
+    "IsSeed": true
+  },
+  {
+    "Id": "f1a2b3c4-0005-4a12-8901-000000000007",
+    "SettingFilterId": "f2a1b3c4-5555-4a12-8901-000000000019",
+    "IsVisible": true,
+    "Index": 7,
+    "NameAr": "نتيجة المشاركة",
+    "NameEn": "Participation Outcome",
+    "IsSeed": true
+  },
+  {
+    "Id": "f1a2b3c4-0005-4a12-8901-000000000008",
+    "SettingFilterId": "f2a1b3c4-5555-4a12-8901-000000000019",
+    "IsVisible": true,
+    "Index": 8,
+    "NameAr": "مرحلة صدور المشاركة",
+    "NameEn": "Participation Issuance Stage",
+    "IsSeed": true
+  },
+  {
+    "Id": "f1a2b3c4-0005-4a12-8901-000000000009",
+    "SettingFilterId": "f2a1b3c4-5555-4a12-8901-000000000019",
+    "IsVisible": true,
+    "Index": 9,
+    "NameAr": "زمن الرد",
+    "NameEn": "Response Time",
+    "IsSeed": true
+  },
+  {
+    "Id": "f1a2b3c4-0005-4a12-8901-000000000010",
+    "SettingFilterId": "f2a1b3c4-5555-4a12-8901-000000000019",
+    "IsVisible": true,
+    "Index": 10,
+    "NameAr": "التذكير",
+    "NameEn": "Reminder",
+    "IsSeed": true
+  },
+  {
+    "Id": "f1a2b3c4-0005-4a12-8901-000000000011",
+    "SettingFilterId": "f2a1b3c4-5555-4a12-8901-000000000019",
+    "IsVisible": true,
+    "Index": 11,
+    "NameAr": "طلب إستكمال رد",
+    "NameEn": "Request Response Completion",
+    "IsSeed": true
+  },
+  {
+    "Id": "f1a2b3c4-0005-4a12-8901-000000000012",
+    "SettingFilterId": "f2a1b3c4-5555-4a12-8901-000000000019",
+    "IsVisible": true,
+    "Index": 12,
+    "NameAr": "تاريخ إنهاء المشاركة",
+    "NameEn": "Participation End Date",
+    "IsSeed": true
+  },
+  {
+    "Id": "a1b2c3d4-0006-4a12-8901-000000000001",
+    "SettingFilterId": "f2a1b3c4-6666-4a12-8901-000000000020",
+    "IsVisible": true,
+    "Index": 1,
+    "NameAr": "رقم القضية / الطلب",
+    "NameEn": "Case / Request Number",
+    "IsSeed": true
+  },
+  {
+    "Id": "a1b2c3d4-0006-4a12-8901-000000000002",
+    "SettingFilterId": "f2a1b3c4-6666-4a12-8901-000000000020",
+    "IsVisible": true,
+    "Index": 2,
+    "NameAr": "عنوان القضية",
+    "NameEn": "Case Title",
+    "IsSeed": true
+  },
+  {
+    "Id": "a1b2c3d4-0006-4a12-8901-000000000003",
+    "SettingFilterId": "f2a1b3c4-6666-4a12-8901-000000000020",
+    "IsVisible": true,
+    "Index": 3,
+    "NameAr": "حالة الديوان",
+    "NameEn": "Bureau Status",
+    "IsSeed": true
+  },
+  {
+    "Id": "a1b2c3d4-0006-4a12-8901-000000000004",
+    "SettingFilterId": "f2a1b3c4-6666-4a12-8901-000000000020",
+    "IsVisible": true,
+    "Index": 4,
+    "NameAr": "حالة القضية",
+    "NameEn": "Case Status",
+    "IsSeed": true
+  },
+  {
+    "Id": "a1b2c3d4-0006-4a12-8901-000000000005",
+    "SettingFilterId": "f2a1b3c4-6666-4a12-8901-000000000020",
+    "IsVisible": true,
+    "Index": 5,
+    "NameAr": "حالة التنفيذ",
+    "NameEn": "Execution Status",
+    "IsSeed": true
+  },
+  {
+    "Id": "a1b2c3d4-0006-4a12-8901-000000000006",
+    "SettingFilterId": "f2a1b3c4-6666-4a12-8901-000000000020",
+    "IsVisible": true,
+    "Index": 6,
+    "NameAr": "منازعة تنفيذ",
+    "NameEn": "Execution Dispute",
+    "IsSeed": true
+  },
+  {
+    "Id": "a1b2c3d4-0006-4a12-8901-000000000007",
+    "SettingFilterId": "f2a1b3c4-6666-4a12-8901-000000000020",
+    "IsVisible": true,
+    "Index": 7,
+    "NameAr": "المدد النظامية",
+    "NameEn": "Statutory Deadlines",
+    "IsSeed": true
+  },
+  {
+    "Id": "a1b2c3d4-0006-4a12-8901-000000000008",
+    "SettingFilterId": "f2a1b3c4-6666-4a12-8901-000000000020",
+    "IsVisible": true,
+    "Index": 8,
+    "NameAr": "تاريخ الجلسة القادمة",
+    "NameEn": "Next Hearing Date",
+    "IsSeed": true
+  },
+  {
+    "Id": "a1b2c3d4-0006-4a12-8901-000000000009",
+    "SettingFilterId": "f2a1b3c4-6666-4a12-8901-000000000020",
+    "IsVisible": true,
+    "Index": 9,
+    "NameAr": "نوع الدعوى",
+    "NameEn": "Case Type",
+    "IsSeed": true
+  },
+  {
+    "Id": "a1b2c3d4-0006-4a12-8901-000000000010",
+    "SettingFilterId": "f2a1b3c4-6666-4a12-8901-000000000020",
+    "IsVisible": true,
+    "Index": 10,
+    "NameAr": "نتيجة القضية",
+    "NameEn": "Case Outcome",
+    "IsSeed": true
+  },
+  {
+    "Id": "a1b2c3d4-0006-4a12-8901-000000000011",
+    "SettingFilterId": "f2a1b3c4-6666-4a12-8901-000000000020",
+    "IsVisible": true,
+    "Index": 11,
+    "NameAr": "فريق العمل",
+    "NameEn": "Work Team",
+    "IsSeed": true
+  },
+  {
+    "Id": "a1b2c3d4-0006-4a12-8901-000000000012",
+    "SettingFilterId": "f2a1b3c4-6666-4a12-8901-000000000020",
+    "IsVisible": true,
+    "Index": 12,
+    "NameAr": "الخصوم",
+    "NameEn": "Opponents",
+    "IsSeed": true
+  },
+  {
+    "Id": "a1b2c3d4-0006-4a12-8901-000000000013",
+    "SettingFilterId": "f2a1b3c4-6666-4a12-8901-000000000020",
+    "IsVisible": true,
+    "Index": 13,
+    "NameAr": "المسؤول الحالي",
+    "NameEn": "Current Responsible",
+    "IsSeed": true
+  },
+  {
+    "Id": "a1b2c3d4-0006-4a12-8901-000000000014",
+    "SettingFilterId": "f2a1b3c4-6666-4a12-8901-000000000020",
+    "IsVisible": true,
+    "Index": 14,
+    "NameAr": "مدة القضية",
+    "NameEn": "Case Duration",
+    "IsSeed": true
+  },
+  {
+    "Id": "a1b2c3d4-0006-4a12-8901-000000000015",
+    "SettingFilterId": "f2a1b3c4-6666-4a12-8901-000000000020",
+    "IsVisible": true,
+    "Index": 15,
+    "NameAr": "الحالة النسبية",
+    "NameEn": "Relative Status",
+    "IsSeed": true
+  },
+
+  {
+    "Id": "b1c2d3e4-0007-4a12-8901-000000000002",
+    "SettingFilterId": "f2a1b3c4-7777-4a12-8901-000000000021",
+    "IsVisible": true,
+    "Index": 2,
+    "NameAr": "رقم القضية / الطلب",
+    "NameEn": "Case / Request Number",
+    "IsSeed": true
+  },
+  {
+    "Id": "b1c2d3e4-0007-4a12-8901-000000000003",
+    "SettingFilterId": "f2a1b3c4-7777-4a12-8901-000000000021",
+    "IsVisible": true,
+    "Index": 3,
+    "NameAr": "عنوان القضية",
+    "NameEn": "Case Title",
+    "IsSeed": true
+  },
+  {
+    "Id": "b1c2d3e4-0007-4a12-8901-000000000004",
+    "SettingFilterId": "f2a1b3c4-7777-4a12-8901-000000000021",
+    "IsVisible": true,
+    "Index": 4,
+    "NameAr": "حالة الديوان",
+    "NameEn": "Bureau Status",
+    "IsSeed": true
+  },
+  {
+    "Id": "b1c2d3e4-0007-4a12-8901-000000000005",
+    "SettingFilterId": "f2a1b3c4-7777-4a12-8901-000000000021",
+    "IsVisible": true,
+    "Index": 5,
+    "NameAr": "مرحلة صدور الحكم",
+    "NameEn": "Judgment Issuance Stage",
+    "IsSeed": true
+  },
+  {
+    "Id": "b1c2d3e4-0007-4a12-8901-000000000006",
+    "SettingFilterId": "f2a1b3c4-7777-4a12-8901-000000000021",
+    "IsVisible": true,
+    "Index": 6,
+    "NameAr": "نتيجة القضية",
+    "NameEn": "Case Outcome",
+    "IsSeed": true
+  },
+  {
+    "Id": "b1c2d3e4-0007-4a12-8901-000000000007",
+    "SettingFilterId": "f2a1b3c4-7777-4a12-8901-000000000021",
+    "IsVisible": true,
+    "Index": 7,
+    "NameAr": " ملف الحكم",
+    "NameEn": "Judgment File Status",
+    "IsSeed": true
+  },
+  {
+    "Id": "b1c2d3e4-0007-4a12-8901-000000000118",
+    "SettingFilterId": "f2a1b3c4-7777-4a12-8901-000000000021",
+    "IsVisible": true,
+    "Index": 8,
+    "NameAr": "حالة القضية",
+    "NameEn": "Case Status",
+    "IsSeed": true
+  },
+  {
+    "Id": "b1c2d3e4-0007-4a12-8901-000000000009",
+    "SettingFilterId": "f2a1b3c4-7777-4a12-8901-000000000021",
+    "IsVisible": true,
+    "Index": 9,
+    "NameAr": "المدد النظامية",
+    "NameEn": "Statutory Deadlines",
+    "IsSeed": true
+  },
+  {
+    "Id": "b1c2d3e4-0007-4a12-8901-000000000010",
+    "SettingFilterId": "f2a1b3c4-7777-4a12-8901-000000000021",
+    "IsVisible": true,
+    "Index": 10,
+    "NameAr": "نوع الدعوى",
+    "NameEn": "Case Type",
+    "IsSeed": true
+  },
+  {
+    "Id": "b1c2d3e4-0007-4a12-8901-000000000011",
+    "SettingFilterId": "f2a1b3c4-7777-4a12-8901-000000000021",
+    "IsVisible": true,
+    "Index": 11,
+    "NameAr": "فريق العمل",
+    "NameEn": "Work Team",
+    "IsSeed": true
+  },
+  {
+    "Id": "b1c2d3e4-0007-4a12-8901-000000000012",
+    "SettingFilterId": "f2a1b3c4-7777-4a12-8901-000000000021",
+    "IsVisible": true,
+    "Index": 12,
+    "NameAr": "الخصوم",
+    "NameEn": "Opponents",
+    "IsSeed": true
+  },
+  {
+    "Id": "b1c2d3e4-0007-4a12-8901-000000000013",
+    "SettingFilterId": "f2a1b3c4-7777-4a12-8901-000000000021",
+    "IsVisible": true,
+    "Index": 13,
+    "NameAr": "المسئول الحالي",
+    "NameEn": "Current Responsible",
+    "IsSeed": true
+  },
+  {
+    "Id": "b1c2d3e4-0007-4a12-8901-000000000014",
+    "SettingFilterId": "f2a1b3c4-7777-4a12-8901-000000000021",
+    "IsVisible": true,
+    "Index": 14,
+    "NameAr": "مدة القضية",
+    "NameEn": "Case Duration",
+    "IsSeed": true
+  },
+  //{
+  //  "Id": "b1c2d3e4-0007-4a12-8901-000000000015",
+  //  "SettingFilterId": "f2a1b3c4-7777-4a12-8901-000000000021",
+  //  "IsVisible": true,
+  //  "Index": 15,
+  //  "NameAr": "الإجراء القادم",
+  //  "NameEn": "Next Action",
+  //  "IsSeed": true
+  //},
+  {
+    "Id": "aa86c50b-4ced-4d66-94f5-1703c5ad6365",
+    "SettingFilterId": "44ae3c0e-07b0-46c4-b136-67e601e09956",
+    "IsVisible": true,
+    "Index": 1,
+    "NameAr": "رقم المدونة",
+    "NameEn": "Blog Number",
+    "IsSeed": true
+  },
+  {
+    "Id": "2d7123b2-9e29-4fff-ade5-2fac5168b2b9",
+    "SettingFilterId": "44ae3c0e-07b0-46c4-b136-67e601e09956",
+    "IsVisible": true,
+    "Index": 2,
+    "NameAr": "نوع المدونة",
+    "NameEn": "Blog Type",
+    "IsSeed": true
+  },
+  {
+    "Id": "75c30bec-5e3a-49ae-b11f-143b9e10f71b",
+    "SettingFilterId": "44ae3c0e-07b0-46c4-b136-67e601e09956",
+    "IsVisible": true,
+    "Index": 3,
+    "NameAr": "عنوان المدونة",
+    "NameEn": "Blog Title",
+    "IsSeed": true
+  },
+  {
+    "Id": "a8762db6-adc5-47d8-9104-28168f3b2747",
+    "SettingFilterId": "44ae3c0e-07b0-46c4-b136-67e601e09956",
+    "IsVisible": true,
+    "Index": 4,
+    "NameAr": "عدد الأحكام",
+    "NameEn": "Number of Judgments",
+    "IsSeed": true
+  },
+  {
+    "Id": "cd41927a-428b-4582-95fa-92a8b25603a6",
+    "SettingFilterId": "44ae3c0e-07b0-46c4-b136-67e601e09956",
+    "IsVisible": true,
+    "Index": 5,
+    "NameAr": "تاريخ النشر",
+    "NameEn": "Publication Date",
+    "IsSeed": true
+  },
+  {
+    "Id": "9c2d29f1-499d-4755-b14d-3ed5f4222d64",
+    "SettingFilterId": "44ae3c0e-07b0-46c4-b136-67e601e09956",
+    "IsVisible": true,
+    "Index": 6,
+    "NameAr": "أسلوب النشر",
+    "NameEn": "Publication Style",
+    "IsSeed": true
+  },
+  {
+    "Id": "aac13662-bccc-420e-9d4e-7a02a3836ccf",
+    "SettingFilterId": "44ae3c0e-07b0-46c4-b136-67e601e09956",
+    "IsVisible": true,
+    "Index": 7,
+    "NameAr": "فريق العمل",
+    "NameEn": "Work Team",
+    "IsSeed": true
+  },
+  {
+    "Id": "142bff7f-da75-4dc8-b4b5-b9d9ccce7fed",
+    "SettingFilterId": "44ae3c0e-07b0-46c4-b136-67e601e09956",
+    "IsVisible": true,
+    "Index": 8,
+    "NameAr": "الفترة الزمنية",
+    "NameEn": "Time Period",
+    "IsSeed": true
+  },
+  {
+    "Id": "ce7acb58-07f9-49e6-be30-60c390fe8ce8",
+    "SettingFilterId": "9d36061e-08fc-42b2-88ad-c4946e76d735",
+    "IsVisible": true,
+    "Index": 1,
+    "NameAr": "العضو",
+    "NameEn": "Member",
+    "IsSeed": true
+  },
+  {
+    "Id": "7b50ec85-9fd8-45a5-8df0-b29beba7fdf3",
+    "SettingFilterId": "9d36061e-08fc-42b2-88ad-c4946e76d735",
+    "IsVisible": true,
+    "Index": 2,
+    "NameAr": "المهمة",
+    "NameEn": "Task",
+    "IsSeed": true
+  },
+  {
+    "Id": "a22107b0-5461-444b-a9cf-c56432183d10",
+    "SettingFilterId": "9d36061e-08fc-42b2-88ad-c4946e76d735",
+    "IsVisible": true,
+    "Index": 3,
+    "NameAr": "المدونة",
+    "NameEn": "Blog",
+    "IsSeed": true
+  },
+  {
+    "Id": "9c61e38f-4abd-44ee-b348-d27382171579",
+    "SettingFilterId": "9d36061e-08fc-42b2-88ad-c4946e76d735",
+    "IsVisible": true,
+    "Index": 4,
+    "NameAr": "نسبة الإنجاز",
+    "NameEn": "Completion Rate",
+    "IsSeed": true
+  },
+  {
+    "Id": "015c445b-3281-4b86-aa15-2ce2c4db056e",
+    "SettingFilterId": "9d36061e-08fc-42b2-88ad-c4946e76d735",
+    "IsVisible": true,
+    "Index": 5,
+    "NameAr": "العدد المنجز",
+    "NameEn": "Completed Count",
+    "IsSeed": true
+  },
+  {
+    "Id": "d6b824d3-1e59-47e6-8a6b-9ecb689885c9",
+    "SettingFilterId": "31036977-f3f8-4fd4-8099-da54c2e39233",
+    "IsVisible": true,
+    "Index": 1,
+    "NameAr": "الفريق",
+    "NameEn": "Team",
+    "IsSeed": true
+  },
+  {
+    "Id": "388c4469-8e9b-4c1b-881b-e0df4ec68ed9",
+    "SettingFilterId": "31036977-f3f8-4fd4-8099-da54c2e39233",
+    "IsVisible": true,
+    "Index": 2,
+    "NameAr": "المهمة",
+    "NameEn": "Task",
+    "IsSeed": true
+  },
+  {
+    "Id": "028cb131-a3d6-459c-98a6-8b234dd08d0b",
+    "SettingFilterId": "31036977-f3f8-4fd4-8099-da54c2e39233",
+    "IsVisible": true,
+    "Index": 3,
+    "NameAr": "المدونة",
+    "NameEn": "Blog",
+    "IsSeed": true
+  },
+  {
+    "Id": "9a7c8400-6d3b-4b38-a791-df5c2f649ad6",
+    "SettingFilterId": "31036977-f3f8-4fd4-8099-da54c2e39233",
+    "IsVisible": true,
+    "Index": 4,
+    "NameAr": "نسبة الإنجاز",
+    "NameEn": "Completion Rate",
+    "IsSeed": true
+  },
+  {
+    "Id": "2e55a927-be03-4999-a0c5-2d0dbd164ce7",
+    "SettingFilterId": "31036977-f3f8-4fd4-8099-da54c2e39233",
+    "IsVisible": true,
+    "Index": 5,
+    "NameAr": "العدد المنجز",
+    "NameEn": "Completed Count",
+    "IsSeed": true
+  },
+
+  {
+    "Id": "7bdf8500-f285-40bf-9d47-504cc66b8b53",
+    "SettingFilterId": "3467a686-775b-4c58-918a-82729f582b4b",
+    "IsVisible": true,
+    "Index": 1,
+    "NameAr": "اسم الموظف",
+    "NameEn": "Employee Name",
+    "IsSeed": true
+  },
+  {
+    "Id": "ad03e05b-6b54-46e3-99c3-15244df00414",
+    "SettingFilterId": "3467a686-775b-4c58-918a-82729f582b4b",
+    "IsVisible": true,
+    "Index": 2,
+    "NameAr": "الدور الوظيفي",
+    "NameEn": "Job Role",
+    "IsSeed": true
+  },
+  {
+    "Id": "71fef1c4-5c1a-4aac-9e06-e90dbf17fd05",
+    "SettingFilterId": "3467a686-775b-4c58-918a-82729f582b4b",
+    "IsVisible": true,
+    "Index": 3,
+    "NameAr": "عدد الدراسات",
+    "NameEn": "Number of Studies",
+    "IsSeed": true
+  },
+  {
+    "Id": "a2940219-62bf-47f1-bc04-b57891606384",
+    "SettingFilterId": "3467a686-775b-4c58-918a-82729f582b4b",
+    "IsVisible": true,
+    "Index": 4,
+    "NameAr": "عبء العمل",
+    "NameEn": "work load",
+    "IsSeed": true
+  },
+  {
+    "Id": "23ff17a3-4781-4821-a54b-9f9c20e7f6a1",
+    "SettingFilterId": "3467a686-775b-4c58-918a-82729f582b4b",
+    "IsVisible": true,
+    "Index": 5,
+    "NameAr": "متوسط عبء العمل",
+    "NameEn": "Average Work load",
+    "IsSeed": true
+  },
+  {
+    "Id": "2a34999a-4887-4662-9e1b-13692fe9ed2a",
+    "SettingFilterId": "fb0f13c8-4915-43c1-b895-809ff44b5488",
+    "IsVisible": true,
+    "Index": 1,
+    "NameAr": "رقم الحكم",
+    "NameEn": "Judgment Number",
+    "IsSeed": true
+  },
+  {
+    "Id": "160ba2f8-5c39-4c36-acb0-72ccd5ddf88c",
+    "SettingFilterId": "fb0f13c8-4915-43c1-b895-809ff44b5488",
+    "IsVisible": true,
+    "Index": 2,
+    "NameAr": "نوع الحكم",
+    "NameEn": "Judgment Type",
+    "IsSeed": true
+  },
+  {
+    "Id": "4be3b0e9-01a2-4105-875b-25d2db80fd8f",
+    "SettingFilterId": "fb0f13c8-4915-43c1-b895-809ff44b5488",
+    "IsVisible": true,
+    "Index": 3,
+    "NameAr": "مردودة من",
+    "NameEn": "Replied From",
+    "IsSeed": true
+  },
+  {
+    "Id": "d26a5642-31c3-4144-b6d2-46db48f3dbc3",
+    "SettingFilterId": "fb0f13c8-4915-43c1-b895-809ff44b5488",
+    "IsVisible": true,
+    "Index": 4,
+    "NameAr": "مردودة إلي",
+    "NameEn": " Replay To",
+    "IsSeed": true
+  },
+  {
+    "Id": "e14090a3-0497-4e9e-9523-c1e6f35390ff",
+    "SettingFilterId": "fb0f13c8-4915-43c1-b895-809ff44b5488",
+    "IsVisible": true,
+    "Index": 5,
+    "NameAr": "ملاحظة الرد",
+    "NameEn": "Reply Note",
+    "IsSeed": true
+  },
+
+  {
+    "Id": "b43c3c17-2e5f-45a2-8736-2490bf779eaf",
+    "SettingFilterId": "6efa6c76-e97c-41b8-aa96-ffa05ff6846b",
+    "IsVisible": true,
+    "Index": 1,
+    "NameAr": "عنوان المدونة",
+    "NameEn": "Blog Title",
+    "IsSeed": true
+  },
+  {
+    "Id": "85cc8dc0-70b4-4ee4-9f19-a5795e42a433",
+    "SettingFilterId": "6efa6c76-e97c-41b8-aa96-ffa05ff6846b",
+    "IsVisible": true,
+    "Index": 2,
+    "NameAr": "نوع المدونة",
+    "NameEn": "Blog Type",
+    "IsSeed": true
+  },
+  {
+    "Id": "731aa4d2-b876-47f6-82b8-1ce471b5729d",
+    "SettingFilterId": "6efa6c76-e97c-41b8-aa96-ffa05ff6846b",
+    "IsVisible": true,
+    "Index": 3,
+    "NameAr": "عدد الأحكام المستهدفة",
+    "NameEn": "Targeted Rulings Count",
+    "IsSeed": true
+  },
+  {
+    "Id": "a23a40e4-70e0-4100-bc96-3a0f843b041c",
+    "SettingFilterId": "6efa6c76-e97c-41b8-aa96-ffa05ff6846b",
+    "IsVisible": true,
+    "Index": 4,
+    "NameAr": "أسلوب النشر",
+    "NameEn": "Publishing Method",
+    "IsSeed": true
+  },
+  {
+    "Id": "ae801d44-78e4-48f6-a23c-c725ffe1ee66",
+    "SettingFilterId": "6efa6c76-e97c-41b8-aa96-ffa05ff6846b",
+    "IsVisible": true,
+    "Index": 5,
+    "NameAr": "المرحلة",
+    "NameEn": "Stage",
+    "IsSeed": true
+  },
+  {
+    "Id": "7cca80b1-a5a2-4797-9495-95c38e221229",
+    "SettingFilterId": "6efa6c76-e97c-41b8-aa96-ffa05ff6846b",
+    "IsVisible": true,
+    "Index": 6,
+    "NameAr": "فريق العمل",
+    "NameEn": "Work Team",
+    "IsSeed": true
+  },
+  {
+    "Id": "9e86f3a2-e4e4-4bde-a8fd-f2f392da53fe",
+    "SettingFilterId": "6efa6c76-e97c-41b8-aa96-ffa05ff6846b",
+    "IsVisible": true,
+    "Index": 7,
+    "NameAr": "من تاريخ",
+    "NameEn": "From Date",
+    "IsSeed": true
+  },
+  {
+    "Id": "fb0355bc-e222-4a0d-94c4-b7dd1f917c35",
+    "SettingFilterId": "6efa6c76-e97c-41b8-aa96-ffa05ff6846b",
+    "IsVisible": true,
+    "Index": 8,
+    "NameAr": "إلى تاريخ",
+    "NameEn": "To Date",
+    "IsSeed": true
+  }
+
+
+
+]
+ 
